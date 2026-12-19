@@ -175,7 +175,8 @@ def _generate(target, skin, force, packaged):
     return True
 
 
-NATIVE_FILES = {"infobar-infobar_OAweather.xml", "secondinfobar-secondinfobar_OAweather.xml",
+NATIVE_FILES = {f"secondinfobar-secondinfobar_base{style}.xml" for style in (1, 2, 3, 4, 7)} | {
+                "infobar-infobar_OAweather.xml", "secondinfobar-secondinfobar_OAweather.xml",
                 "secondinfobar-secondinfobar_MSNweather.xml", "base.xml", "infobar-infobar_base3.xml", "skin_templates.xml", "skinTemplates.xml",
                 "subssupport-subssupport_skin_on.xml", "emc-emcscreen_default.xml"}
 

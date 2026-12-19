@@ -7,9 +7,7 @@
   <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="53,223" size="2015,4" zPosition="99" />
   <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="53,644" size="2015,4" zPosition="99" />
   <!-- /* sep #####################################################-->
-  <widget source="session.Event_Now" render="Label" position="347,160" size="960,53" font="Regular; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
-    <convert type="EventName">Name</convert>
-  </widget>
+  <widget name="channel" position="347,160" size="960,53" font="Regular; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" />
   <widget source="session.Event_Next" render="Label" position="347,581" size="960,53" font="Regular; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
     <convert type="EventName">Name</convert>
   </widget>
@@ -19,6 +17,13 @@
   <widget source="session.Event_Next" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="53,659" size="2180,299" halign="left" font="Regular; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="white">
     <convert type="EventName">ExtendedDescription</convert>
   </widget>
+  <!-- The native ScrollLabels take over from running text on Page Up/Down. -->
+  <widget name="epg_description" position="53,237" size="2180,299" halign="left" font="Regular; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="white" scrollbarMode="showNever" />
+  <widget name="FullDescription" position="53,659" size="2180,299" halign="left" font="Regular; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="white" scrollbarMode="showNever" />
+  <applet type="onLayoutFinish">
+from Components.AglareWQHDSecondInfoBar import bindDescriptions
+bindDescriptions(self)
+  </applet>
   <widget source="session.Event_Now" render="Label" position="1285,160" size="400,53" halign="center" font="Regular; 35" transparent="1" backgroundColor="background" valign="center" zPosition="1" noWrap="1">
     <convert type="EventName">Genre</convert>
   </widget>
