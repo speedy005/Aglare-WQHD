@@ -1,23 +1,27 @@
 #!/bin/sh
 # Aglare-WQHD | openATV 8.1 | BusyBox ash
-# Nur die URL nach Rechtefreigabe ersetzen. Der Paket-Hash bleibt fest.
+# Direkte Installation aus dem GitHub-Quellbaum. Keine Release-Datei erforderlich.
 # Hilfe: sh installer.sh --help
 set -eu
 umask 077
 PATH=/usr/sbin:/usr/bin:/sbin:/bin
 export PATH
-URL='https://github.com/GITHUB_OWNER/GITHUB_REPOSITORY/releases/download/RELEASE_TAG/Aglare-WQHD-openATV-8.1-Complete.zip'
-SHA256='f7537a03034d3ff311f0491e7f392bdad07832afae8345b738d864ee41b1c3ef'
+URL='https://github.com/speedy005/Aglare-WQHD'
+BRANCH='master'
 command -v python3 >/dev/null 2>&1 || { echo 'Python 3 fehlt.' >&2; exit 1; }
-exec python3 -I -B -X utf8 - "$0" "$URL" "$SHA256" "$@" <<'PYTHON'
+exec python3 -I -B -X utf8 - "$0" "$URL" "$BRANCH" "$@" <<'PYTHON'
 import os, sys, re, stat, time, signal, json, zipfile, hashlib, tempfile, fcntl
 import argparse, subprocess, importlib.util
 from pathlib import Path
 
-SCRIPT, URL, PIN = sys.argv[1:4]
+SCRIPT, URL, BRANCH = sys.argv[1:4]
 ROOT = Path("/")
-NAME = "Aglare-WQHD-openATV-8.1-Complete.zip"
-SIZE = 74053739
+LEGACY_PIN = "f7537a03034d3ff311f0491e7f392bdad07832afae8345b738d864ee41b1c3ef"
+MAX_ZIP = 256*1024*1024
+MAX_TOTAL = 512*1024*1024
+MAX_FILE = 64*1024*1024
+MAX_ITEMS = 20000
+MAX_API = 16*1024*1024
 E2 = "usr/lib/enigma2/python/"
 COMP = E2 + "Components/"
 PLUG = E2 + "Plugins/Extensions/"
@@ -26,29 +30,31 @@ PREFIX = (SKIN, PLUG+"Aglare/", COMP+"Renderer/", COMP+"Converter/")
 MAIN = SKIN+"skin.xml"
 WEB = PLUG+"Aglare/webui.py"
 RUN = "Dokumentation/Laufzeit.sha256"
+PLUGIN = PLUG+"Aglare/plugin.py"
 MIB = 1024*1024
 RESERVE = 16*MIB
 CHUNK = 128*1024
 SESSION = r"[0-9]{8}-[0-9]{6}-[0-9a-f]{8}"
 DEFAULT = "/home/root/aglare-backups"
-HELP = """Aglare-WQHD für openATV 8.1. Die ZIP und persönliche Einstellungen bleiben erhalten.
+HELP = """Aglare-WQHD für openATV 8.1 – Installation direkt aus GitHub (master).
 
-  sh installer.sh --verify [ZIP]    Nur Paket, Dateiliste und SHA256 prüfen
-  sh installer.sh --check [ZIP]     Zusätzlich Image, Abhängigkeiten und Platz prüfen
-  sh installer.sh [ZIP]             Lokal installieren, Bestätigung INSTALLIEREN
-  sh installer.sh --download        Von der eingetragenen GitHub-URL installieren
+  sh installer.sh                   Quelle prüfen und installieren
+  sh installer.sh --verify          Nur GitHub-Inhalt und Prüfsummen prüfen
+  sh installer.sh --check           Zusätzlich Image, Abhängigkeiten und Platz prüfen
+  sh installer.sh --commit SHA      Einen konkreten Git-Commit (40 Hexzeichen) verwenden
+  sh installer.sh --download        Gleichbedeutend mit normalem GitHub-Download
   sh installer.sh --list            Sicherungskennungen anzeigen
   sh installer.sh --rollback ID     Sicherung prüfen und zurückspielen
 
-Ohne Pfad wird die ZIP neben installer.sh verwendet. Kein automatischer Download.
---download lässt sich mit --check oder --verify kombinieren.
+Keine Release-ZIP und kein Git-Programm erforderlich. Der Download ist ein
+Quellarchiv des einmal ermittelten Commits; nur die vorgesehenen usr/-Dateien
+werden installiert. Keine Dateien löschen, die nicht im Repository enthalten
+sind. Einstellungen, Bildercache und /etc/enigma2 bleiben außerhalb des Ziels.
+Die GitHub-API und HTTPS sind die Vertrauensbasis, keine Release-Signatur.
 Sicherungen liegen in /home/root/aglare-backups. Alternativ bei jedem Aufruf
 --backup-dir /media/hdd/aglare-backups für ein eingehängtes Linux-Laufwerk angeben.
-Der Download benötigt vorübergehend zusätzlich rund 71 MiB im Sicherungsspeicher.
-Nur ohne laufende Aufnahme, Aktualisierung oder WebUI-Änderung installieren.
-Die Sicherung betrifft nur betroffene Dateien. Vorher ein komplettes Image sichern.
-Bei Abbruch zuerst --list und --rollback ID im selben Sicherungsordner ausführen.
-Die GUI wird nur nach Eingabe von NEUSTART neu gestartet. Keine Skin-Aktivierung.
+Vorher ein komplettes Image sichern. Nur ohne Aufnahme und andere Updates
+installieren. GUI-Neustart nur nach Eingabe NEUSTART. Keine Skin-Aktivierung.
 """
 
 def require(cond, msg):
@@ -106,9 +112,20 @@ def parent(p):
                 "Unsicherer Zielordner: "+str(q))
     return p.parent
 
-def relative(n):
-    return (isinstance(n,str) and n.startswith(PREFIX) and "\\" not in n
+def safe_path(n):
+    return (isinstance(n,str) and n and "\\" not in n
+            and not any(ord(c)<32 or ord(c)==127 for c in n)
             and not any(x in ("",".","..") for x in n.split("/")))
+
+def relative(n):
+    if not safe_path(n) or not n.startswith(PREFIX):
+        return False
+    if n.startswith((COMP+"Renderer/", COMP+"Converter/")):
+        leaf=n.rsplit("/",1)[1]
+        return (n.count("/")==6 and leaf.endswith(".py")
+                and leaf!="__init__.py")
+    return not (n.endswith((".pyc",".pyo")) or "__pycache__" in n.split("/"))
+
 
 def snapshot(p):
     parent(p)
@@ -119,7 +136,7 @@ def snapshot(p):
             "Ungeeignetes Dateiziel: "+str(p))
     return [checksum(p),st.st_size,stat.S_IMODE(st.st_mode),st.st_uid,st.st_gid,st.st_mtime_ns]
 
-def atomic(p, stream, expected, old=None):
+def atomic(p, stream, expected, old=None, mode=0o644):
     # Auf dem Zieldateisystem schreiben, prüfen und erst dann austauschen.
     parent(p)
     inspect(p)
@@ -132,7 +149,7 @@ def atomic(p, stream, expected, old=None):
             if old:
                 os.fchown(out.fileno(),old[3],old[4])
                 os.utime(temp,ns=(old[5],old[5]))
-            os.fchmod(out.fileno(),old[2] if old else 0o644)
+            os.fchmod(out.fileno(),old[2] if old else mode)
             os.fsync(out.fileno())
         require(checksum(Path(temp)) == expected, "Schreibprüfung fehlgeschlagen: "+str(p))
         os.replace(temp,p)
@@ -172,59 +189,226 @@ def check_room(usage):
         require(avail >= need+RESERVE, "Zu wenig freier Speicher bei "+str(p))
         require(not v.f_files or v.f_favail >= count+32, "Zu wenige freie Inodes bei "+str(p))
 
-def fetch(f):
+def github_client():
     import ssl, urllib.request, urllib.parse
-    require(not any(t in URL for t in ("GITHUB_OWNER","GITHUB_REPOSITORY","RELEASE_TAG"))
-            and re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+/releases/download/[\w.-]+/"+re.escape(NAME),URL),
-            "GitHub-URL ist ein Platzhalter oder ungültig. Lokale ZIP verwenden.")
     class Redirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self,req,fp,code,msg,headers,newurl):
-            u = urllib.parse.urlsplit(newurl)
-            require(u.scheme=="https" and u.netloc in (
-                "github.com","release-assets.githubusercontent.com","objects.githubusercontent.com",
-                "github-releases.githubusercontent.com"), "Unerlaubte Download-Weiterleitung")
+            u=urllib.parse.urlsplit(newurl)
+            require(u.scheme=="https" and u.netloc=="codeload.github.com"
+                    and req.full_url.startswith("https://codeload.github.com/"),
+                    "Unerlaubte Download-Weiterleitung")
             return super().redirect_request(req,fp,code,msg,headers,newurl)
-    client = urllib.request.build_opener(Redirect(),
+    return urllib.request.build_opener(Redirect(),
         urllib.request.HTTPSHandler(context=ssl.create_default_context()))
-    start = time.monotonic()
-    with client.open(URL,timeout=30) as resp:
-        require(resp.status==200 and int(resp.headers.get("Content-Length",SIZE))==SIZE,
-                "Ungültige Download-Antwort oder Größe")
+
+def api_json(client,url):
+    import urllib.request
+    req=urllib.request.Request(url,headers={"User-Agent":"Aglare-WQHD-installer",
+                    "Accept":"application/vnd.github+json",
+                    "X-GitHub-Api-Version":"2022-11-28"})
+    with client.open(req,timeout=30) as resp:
+        require(resp.status==200 and resp.geturl()==url,"Ungültige GitHub-API-Antwort")
+        data=resp.read(MAX_API+1)
+    require(len(data)<=MAX_API,"GitHub-Antwort zu groß")
+    return json.loads(data.decode("utf-8"))
+
+def hex40(s):
+    return isinstance(s,str) and re.fullmatch(r"[0-9a-f]{40}",s) is not None
+
+def git_object(kind,data):
+    return hashlib.sha1(kind.encode()+b" "+str(len(data)).encode()+b"\0"+data).hexdigest()
+
+def validate_tree(tree,tree_id):
+    require(tree.get("sha")==tree_id and tree.get("truncated") is False
+            and isinstance(tree.get("tree"),list) and 0<len(tree["tree"])<=MAX_ITEMS,
+            "Unvollständiger Git-Baum")
+    blobs={}
+    folders={"":tree_id}
+    children={"":[]}
+    seen=set()
+    size=0
+    for item in tree["tree"]:
+        path=item.get("path")
+        mode=item.get("mode")
+        kind=item.get("type")
+        sha=item.get("sha")
+        require(safe_path(path) and path not in seen and hex40(sha),"Ungültiger Git-Pfad")
+        seen.add(path)
+        if kind=="tree" and mode=="040000":
+            folders[path]=sha
+        else:
+            require(kind=="blob" and mode in ("100644","100755"),
+                    "Links, Submodule oder Sonderdatei im Git-Baum: "+path)
+            n=item.get("size")
+            require(type(n) is int and 0<=n<=MAX_FILE,"Ungültige Dateigröße: "+path)
+            size+=n
+            require(size<=MAX_TOTAL,"Quellbaum zu groß")
+            blobs[path]=item
+            if path.startswith("usr/"):
+                require(relative(path),"Unzulässiges Installationsziel: "+path)
+        dirname,_,leaf=path.rpartition("/")
+        children.setdefault(dirname,[]).append((leaf,mode,sha,kind))
+    # Rekonstruiert jeden Teilbaum unabhängig von der JSON-Antwort.
+    for dirname,expected in folders.items():
+        rows=children.get(dirname,[])
+        rows.sort(key=lambda t:(t[0]+("/" if t[3]=="tree" else "")).encode("utf-8"))
+        data=b"".join(mode.lstrip("0").encode()+b" "+leaf.encode("utf-8")
+                       +b"\0"+bytes.fromhex(sha) for leaf,mode,sha,_ in rows)
+        require(git_object("tree",data)==expected,"Git-Tree-Hash stimmt nicht: "+dirname)
+    require(set(children)<=set(folders),"Fehlende Elternverzeichnisse im Git-Baum")
+    runtime={n:obj for n,obj in blobs.items() if n.startswith("usr/")}
+    require(all(n in runtime for n in (MAIN,PLUGIN,WEB))
+            and all(any(n.startswith(prefix) for n in runtime) for prefix in PREFIX),
+            "Skin, Plugin, Renderer oder Converter fehlen")
+    estimate=min(MAX_ZIP,size+len(seen)*1024+4*MIB)
+    return blobs,folders,runtime,estimate
+
+def resolve_source(ref=None):
+    import urllib.parse
+    match=re.fullmatch(r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)",URL.rstrip("/"))
+    require(match and all(x not in (".","..") for x in match.groups()),"Ungültige Repository-URL")
+    owner,repo=match.groups()
+    api="https://api.github.com/repos/"+owner+"/"+repo
+    client=github_client()
+    chosen=ref.lower() if ref else BRANCH
+    require(bool(chosen) and not any(ord(c)<32 for c in chosen),"Ungültiger Branch")
+    print("Repository:",URL,"Referenz:",chosen,flush=True)
+    obj=api_json(client,api+"/commits/"+urllib.parse.quote(chosen,safe=""))
+    commit=obj.get("sha")
+    tree_id=obj.get("commit",{}).get("tree",{}).get("sha")
+    require(hex40(commit) and hex40(tree_id) and (not ref or commit==ref.lower()),
+            "Commit oder Tree nicht bestätigt")
+    result=api_json(client,api+"/git/trees/"+tree_id+"?recursive=1")
+    blobs,folders,runtime,estimate=validate_tree(result,tree_id)
+    archive="https://codeload.github.com/"+owner+"/"+repo+"/zip/"+commit
+    print("Quellcommit:",commit,"Tree:",tree_id,flush=True)
+    print("Vorgesehene Laufzeitdateien:",len(runtime),flush=True)
+    return dict(client=client,commit=commit,tree=tree_id,repo=repo,archive=archive,
+                blobs=blobs,folders=folders,runtime=runtime,estimate=estimate)
+
+def fetch(f,source):
+    import urllib.request
+    start=time.monotonic()
+    url=source["archive"]
+    req=urllib.request.Request(url,headers={"User-Agent":"Aglare-WQHD-installer"})
+    with source["client"].open(req,timeout=30) as resp:
+        require(resp.status==200 and resp.geturl()==url,"Ungültige Quellarchiv-Antwort")
+        length=resp.headers.get("Content-Length")
+        if length is not None:
+            length=int(length)
+            require(0<length<=min(MAX_ZIP,source["estimate"]),"Quellarchiv zu groß")
+        last=0
         while True:
             require(time.monotonic()-start<600,"Download-Zeit überschritten")
-            block = resp.read(CHUNK)
+            block=resp.read(CHUNK)
             if not block:
                 break
-            require(f.tell()+len(block)<=SIZE,"Download zu groß")
+            require(f.tell()+len(block)<=min(MAX_ZIP,source["estimate"]),"Download zu groß")
             f.write(block)
+            mb=f.tell()//MIB
+            if mb>=last+8:
+                print("Download:",mb,"MiB",flush=True)
+                last=mb
+        require(f.tell()>0 and (length is None or f.tell()==length),"Download unvollständig")
     f.flush()
     f.seek(0)
+    print("Quellarchiv geladen. Git-Objekte und SHA256 werden geprüft.",flush=True)
 
-def package(f):
-    require(os.fstat(f.fileno()).st_size==SIZE and digest(f)==PIN,
-            "ZIP-Größe oder SHA256 stimmt nicht")
-    z = zipfile.ZipFile(f)
-    names = set(z.namelist())
-    require(len(names)==len(z.infolist())==2965, "ZIP-Eintragszahl stimmt nicht")
-    def manifest(name):
-        lines=z.read(name).decode().splitlines()
-        items={line[66:]:line[:64] for line in lines}
-        require(len(lines)==len(items) and all(line[64:66]=="  " for line in lines),
-                "Ungültige Prüfliste")
-        return items
-    allfiles = manifest("SHA256SUMS")
-    runtime = manifest(RUN)
-    require(set(allfiles)==names-{"SHA256SUMS"} and len(runtime)==2947
-            and runtime=={k:v for k,v in allfiles.items() if k.startswith("usr/")}
-            and all(relative(k) for k in runtime), "Ungültiger Installationsumfang")
-    require(runtime[MAIN]=="3f1c63dc6fdaec84c8cbc26574fcf8cfed8b579dc54b09d95e2084fcfb4a9876"
-            and runtime[WEB]=="eda4cb2aac9bb35df7e6a48aa120601ee6612c1bd79e6677d8d78a197cf823b3",
-            "Falsche skin.xml oder webui.py")
-    for n,h in allfiles.items():
-        with z.open(n) as src:
-            require(digest(src)==h, "Paketinhalt fehlerhaft: "+n)
-    print("ZIP-SHA256, 2.965 Einträge und 2.947 Laufzeitdateien geprüft.")
-    return z,runtime
+class SourcePackage:
+    def __init__(self,z,mapping,modes,source,files):
+        self.z=z
+        self.mapping=mapping
+        self.modes=modes
+        self.commit=source["commit"]
+        self.tree=source["tree"]
+        self.files=files
+        self.package_id=hashlib.sha256(
+            json.dumps([self.commit,self.tree,files],sort_keys=True,
+                       separators=(",",":")).encode("utf-8")).hexdigest()
+    def open(self,n):
+        return self.z.open(self.mapping[n])
+    def read(self,n):
+        with self.open(n) as f:
+            return f.read()
+    def getinfo(self,n):
+        return self.z.getinfo(self.mapping[n])
+    def __enter__(self):
+        return self
+    def __exit__(self,*args):
+        self.z.close()
+
+def package(f,source):
+    f.seek(0)
+    z=zipfile.ZipFile(f)
+    try:
+        blobs=source["blobs"]
+        folders=source["folders"]
+        root=source["repo"]+"-"+source["commit"]
+        mapping={}
+        seen=set()
+        members=z.infolist()
+        require(0<len(members)<=MAX_ITEMS+1,"Ungültige ZIP-Eintragszahl")
+        for ent in members:
+            raw=ent.orig_filename
+            require(raw==ent.filename and raw not in seen,"Doppelter oder ungültiger ZIP-Eintrag")
+            seen.add(raw)
+            require(raw.startswith(root+"/"),"Unerwarteter Archiv-Wurzelordner: "+raw)
+            n=raw[len(root)+1:]
+            mode=(ent.external_attr>>16)&0xffff
+            kind=stat.S_IFMT(mode)
+            require(not ent.flag_bits&1,"Verschlüsselter ZIP-Eintrag")
+            if ent.is_dir():
+                name=n.rstrip("/")
+                require(n==name+"/" or not n,"Mehrdeutiger Archivpfad")
+                require((not name or safe_path(name)) and name in folders
+                        and kind in (0,stat.S_IFDIR),"Unzulässiger Archivordner: "+raw)
+                continue
+            require(safe_path(n) and n in blobs and n not in mapping
+                    and kind in (0,stat.S_IFREG) and not mode&0o7000,
+                    "Unzulässige oder unerwartete Archivdatei: "+raw)
+            require(ent.file_size==blobs[n]["size"],"Größe weicht vom Git-Blob ab: "+n)
+            mapping[n]=ent.filename
+        require(set(mapping)==set(blobs),"Dateibestand des Quellarchivs stimmt nicht mit Git überein")
+        files={}
+        modes={}
+        for i,n in enumerate(sorted(blobs),1):
+            obj=blobs[n]
+            git=hashlib.sha1(b"blob "+str(obj["size"]).encode()+b"\0")
+            h=hashlib.sha256()
+            count=0
+            with z.open(mapping[n]) as data:
+                for block in iter(lambda:data.read(CHUNK),b""):
+                    count+=len(block)
+                    require(count<=obj["size"],"ZIP-Datei zu groß: "+n)
+                    if count==len(block):
+                        require(not block.startswith(b"version https://git-lfs.github.com/spec/v1\n"),
+                                "Git-LFS-Zeiger statt tatsächlicher Datei: "+n)
+                    git.update(block)
+                    h.update(block)
+            require(count==obj["size"] and git.hexdigest()==obj["sha"],
+                    "Git-Blob stimmt nicht: "+n)
+            if n in source["runtime"]:
+                files[n]=h.hexdigest()
+                modes[n]=0o755 if obj["mode"]=="100755" else 0o644
+            if i%500==0:
+                print("Geprüft:",i,"/",len(blobs),flush=True)
+        pkg=SourcePackage(z,mapping,modes,source,files)
+        if RUN in mapping:
+            runtime={}
+            for line in pkg.read(RUN).decode("utf-8").splitlines():
+                require(len(line)>66 and line[64:66]=="  " and
+                        re.fullmatch(r"[0-9a-f]{64}",line[:64]) and line[66:] not in runtime,
+                        "Ungültiges optionales Laufzeitmanifest")
+                runtime[line[66:]]=line[:64]
+            require(runtime==files,"Optionales Laufzeitmanifest stimmt nicht")
+        print("Git-Baum und %d/%d Git-Blobs geprüft; %d SHA256-Laufzeitdateien."
+              %(len(blobs),len(blobs),len(files)),flush=True)
+        print("SHA256 der Quellinventarliste:",pkg.package_id,flush=True)
+        return pkg,files
+    except BaseException:
+        z.close()
+        raise
+
 
 def platform():
     info = {}
@@ -267,18 +451,39 @@ def dependencies(z):
             missing.append("speedy_xtraEvent 7.7/"+name)
     if not module(COMP+"Renderer/speedy_xtraPoster.py"):
         missing.append("speedy_xtraPoster")
-    for row in z.read("Dokumentation/Module.tsv").decode().splitlines()[1:]:
-        n,origin,refs=row.split("\t")
-        if origin=="im Paket" or module(n):
-            continue
-        core=MAIN[len("usr/share/enigma2/"):] in refs and origin in ("Image","Bytecode")
-        target=missing if core or n.endswith("/FNCpiLayInfo.py") else optional
-        target.append(Path(n).stem)
-    graphics=sum(not (ROOT/p.lstrip("/")).is_file() for p in
-                 z.read("Dokumentation/Optionale-Grafiken.txt").decode().splitlines())
+    # Repository enthält keine release-spezifischen Dokumentationsdateien.
+    # Fehlende Module werden daher direkt aus der finalen Skin-Datei ermittelt.
+    import xml.etree.ElementTree as ET
+    skin=ET.fromstring(z.read(MAIN))
+    known_core={
+        "Renderer": set("Canvas FixedLabel Label Listbox Picon Pig Pixmap Progress".split()),
+        "Converter": set(("ClockToText ConditionalShowHide EventName EventTime FrontendInfo "
+                          "MovieInfo ProgressToText RemainingToText ServiceInfo ServiceName "
+                          "ServicePosition ServiceTime StringList TemplatedMultiContent "
+                          "TunerInfo ValueBitTest ValueRange FNCpiLayInfo").split())}
+    refs={
+        "Renderer":{e.get("render") for e in skin.iter() if e.get("render")},
+        "Converter":{e.get("type") for e in skin.iter("convert") if e.get("type")}}
+    for category,names in refs.items():
+        for name in sorted(names):
+            require(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*",name),
+                    "Ungültiger Modulname in skin.xml: "+name)
+            n=COMP+category+"/"+name+".py"
+            if n in z.files or module(n):
+                continue
+            (missing if name in known_core[category] else optional).append(category+"/"+name)
+    # Optionale externe Grafiken aus allen mitgelieferten XML-Vorlagen melden.
+    paths=set()
+    for n in z.files:
+        if n.endswith(".xml"):
+            data=z.read(n).decode("utf-8","replace")
+            for path in re.findall(r'["\x27](/usr/[^"\x27<>\r\n]+?\.(?:png|jpg|jpeg|svg))["\x27]',data,re.I):
+                if safe_path(path[1:]) and path[1:] not in z.files:
+                    paths.add(path)
+    graphics=sum(not (ROOT/p[1:]).is_file() for p in paths)
     if optional:
         print("Fehlende Zusatzmodule, betroffene Ansichten meiden:",", ".join(sorted(set(optional))))
-    print("Fehlende optionale Grafiken:",graphics,"von 20. Ausweichvorlagen enthalten.")
+    print("Fehlende externe Grafikpfade:",graphics,"von",len(paths),"(statische Prüfung).")
     require(not missing,"Fehlende Voraussetzungen: "+", ".join(sorted(set(missing))))
     print("Voraussetzungen vorhanden. speedy_xtraEvent 7.7 erkannt. opbitrate muss zur Hardware passen.")
 
@@ -337,7 +542,8 @@ def plan(base,z,files):
     check_room(usage)
     print("Zu ersetzen:",sum(old is not None for h,old in changes.values()),
           "Neu:",sum(old is None for h,old in changes.values()))
-    return dict(package=PIN,changes=changes,dirs=sorted(str(d.relative_to(ROOT)) for d in dirs))
+    return dict(package=z.package_id,source_commit=z.commit,source_tree=z.tree,
+                changes=changes,dirs=sorted(str(d.relative_to(ROOT)) for d in dirs))
 
 def backup(base,plan):
     session=base/(time.strftime("%Y%m%d-%H%M%S")+"-"+os.urandom(4).hex())
@@ -371,7 +577,14 @@ def read_backup(session):
     f=session/"files.json"
     require(checksum(f)==(session/"files.sha256").read_text().strip(),"Sicherungsliste beschädigt")
     plan=json.loads(f.read_text())
-    require(plan["package"]==PIN and 0<len(plan["changes"])<=2947,"Falscher Sicherungsstand")
+    require(isinstance(plan,dict) and isinstance(plan.get("changes"),dict)
+            and 0<len(plan["changes"])<=MAX_ITEMS
+            and re.fullmatch(r"[0-9a-f]{64}",plan.get("package","")),
+            "Falscher Sicherungsstand")
+    if plan["package"]!=LEGACY_PIN:
+        require(re.fullmatch(r"[0-9a-f]{40}",plan.get("source_commit",""))
+                and re.fullmatch(r"[0-9a-f]{40}",plan.get("source_tree","")),
+                "Quellstand der Sicherung fehlt")
     valid_dirs=set()
     for n,(h,old) in plan["changes"].items():
         require(relative(n) and re.fullmatch("[0-9a-f]{64}",h),"Falsches Sicherungsziel")
@@ -456,7 +669,7 @@ def install(base,plan,z,files):
             h,old=plan["changes"][n]
             require(snapshot(ROOT/n)==old,"Zwischenzeitlich geändert: "+n)
             with z.open(n) as src:
-                atomic(ROOT/n,src,h)
+                atomic(ROOT/n,src,h,mode=z.modes[n])
         for n,h in files.items():
             current=snapshot(ROOT/n)
             require(current and current[0]==h,"Installationsprüfung fehlgeschlagen: "+n)
@@ -473,7 +686,7 @@ def install(base,plan,z,files):
             print("ACHTUNG: Rücksicherung unvollständig. GUI nicht neu starten. Sicherung:",
                   session,"Fehler:",e,file=sys.stderr)
         raise
-    print("Installation geprüft: 2947/2947. Rollback-ID:",session.name,flush=True)
+    print("Installation geprüft: %d/%d. Rollback-ID:" % (len(files),len(files)),session.name,flush=True)
 
 def running():
     for p in (ROOT/"proc").glob("[0-9]*/comm"):
@@ -520,9 +733,9 @@ def gui():
 def main():
     parser=argparse.ArgumentParser(prog="sh installer.sh",usage=HELP,add_help=False,allow_abbrev=False)
     parser.add_argument("-h","--help",action="store_true")
-    parser.add_argument("--backup-dir",default=DEFAULT)
+    parser.add_argument("--backup-dir")
     parser.add_argument("--download",action="store_true")
-    parser.add_argument("zip",nargs="?")
+    parser.add_argument("--commit")
     mode=parser.add_mutually_exclusive_group()
     mode.add_argument("--check",action="store_true")
     mode.add_argument("--verify",action="store_true")
@@ -532,11 +745,10 @@ def main():
     if a.help:
         print(HELP)
         return
-    require(not (a.download and a.zip) and not ((a.list or a.rollback is not None)
-            and (a.zip or a.download)),"Unvereinbare Optionen. Siehe --help.")
-    if a.download:
-        require(not any(t in URL for t in ("GITHUB_OWNER","GITHUB_REPOSITORY","RELEASE_TAG")),
-                "GitHub-Platzhalter ist inaktiv. ZIP neben installer.sh legen.")
+    require(not ((a.list or a.rollback is not None) and (a.download or a.commit)),
+            "Unvereinbare Optionen. Siehe --help.")
+    if a.commit:
+        require(re.fullmatch(r"[0-9a-fA-F]{40}",a.commit),"Commit muss 40 Hexzeichen enthalten")
     base=None
     if not a.verify:
         require(os.geteuid()==0,"Für den Receiver ist root erforderlich.")
@@ -549,7 +761,7 @@ def main():
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         except BlockingIOError:
             raise RuntimeError("Ein Installer ist bereits aktiv.")
-        base=storage(a.backup_dir)
+        base=storage(a.backup_dir or DEFAULT)
         history=list(entries(base))
         if a.list:
             for d,state in history:
@@ -569,22 +781,20 @@ def main():
             return
         require(not pending,"Unvollständige Installation. Zuerst --rollback ausführen: "+
                 ", ".join(p.name for p in pending))
-    if a.download:
-        folder=base or Path(tempfile.gettempdir())
-        usage={}
-        room(usage,folder,SIZE,1)
-        check_room(usage)
-        fh=tempfile.TemporaryFile(dir=str(folder))
-    else:
-        src=Path(a.zip) if a.zip else Path(SCRIPT).resolve().with_name(NAME)
-        require(src.is_file(),"Lokale ZIP fehlt: "+str(src))
-        fh=src.open("rb")
-    with fh:
-        if a.download:
-            fetch(fh)
-        z,files=package(fh)
+    if a.verify and a.backup_dir:
+        require(os.geteuid()==0,"Für den Sicherungsspeicher ist root erforderlich.")
+        base=storage(a.backup_dir)
+    folder=base or Path(tempfile.gettempdir())
+    source=resolve_source(a.commit)
+    usage={}
+    room(usage,folder,source["estimate"],1)
+    check_room(usage)
+    with tempfile.TemporaryFile(dir=str(folder)) as fh:
+        fetch(fh,source)
+        z,files=package(fh,source)
         with z:
             if a.verify:
+                print("Quellprüfung abgeschlossen. Keine Laufzeitdatei geändert.")
                 return
             dependencies(z)
             todo=plan(base,z,files)
@@ -592,7 +802,7 @@ def main():
                 print("Vorprüfung abgeschlossen. Keine Laufzeitdatei geändert.")
                 return
             if not todo["changes"]:
-                print("Alle 2947 Dateien sind bereits aktuell.")
+                print("Alle %d Dateien sind bereits aktuell." % len(files))
                 return
             print("Sicherungsordner:",base)
             if not ask("Image gesichert, keine Aufnahme und keine anderen Änderungen aktiv?","INSTALLIEREN"):
