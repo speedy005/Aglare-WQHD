@@ -46,8 +46,8 @@ MYIPFILE = "/tmp/myip.txt"
 MYFLAGFILE = "/tmp/myflag.png"
 IP_JS_FILE = "/tmp/ip.js"
 
-NOVPNFILE = "/usr/share/enigma2/Aglare-WQHD/samba/novpn.txt"
-ISVPNFILE = "/usr/share/enigma2/Aglare-WQHD/samba/isvpn.txt"
+NOVPNFILE = "/usr/share/enigma2/Aglare-FHD/samba/novpn.txt"
+ISVPNFILE = "/usr/share/enigma2/Aglare-FHD/samba/isvpn.txt"
 
 IP_CACHE_TIME = 300
 IPCHECKER_CACHE_TIME = 3600
