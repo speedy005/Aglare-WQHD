@@ -1,0 +1,6 @@
+<skin>
+  <screen name="AglareOptionalTMBD" flags="wfNoBorder">
+    <widget conditional="starsbg" alphatest="blend" name="starsbg" scale="1" pixmap="Aglare-WQHD/star/star_back.png" position="1808,821" size="280,28" zPosition="2" />
+    <widget conditional="stars" name="stars" scale="1" pixmap="Aglare-WQHD/star/star.png" position="1808,821" size="280,28" transparent="1" zPosition="3" alphatest="blend" />
+  </screen>
+</skin>

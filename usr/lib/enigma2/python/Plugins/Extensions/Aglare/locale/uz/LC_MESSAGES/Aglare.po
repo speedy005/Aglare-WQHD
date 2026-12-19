@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s kalit import qilindi!"
+
+msgid "1 poster"
+msgstr "1 ta plakat"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA-ni yoqish/o‘chirish"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE-ni yoqish/o'chirish"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB-ni yoqish/o‘chirish"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOVni yoqish/o‘chirish"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMMETVni yoqish/o‘chirish"
+
+msgid "Activate/Deactivate {}"
+msgstr "Yoqish/o‘chirish {}"
+
+msgid "Add"
+msgstr "Qo'shish"
+
+msgid "All png are removed from folder!"
+msgstr "Barcha png papkadan olib tashlandi!"
+
+msgid "Automatic"
+msgstr "Avtomatik"
+
+msgid "Automatic download of backdrop"
+msgstr "Fon rasmi avtomatik yuklab olish"
+
+msgid "Automatic download of poster"
+msgstr "Avtomatik plakat yuklab olish"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "EPG asosida sevimli tadbirlar uchun fonni avtomatik ravishda olib keling"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "EPG asosida sevimli voqealar uchun plakatlarni avtomatik ravishda olib keling"
+
+msgid "Back"
+msgstr "Orqaga"
+
+msgid "Backdrop"
+msgstr "Fon"
+
+msgid "Backdrop download error: {}"
+msgstr "Orqa fon lavhasini yuklab olish xatosi: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Qora"
+
+msgid "Blue"
+msgstr "Moviy"
+
+msgid "Brown"
+msgstr "Jigarrang"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "Channel Description Color:"
+msgstr "Kanal tavsifi rangi:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanalning oldingi rangi:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Tanlangan kanal tavsifi Rang:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Kanal tanlangan oldingi fon rangi:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanalni tanlash uslubi:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Shahar"
+
+msgid "Color Style:"
+msgstr "Rang uslubi:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Avtomatik posterni yuklab olishni boshlashdan oldin kechikish vaqtini (daqiqalarda) sozlang"
+
+msgid "Crimson"
+msgstr "Qip-qizil"
+
+msgid "Customization tool for %s Skin"
+msgstr "%s terisi uchun moslashtirish vositasi"
+
+msgid "Dark Green"
+msgstr "Toʻq yashil"
+
+msgid "Default"
+msgstr "Standart"
+
+msgid "Del Line"
+msgstr "Del liniyasi"
+
+msgid "Delete"
+msgstr "Oʻchirish"
+
+msgid "Download error: {}"
+msgstr "Yuklab olish xatosi: {}"
+
+msgid "Download in progress"
+msgstr "Yuklab olish davom etmoqda"
+
+msgid "Download now backdrop"
+msgstr "Hozir fon lavhasini yuklab oling"
+
+msgid "Download now poster"
+msgstr "Hozir afishani yuklab oling"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare yuklab olinmoqda..."
+
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Enable Display Genre icons:"
+msgstr "Displey janri belgilarini yoqish:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Displey infoEventsni yoqish:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "XMC posterini ko‘rsatishni yoqish:"
+
+msgid "Enable Parental Icons:"
+msgstr "Ota-ona piktogrammalarini yoqish:"
+
+msgid "Enable Rating Star:"
+msgstr "Baho yulduzini yoqish:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Takroriy qidiruvlarni tezlashtirish uchun hodisani yuklab olish paytida keshlashni yoqing yoki o'chiring."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Axborot vidjetida kengaytirilgan tadbir ma’lumotlarini, jumladan, to‘liq aktyorlar, ekipaj, syujet tafsilotlari va boshqa metama’lumotlarni ko‘rsatishni yoqing."
+
+msgid "Error downloading files!"
+msgstr "Fayllarni yuklab olishda xatolik yuz berdi!"
+
+msgid "Error loading: {}"
+msgstr "Yuklashda xatolik: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Xato {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Xato: {}"
+
+msgid "EventView Style:"
+msgstr "EventView uslubi:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Afishalar"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Chiqish"
+
+msgid "File Commander - Addon"
+msgstr "Fayl qo'mondon - Addon"
+
+msgid "File {} not found or empty"
+msgstr "{} fayli topilmadi yoki boʻsh"
+
+msgid "Green"
+msgstr "Yashil"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "{0} kaliti {1} dan import qilinsinmi?"
+
+msgid "Info..."
+msgstr "Ma'lumot..."
+
+msgid "InfoBar Date:"
+msgstr "Infobar sanasi:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Infobar uslubi:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar ob-havo:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Infobar_Sana"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNob-havo"
+
+msgid "Infobar_NO_Date"
+msgstr "Infobar_NO_Sana"
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr "Infobar_OAWhavo"
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Yangilanishlar oʻrnatilmoqda..."
+
+msgid "Key empty"
+msgstr "Kalit boʻsh"
+
+msgid "Key {} successfully loaded!"
+msgstr "{} kaliti muvaffaqiyatli yuklandi!"
+
+msgid "KhalidArtboldRegular"
+msgstr "XolidArtbold Muntazam"
+
+msgid "LightGray"
+msgstr "Ochiq kulrang"
+
+msgid "LimeGreen"
+msgstr "Ohak yashil"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "/tmp/{}key.txt dan yuklang"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Mahalliy tuzilma ({}) server tuzilmasidan ({}) yangiroq."
+
+msgid "Location code"
+msgstr "Joylashuv kodi"
+
+msgid "MSN location search result"
+msgstr "MSN joylashuv qidiruvi natijasi"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Yalpiz"
+
+msgid "No active providers enabled"
+msgstr "Hech qanday faol provayder yoqilmagan"
+
+msgid "OFF"
+msgstr "O‘CHIRIB"
+
+msgid "OK"
+msgstr "KELISHDIKMI"
+
+msgid "OMDB Only"
+msgstr "Faqat OMDB"
+
+msgid "ON"
+msgstr ""
+
+msgid "Off"
+msgstr "Oʻchirilgan"
+
+msgid "Orange"
+msgstr "Apelsin"
+
+msgid "Personal API key for {}"
+msgstr "{} uchun shaxsiy API kaliti"
+
+msgid "Pink"
+msgstr "Pushti"
+
+msgid "Please enter a valid city name."
+msgstr "Yaroqli shahar nomini kiriting."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Shahar uchun yaroqli joylashuv kodini kiriting."
+
+msgid "Poster download error: {}"
+msgstr "Posterni yuklab olish xatosi: {}"
+
+msgid "Purple"
+msgstr "Binafsha"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Haqiqatan ham ushbu WeatherPlugin yozuvi o'chirilsinmi?"
+
+msgid "Red"
+msgstr "Qizil"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Barcha png ni olib tashlang (plakat - fon) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "GUI hozir qayta ishga tushirilsinmi?"
+
+msgid "Save"
+msgstr "Saqlash"
+
+msgid "Search Code"
+msgstr "Qidiruv kodi"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Ikkinchi Infobar_MSNob-havo"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Ikkinchi Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Ikkinchi Infobar_OAWhavo"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Ikkinchi ma'lumot paneli posteri:"
+
+msgid "SecondInfobar Style:"
+msgstr "Ikkinchi ma'lumot paneli uslubi:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar ob-havo:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI yorug'ligi"
+
+msgid "Select Your Font:"
+msgstr "Shriftingizni tanlang:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Fon lavhasini yuklab olish uchun vaqtni bizning daqiqaga belgilang"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Posterni yuklab olish uchun vaqtni bizning daqiqaga belgilang"
+
+msgid "Settings Apikey Server"
+msgstr "Apikey server sozlamalari"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Aglare Skin Info-ni sozlash"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Har bir voqea janrini ifodalovchi piktogrammalarni ko'rsatish (masalan, jang, komediya, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Kontent reytingi va yoshga mosligini ko'rsatish uchun tadbirlarda ota-ona ko'rsatmalari piktogrammalarini ko'rsating."
+
+msgid "Show poster from movie in local folder"
+msgstr "Mahalliy papkada filmning afishasini ko'rsatish"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Teri uslubi:"
+
+msgid "SnowWhite"
+msgstr "Oppoq oy"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Darhol fon lavhasini yuklab olishni boshlang"
+
+msgid "Start downloading poster immediately"
+msgstr "Posterni darhol yuklab olishni boshlang"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Uslub 2"
+
+msgid "Style3"
+msgstr "Uslub 3"
+
+msgid "Style4"
+msgstr "Uslub 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "E2iplayer terilarini qo'llab-quvvatlash:"
+
+msgid "System"
+msgstr "Tizim"
+
+msgid "TMDB Only"
+msgstr "Faqat TMDB"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "%s fayli boʻsh."
+
+msgid "The file %s was not found."
+msgstr "%s fayli topilmadi."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ushbu operatsiya tanlangan reyting manbasiga asoslangan voqealar uchun reyting yulduzlarini ko'rsatish imkonini beradi."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ushbu operatsiyani bajarish jild qurilmasidan barcha pngni olib tashlaydi (Poster-fon)"
+
+msgid "Tomato"
+msgstr "Pomidor"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Yangilash URL manzili ishga tushirilmagan plaginni avval plaginlar menyusidan bir marta oching."
+
+msgid "Update check failed: {}"
+msgstr "Yangilanish tekshirilmadi: {}"
+
+msgid "Update package not found!"
+msgstr "Yangilash paketi topilmadi!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar uslubi:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: yozuvni tahrirlash"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: yozuvlar ro'yxati"
+
+msgid "White"
+msgstr "Oq"
+
+msgid "YellowGreen"
+msgstr "Sariq yashil"
+
+msgid "You already have the latest version ({})."
+msgstr "Sizda allaqachon oxirgi versiya ({}) mavjud."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Joylashuv kodini qidirishdan oldin siz haqiqiy shahar nomini kiritishingiz kerak."
+
+msgid "imperial system"
+msgstr "imperiya tizimi"
+
+msgid "metric system"
+msgstr "metrik tizim"
+
+msgid "play/show Files"
+msgstr "Fayllarni o'ynatish/ko'rsatish"
+
+msgid "volume2"
+msgstr "hajmi 2"

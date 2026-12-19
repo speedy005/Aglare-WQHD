@@ -1,0 +1,6 @@
+<skin>
+  <screen name="AglareOptionalIMDb" flags="wfNoBorder">
+    <widget conditional="starsbg" name="starsbg" position="1613,1035" size="280,28" scale="1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_empty.png" zPosition="2" alphatest="on" transparent="1" />
+    <widget conditional="stars" name="stars" position="1613,1035" size="280,28" scale="1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_filled.png" zPosition="3" transparent="1" alphatest="on" />
+  </screen>
+</skin>

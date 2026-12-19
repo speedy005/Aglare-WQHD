@@ -1,0 +1,9 @@
+
+    <!--posters-->
+    <widget source="session.Event_Now" render="speedy_xtraPoster" position="53,573" size="320,480" cornerRadius="19" zPosition="1" borderWidth="1" borderColor="igsd" />
+    <widget source="session.Event_Now" render="speedy_xtraPoster" nexts="1" position="2187,573" size="320,480" cornerRadius="19" zPosition="1" borderWidth="1" borderColor="igsd" />
+    <widget source="session.Event_Now" render="AglareLogoX" position="400,853" size="400,200" zPosition="95" />
+    <widget source="session.Event_Now" render="AglareLogoX" position="1760,853" size="400,200" nexts="1" zPosition="95" />
+    <widget source="session.Event_Now" render="AgpStarX" position="80,533" size="267,27" transparent="1" zPosition="22" />
+    <widget source="session.Event_Next" render="AgpStarX" position="2213,533" size="267,27" transparent="1" zPosition="22" />
+    <!--widget source="session.Event_Now" render="AglareInfoEvents" display="poster_right" position="300,550" size="580,230" font="Regular;20" transparent="1" zPosition="5" /-->

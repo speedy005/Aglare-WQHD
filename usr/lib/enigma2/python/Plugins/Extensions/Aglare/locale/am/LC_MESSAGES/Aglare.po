@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:27+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Amharic\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s ቁልፍ መጥቷል!"
+
+msgid "1 poster"
+msgstr "1 ፖስተር"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMAን ያንቁ/አቦዝን"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLEን አንቃ/አቦዝን"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDBን አግብር/አቦዝን"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOVን አግብር/አቦዝን"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMMETVን አግብር/አቦዝን"
+
+msgid "Activate/Deactivate {}"
+msgstr "አግብር/አቦዝን {}"
+
+msgid "Add"
+msgstr "አክል"
+
+msgid "All png are removed from folder!"
+msgstr "ሁሉም png ከአቃፊ ተወግደዋል!"
+
+msgid "Automatic"
+msgstr "አውቶማቲክ"
+
+msgid "Automatic download of backdrop"
+msgstr "የbackdrop በራስ-ሰር ማውረድ"
+
+msgid "Automatic download of poster"
+msgstr "ፖስተር በራስ ሰር ማውረድ"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "በEPG ላይ ተመስርተው ለሚወዷቸው ዝግጅቶች በራስ-ሰር backdrop ያንሱ"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "በEPG ላይ ተመስርተው ለተወዳጅ ዝግጅቶች ፖስተሮችን በራስ ሰር ያውጡ"
+
+msgid "Back"
+msgstr "ተመለስ"
+
+msgid "Backdrop"
+msgstr ""
+
+msgid "Backdrop download error: {}"
+msgstr "የBackdrop ማውረድ ስህተት፡ {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "ጥቁር"
+
+msgid "Blue"
+msgstr "ሰማያዊ"
+
+msgid "Brown"
+msgstr "ብናማ"
+
+msgid "Cancel"
+msgstr "ሰርዝ"
+
+msgid "Channel Description Color:"
+msgstr "የሰርጥ መግለጫ ቀለም፡-"
+
+msgid "Channel Foreground Color:"
+msgstr "የሰርጥ የፊት ገጽ ቀለም፡"
+
+msgid "Channel Selected Description Color:"
+msgstr "የተመረጠ ሰርጥ መግለጫ ቀለም፡-"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "ቻናል የተመረጠ የፊት ቀለም፡"
+
+msgid "ChannelSelection Style:"
+msgstr "የሰርጥ ምርጫ ቅጥ፡"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "የሰርጥ ምርጫ_1_ፖስተር_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "የሰርጥ ምርጫ_1_ፖስተር_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "የሰርጥ ምርጫ_4_ፖስተሮች_EX"
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "የሰርጥ ምርጫ_4_ፖስተሮች_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "የሰርጥ ምርጫ_6_ፖስተሮች_EX"
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "የሰርጥ ምርጫ_6_ፖስተሮች_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "የቻናል ምርጫ_BackDrop_H_EX"
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "የቻናል ምርጫ_BackDrop_H_PX"
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "የቻናል ምርጫ_BackDrop_V_PX"
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "የሰርጥ ምርጫ_NO_ፖስተሮች"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "የሰርጥ ምርጫ_NO_Posters_NO_Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "የቻናል ምርጫ_ትልቅ_ሚኒ_ቲቪ"
+
+msgid "City"
+msgstr "ከተማ"
+
+msgid "Color Style:"
+msgstr "የቀለም ቅጥ"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "አውቶማቲክ ፖስተር ማውረድ ከመጀመርዎ በፊት የመዘግየቱን ጊዜ (በደቂቃዎች ውስጥ) ያዋቅሩ"
+
+msgid "Crimson"
+msgstr "ክሪምሰን"
+
+msgid "Customization tool for %s Skin"
+msgstr "ለ%s ቆዳ ማበጀት መሳሪያ"
+
+msgid "Dark Green"
+msgstr "ጥቁር አረንጓዴ"
+
+msgid "Default"
+msgstr "ነባሪ"
+
+msgid "Del Line"
+msgstr "ዴል መስመር"
+
+msgid "Delete"
+msgstr "ሰርዝ"
+
+msgid "Download error: {}"
+msgstr "የማውረድ ስህተት፡ {}"
+
+msgid "Download in progress"
+msgstr "ማውረድ በሂደት ላይ ነው።"
+
+msgid "Download now backdrop"
+msgstr "አሁን ያውርዱ backdrop"
+
+msgid "Download now poster"
+msgstr "አሁን ፖስተር አውርድ"
+
+msgid "Downloading Aglare..."
+msgstr "Aglareን በማውረድ ላይ..."
+
+msgid "Edit"
+msgstr "አርትዕ"
+
+msgid "Enable Display Genre icons:"
+msgstr "የማሳያ ዘውግ አዶዎችን አንቃ፡-"
+
+msgid "Enable Display InfoEvents:"
+msgstr "የማሳያ መረጃ ክስተቶችን አንቃ፡-"
+
+msgid "Enable Display XMC Poster:"
+msgstr "ማሳያ XMC ፖስተር አንቃ፡-"
+
+msgid "Enable Parental Icons:"
+msgstr "የወላጅ አዶዎችን አንቃ፡"
+
+msgid "Enable Rating Star:"
+msgstr "የኮከብ ደረጃን አንቃ፡"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "ተደጋጋሚ ፍለጋዎችን ለማፋጠን በክስተቱ በሚወርድበት ጊዜ መሸጎጫውን አንቃ ወይም አሰናክል።"
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "በመረጃ መግብር ውስጥ ሙሉ ተዋናዮችን፣ የቡድን አባላትን፣ የፕላን ዝርዝሮችን እና ሌላ ሜታዳታን ጨምሮ የተራዘመ የክስተት መረጃን ማሳየትን ያንቁ።"
+
+msgid "Error downloading files!"
+msgstr "ፋይሎችን ማውረድ ላይ ስህተት!"
+
+msgid "Error loading: {}"
+msgstr "በመጫን ላይ ስህተት፡ {}"
+
+msgid "Error {0}: {1}"
+msgstr "ስህተት {0}፡ {1}"
+
+msgid "Error: {}"
+msgstr "ስህተት፡ {}"
+
+msgid "EventView Style:"
+msgstr "የክስተት እይታ ቅጥ፡"
+
+msgid "EventView_7_Posters"
+msgstr "የክስተት እይታ_7_ፖስተሮች"
+
+msgid "EventView_NO_Posters"
+msgstr "የክስተት እይታ_NO_ፖስተሮች"
+
+msgid "Exit"
+msgstr "ውጣ"
+
+msgid "File Commander - Addon"
+msgstr "የፋይል አዛዥ - አዶን"
+
+msgid "File {} not found or empty"
+msgstr "ፋይል {} አልተገኘም ወይም ባዶ"
+
+msgid "Green"
+msgstr "አረንጓዴ"
+
+msgid "Greta"
+msgstr "ግሬታ"
+
+msgid "HandelGotD"
+msgstr "ሃንዴል ጎትዲ"
+
+msgid "Import key {0} from {1}?"
+msgstr "ቁልፍ {0} ከ{1} ይምጣ?"
+
+msgid "Info..."
+msgstr "መረጃ..."
+
+msgid "InfoBar Date:"
+msgstr "የመረጃ አሞሌ ቀን፡-"
+
+msgid "InfoBar ECM:"
+msgstr "የመረጃ አሞሌ ECM፡"
+
+msgid "InfoBar PosterX:"
+msgstr "InfoBar PosterX፡"
+
+msgid "InfoBar Style:"
+msgstr "የመረጃ አሞሌ ዘይቤ፡"
+
+msgid "InfoBar Weather:"
+msgstr "የመረጃ አሞሌ የአየር ሁኔታ፡-"
+
+msgid "InfoBar Xtraevent:"
+msgstr "የመረጃ አሞሌ Xtraevent"
+
+msgid "Infobar_Date"
+msgstr "የመረጃ አሞሌ_ቀን"
+
+msgid "Infobar_MSNWeather"
+msgstr "የመረጃ አሞሌ_MSNየአየር ሁኔታ"
+
+msgid "Infobar_NO_Date"
+msgstr "የመረጃ አሞሌ_NO_ቀን"
+
+msgid "Infobar_NO_Weather"
+msgstr "የመረጃ አሞሌ_NO_አየር ሁኔታ"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "ኢንስ መስመር"
+
+msgid "Installing updates..."
+msgstr "ዝማኔዎችን በመጫን ላይ..."
+
+msgid "Key empty"
+msgstr "ቁልፍ ባዶ"
+
+msgid "Key {} successfully loaded!"
+msgstr "ቁልፍ {} በተሳካ ሁኔታ ተጭኗል!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtbold መደበኛ"
+
+msgid "LightGray"
+msgstr "ፈካ ያለ ግራጫ"
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "ከ /tmp/{}key.txt ጫን"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "የአካባቢ ግንባታ ({}) ከአገልጋይ ግንባታ ({}) የበለጠ አዲስ ነው።"
+
+msgid "Location code"
+msgstr "የአካባቢ ኮድ"
+
+msgid "MSN location search result"
+msgstr "የ MSN አካባቢ ፍለጋ ውጤት"
+
+msgid "MV Boli"
+msgstr "ኤምቪ ቦሊ"
+
+msgid "Magenta"
+msgstr "ማጄንታ"
+
+msgid "Mint"
+msgstr "ሚንት"
+
+msgid "No active providers enabled"
+msgstr "ምንም ንቁ አቅራቢዎች አልነቁም።"
+
+msgid "OFF"
+msgstr "ጠፍቷል"
+
+msgid "OK"
+msgstr "እሺ"
+
+msgid "OMDB Only"
+msgstr "OMDB ብቻ"
+
+msgid "ON"
+msgstr "በርቷል"
+
+msgid "Off"
+msgstr "ጠፍቷል"
+
+msgid "Orange"
+msgstr "ብርቱካናማ"
+
+msgid "Personal API key for {}"
+msgstr "የግል ኤፒአይ ቁልፍ ለ{}"
+
+msgid "Pink"
+msgstr "ሮዝ"
+
+msgid "Please enter a valid city name."
+msgstr "እባክዎ የሚሰራ የከተማ ስም ያስገቡ።"
+
+msgid "Please enter a valid location code for the city."
+msgstr "እባክዎ ለከተማው የሚሰራ የአካባቢ ኮድ ያስገቡ።"
+
+msgid "Poster download error: {}"
+msgstr "የፖስተር ማውረድ ስህተት፡ {}"
+
+msgid "Purple"
+msgstr "ሐምራዊ"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "ይህ የአየር ሁኔታ ፕለጊን ግቤት በእርግጥ ይሰረዝ?"
+
+msgid "Red"
+msgstr "ቀይ"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "ሁሉንም png አስወግድ (ፖስተር - backdrop) (እሺ)"
+
+msgid "Restart GUI now?"
+msgstr "GUI አሁን እንደገና ይጀመር?"
+
+msgid "Save"
+msgstr "አስቀምጥ"
+
+msgid "Search Code"
+msgstr "የፍለጋ ኮድ"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "ሁለተኛ መረጃ አሞሌ_MSNየአየር ሁኔታ"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "ሁለተኛ የመረጃ አሞሌ_NO_አየር ሁኔታ"
+
+msgid "Second Infobar_OAWeather"
+msgstr "ሁለተኛ Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr "ሁለተኛ ኢንፎባር ፖስተርክስ፡"
+
+msgid "SecondInfobar Style:"
+msgstr "ሁለተኛ የመረጃ አሞሌ ቅጥ፡"
+
+msgid "SecondInfobar Weather:"
+msgstr "ሁለተኛ የመረጃ አሞሌ የአየር ሁኔታ፡-"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "ሁለተኛ መረጃ አሞሌ Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Segoe UI ብርሃን"
+
+msgid "Select Your Font:"
+msgstr "የእርስዎን ፊደል ይምረጡ፡-"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "ለBackdrop ማውረድ ጊዜያችንን አዘጋጅ"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "ፖስተር ለማውረድ ጊዜያችንን አዘጋጅ"
+
+msgid "Settings Apikey Server"
+msgstr "የApikey አገልጋይ ቅንብሮች"
+
+msgid "Setup Aglare Skin Info"
+msgstr "የAglare የቆዳ መረጃን ያዋቅሩ"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "የእያንዳንዱን ክስተት ዘውግ የሚወክሉ አዶዎችን አሳይ (ለምሳሌ፦ ድርጊት፣ አስቂኝ፣ ድራማ)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "የይዘት ደረጃን እና የዕድሜን ተስማሚነት ለማመልከት በክስተቶች ላይ የወላጅ መመሪያ አዶዎችን አሳይ።"
+
+msgid "Show poster from movie in local folder"
+msgstr "ከፊልም ፖስተር በአካባቢያዊ አቃፊ ውስጥ አሳይ"
+
+msgid "Sienna"
+msgstr "ሲዬና"
+
+msgid "Skin Style:"
+msgstr "የቆዳ ዘይቤ፡"
+
+msgid "SnowWhite"
+msgstr "በረዶ ነጭ"
+
+msgid "Start downloading backdrop immediately"
+msgstr "backdropን ወዲያውኑ ማውረድ ጀምር"
+
+msgid "Start downloading poster immediately"
+msgstr "ፖስተር ወዲያውኑ ማውረድ ይጀምሩ"
+
+msgid "SteelBlue"
+msgstr "ብረት ሰማያዊ"
+
+msgid "Style2"
+msgstr "ቅጥ2"
+
+msgid "Style3"
+msgstr "ቅጥ3"
+
+msgid "Style4"
+msgstr "ቅጥ4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "E2iplayer ቆዳዎችን ይደግፉ፡"
+
+msgid "System"
+msgstr "ስርዓት"
+
+msgid "TMDB Only"
+msgstr "TMDB ብቻ"
+
+msgid "Teal"
+msgstr "ሻይ"
+
+msgid "The file %s is empty."
+msgstr "%s ፋይሉ ባዶ ነው።"
+
+msgid "The file %s was not found."
+msgstr "%s ፋይል አልተገኘም።"
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "ይህ ክዋኔ በተመረጠው የደረጃ አሰጣጥ ምንጭ ላይ በመመስረት የክስተቶች ደረጃ አሰጣጥ ኮከቦችን ለማሳየት ያስችላል።"
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "ይህ ክዋኔ ሁሉንም png ከአቃፊ መሳሪያ (Poster-Backdrop) ያስወግዳል"
+
+msgid "Tomato"
+msgstr "ቲማቲም"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "የዝማኔ ዩአርኤል አልተጀመረም ፕለጊኑን አንዴ ከፕለጊኖች ሜኑ መጀመሪያ ይክፈቱት።"
+
+msgid "Update check failed: {}"
+msgstr "የዝማኔ ፍተሻ አልተሳካም፦ {}"
+
+msgid "Update package not found!"
+msgstr "የዝማኔ ጥቅል አልተገኘም!"
+
+msgid "VolumeBar Style:"
+msgstr "የድምጽ አሞሌ ቅጥ፡"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin፡ ግቤትን ያርትዑ"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin፡ የመግቢያ ዝርዝር"
+
+msgid "White"
+msgstr "ነጭ"
+
+msgid "YellowGreen"
+msgstr "ቢጫ አረንጓዴ"
+
+msgid "You already have the latest version ({})."
+msgstr "አስቀድመው የቅርብ ጊዜ ስሪት ({}) አልዎት።"
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "የአካባቢ ኮዱን ከመፈለግዎ በፊት የሚሰራ የከተማ ስም ማስገባት ያስፈልግዎታል።"
+
+msgid "imperial system"
+msgstr "ኢምፔሪያል ስርዓት"
+
+msgid "metric system"
+msgstr "የሜትሪክ ስርዓት"
+
+msgid "play/show Files"
+msgstr "ፋይሎችን አጫውት/አሳይ"
+
+msgid "volume2"
+msgstr "ጥራዝ 2"

@@ -1,0 +1,15 @@
+
+    <!--posters-->
+  <widget source="session.Event_Now" render="speedy_xtraPoster" position="53,560" size="320,480" cornerRadius="19" zPosition="1" borderWidth="1" borderColor="igsd" />
+  <widget source="session.Event_Now" render="speedy_xtraPoster" nexts="1" position="2187,560" size="320,480" cornerRadius="19" zPosition="1" borderWidth="1" borderColor="igsd" />
+  <widget source="session.Event_Now" render="AglareLogoX" position="53,395" size="320,160" zPosition="95" />
+  <widget source="session.Event_Now" render="AglareLogoX" nexts="1" position="2187,395" size="320,160" zPosition="95" />
+  <widget source="session.Event_Now" render="AglareInfoEvents" display="poster_right" position="400,733" size="773,307" font="Regular;27" transparent="1" zPosition="5" />
+  <widget source="session.Event_Now" render="AgpStarX" position="80,1045" size="267,27" transparent="1" zPosition="22" />
+  <widget source="session.Event_Next" render="AgpStarX" position="2213,1045" size="267,27" transparent="1" zPosition="22" />
+  <widget source="session.Event_Now" render="AglareParental" position="299,960" size="67,67" zPosition="99" transparent="1" alphatest="blend" />
+  <widget source="session.Event_Now" render="AglareParental" nexts="1" position="2195,960" size="67,67" zPosition="99" transparent="1" alphatest="blend" />
+  <widget source="session.Event_Now" render="AglareCast" cast="0" position="400,587" size="107,133" cornerRadius="19" zPosition="1" />
+  <widget source="session.Event_Now" render="AglareCast" cast="1" position="520,587" size="107,133" cornerRadius="19" zPosition="1" />
+  <widget source="session.Event_Now" render="AglareCast" cast="2" position="640,587" size="107,133" cornerRadius="19" zPosition="1" />
+  <widget source="session.Event_Now" render="AglareCompany" company="0" position="101,324" size="200,67" zPosition="5" transparent="1" alphatest="on" />

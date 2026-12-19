@@ -1,0 +1,1508 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aglare\n"
+"POT-Creation-Date: 2025-11-23 21:23+0100\n"
+"PO-Revision-Date: 2025-12-19 01:14+0200\n"
+"Last-Translator: \n"
+"Language-Team: giorbak\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: api_config.py\n"
+"X-Poedit-SearchPath-1: DownloadControl.py\n"
+"X-Poedit-SearchPath-2: plugin.py\n"
+
+msgid "%s key imported!"
+msgstr "Το κλειδί %s εισήχθη!"
+
+msgid "1 poster"
+msgstr "1 αφίσα"
+
+msgid "ALL1"
+msgstr ""
+
+msgid "ALL2"
+msgstr ""
+
+msgid "API Key Search"
+msgstr "Αναζήτηση κλειδιού API"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Ενεργοποίηση/Απενεργοποίηση ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Ενεργοποίηση/Απενεργοποίηση GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Ενεργοποίηση/Απενεργοποίηση IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Ενεργοποίηση/Απενεργοποίηση MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Ενεργοποίηση/Απενεργοποίηση PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Ενεργοποίηση/Απενεργοποίηση {}"
+
+msgid "Add"
+msgstr "Προσθέτω"
+
+msgid "Aero Slate"
+msgstr ""
+
+msgid "All png are removed from folder!"
+msgstr "Όλα τα png αφαιρέθηκαν από τον φάκελο!"
+
+msgid "Anthracite Blue"
+msgstr "Μπλε ανθρακί"
+
+msgid "Arctic Blue Gray"
+msgstr "Αρκτική Μπλε Γκρι"
+
+msgid "Ash Fog"
+msgstr "Ομίχλη τέφρας"
+
+msgid "Asphalt Blue"
+msgstr "Μπλε ασφάλτου"
+
+msgid "Automatic"
+msgstr "Αυτόματα"
+
+msgid "Automatic download of backdrop"
+msgstr "Αυτόματη λήψη σκηνικού"
+
+msgid "Automatic download of poster"
+msgstr "Αυτόματη λήψη αφίσας"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Αυτόματη λήψη σκηνικού για αγαπημένα προγράμματα με βάση το EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Αυτόματη λήψη αφισών για αγαπημένα προγράμματα με βάση το EPG"
+
+#, fuzzy
+msgid "Back"
+msgstr "Σκηνικό"
+
+msgid "Backdrop"
+msgstr "Σκηνικό"
+
+msgid "Backdrop download error: {}"
+msgstr "Σφάλμα λήψης σκηνικού: {}"
+
+msgid "Backup Folder (Press OK to change)"
+msgstr "Φάκελος αντιγράφων ασφαλείας (Πατήστε OK για αλλαγή)"
+
+msgid "BebasNeue"
+msgstr "BebasNeue"
+
+msgid "Bitrate Unit:"
+msgstr "Μονάδα ρυθμού bit:"
+
+msgid "Black"
+msgstr "Μαύρο"
+
+msgid "Blue"
+msgstr "Μπλε"
+
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Μπλε"
+
+msgid "Blue Charcoal"
+msgstr "Μπλε κάρβουνο"
+
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Μπλε"
+
+msgid "Blue Granite"
+msgstr "Μπλε Γρανίτης"
+
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Μπλε"
+
+msgid "Blue Gray 700"
+msgstr "Μπλε γκρι 700"
+
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Μπλε"
+
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Μπλε"
+
+msgid "Blue Smoke"
+msgstr "Μπλε καπνός"
+
+msgid "Brick Red"
+msgstr "Κόκκινο τούβλο"
+
+msgid "Bronze Night"
+msgstr "Χάλκινη Νύχτα"
+
+msgid "Brown"
+msgstr "Καφέ"
+
+#, fuzzy
+msgid "Brown Night"
+msgstr "Καφέ"
+
+msgid "Burgundy Night"
+msgstr "Βουργουνδία Νύχτα"
+
+msgid "Buttons background color."
+msgstr "Χρώμα φόντου κουμπιών."
+
+msgid "CD"
+msgstr ""
+
+msgid "CD1"
+msgstr ""
+
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + Πρωτόκολλο + Διακομιστής + Ώρα ECM"
+
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr "Caid + Αναγνώστης + Πρωτόκολλο + Διακομιστής + Ώρα ECM"
+
+msgid "Cancel"
+msgstr "Ματαίωση"
+
+msgid "Carbon Gray"
+msgstr "Carbon Grey"
+
+msgid "Channel Description Color:"
+msgstr "Χρώμα περιγραφής καναλιών:"
+
+msgid "Channel Foreground Color:"
+msgstr "Χρώμα προσκήνιου καναλιών:"
+
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Χρώμα προσκήνιου καναλιών:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Χρώμα περιγραφής επιλεγμένου καναλιού:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Χρώμα προσκήνιου επιλεγμένου καναλιού:"
+
+msgid "ChannelSelection Style:"
+msgstr "Στυλ επιλογής καναλιών:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Στυλ επιλογής καναλιών:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Επιλογή καναλιών_4 αφίσες X"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Επιλογή καναλιών_6 αφίσες X"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Επιλογή καναλιών_Χωρίς αφίσες"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Επιλογή καναλιών_1 αφίσα EX"
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Επιλογή καναλιών_1 αφίσα X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "Επιλογή καναλιών_4 αφίσες EX"
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Επιλογή καναλιών_4 αφίσες X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "Επιλογή καναλιών_6 αφίσες EX"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Επιλογή καναλιών_6 αφίσες X"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Επιλογή καναλιών_6 αφίσες X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "Επιλογή καναλιών_Οριζόντιο σκηνικό_EX"
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "Επιλογή καναλιών_Οριζόντιο σκηνικό PX"
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr "Επιλογή καναλιών_Κάθετο σκηνικό EX"
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "Επιλογή καναλιών_Κάθετο σκηνικό PX"
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "Επιλογή καναλιών_Χωρίς αφίσες"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "Επιλογή καναλιών_Χωρίς αφίσες_Χωρίς Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "Επιλογή καναλιών_Μεγάλη mini tv"
+
+msgid "Charcoal"
+msgstr "Ξυλάνθρακας"
+
+msgid "Chestnut"
+msgstr "Καστανιά"
+
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Επιλέξτε εάν ο ρυθμός bit θα εμφανίζεται σε Kb/s ή Mb/s."
+
+msgid "City"
+msgstr "Πόλη"
+
+msgid "Classic Gray"
+msgstr "Κλασικό γκρι"
+
+msgid "Cloud Blue"
+msgstr ""
+
+msgid "Cloud Navy"
+msgstr ""
+
+msgid "Clouded Steel"
+msgstr "Συννεφιασμένος χάλυβας"
+
+msgid "Coal"
+msgstr "Ανθρακας"
+
+msgid "Cocoa"
+msgstr "Κακάο"
+
+msgid "Coffee Brown"
+msgstr "Καφέ καφέ"
+
+msgid "Cold Fog"
+msgstr "Κρύα Ομίχλη"
+
+msgid "Cold Mist"
+msgstr "Ψυχρή ομίχλη"
+
+msgid "Cold Steel"
+msgstr "Ψυχρός Χάλυβας"
+
+msgid "Color Style:"
+msgstr "Στυλ χρωμάτων:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Ρύθμιση του χρόνου καθυστέρησης (σε λεπτά) πριν ξεκινήσει η αυτόματη λήψη αφίσας"
+
+msgid "Could not create preset folder: {}"
+msgstr "Δεν ήταν δυνατή η δημιουργία προκαθορισμένου φακέλου: {}"
+
+msgid "Crimson"
+msgstr "Βυσσινί"
+
+msgid "Custom"
+msgstr "Εθιμο"
+
+msgid "Custom2"
+msgstr "Προσαρμοσμένο2"
+
+msgid "Customization tool for %s Skin"
+msgstr "Εργαλείο προσαρμογής για το θέμα %s"
+
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Σκούρο πράσινο"
+
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Σκούρο πράσινο"
+
+msgid "Dark Silver Blue"
+msgstr "Σκούρο Ασημί Μπλε"
+
+#, fuzzy
+msgid "Dark Steel Blue"
+msgstr "Γκριζογάλανο"
+
+msgid "Dark Teal Gray"
+msgstr "Σκούρο γαλαζοπράσινο"
+
+msgid "Dark Walnut"
+msgstr "Σκούρα Καρυδιά"
+
+msgid "Deep Indigo"
+msgstr "Βαθύ Indigo"
+
+msgid "Deep Ochre"
+msgstr "Βαθιά ώχρα"
+
+msgid "Deep Olive Green"
+msgstr "Βαθύ πράσινο της ελιάς"
+
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Μοβ"
+
+msgid "Deep Slate"
+msgstr "Βαθύς σχιστόλιθος"
+
+msgid "Deep Wine"
+msgstr "Βαθύ κρασί"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "Default Search (No API)"
+msgstr "Προεπιλεγμένη αναζήτηση (Χωρίς API)"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Διαγράφω"
+
+msgid "Dim Mist"
+msgstr ""
+
+msgid "Dim Navy"
+msgstr ""
+
+msgid "Directory creation error:"
+msgstr "Σφάλμα δημιουργίας καταλόγου:"
+
+msgid "Download error: {}"
+msgstr "Σφάλμα λήψης: {}"
+
+msgid "Download in progress…"
+msgstr "Λήψη σε εξέλιξη…"
+
+msgid "Download now backdrop"
+msgstr "Λήψη σκηνικού τώρα"
+
+msgid "Download now poster"
+msgstr "Λήψη αφίσας τώρα"
+
+msgid "Downloading Aglare..."
+msgstr "Γίνεται λήψη του Aglare..."
+
+msgid "Dusk Gray"
+msgstr "Γκρι του σούρουπου"
+
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Μπλε"
+
+msgid "Dust Gold"
+msgstr "Χρυσός σκόνης"
+
+msgid "Dust Haze"
+msgstr "Θολότητα σκόνης"
+
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Μοβ"
+
+msgid "Dust Slate"
+msgstr "Σχιστόλιθος σκόνης"
+
+msgid "Dusty Red"
+msgstr ""
+
+msgid "Dusty Teal"
+msgstr ""
+
+msgid "ECM Short Format:"
+msgstr "Σύντομη μορφή ECM:"
+
+msgid "EMC PX"
+msgstr ""
+
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Στυλ χρωμάτων:"
+
+msgid "Edit"
+msgstr "Εκδίδω"
+
+msgid "Edit Event Name"
+msgstr "Επεξεργασία ονόματος συμβάντος"
+
+msgid "Edit Search Query"
+msgstr "Επεξεργασία ερωτήματος αναζήτησης"
+
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Σκηνικό"
+
+msgid "Enable Display Genre icons:"
+msgstr "Ενεργοποίηση εμφάνισης εικονιδίων είδους:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Ενεργοποίηση εμφάνισης πληροφοριών προγραμμάτων:"
+
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+msgid "Enable Logo:"
+msgstr "Ενεργοποίηση λογότυπου:"
+
+msgid "Enable Parental Icons:"
+msgstr "Ενεργοποίηση εικονιδίων γονικού ελέγχου:"
+
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Ενεργοποίηση εμφάνισης αφίσας XMC:"
+
+msgid "Enable Rating Star:"
+msgstr "Ενεργοποίηση αστέρων αξιολόγησης:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Ενεργοποίηση ή απενεργοποίηση προσωρινής αποθήκευσης κατά τη λήψη προγραμμάτων για επιτάχυνση επαναλαμβανόμενων αναζητήσεων."
+
+msgid "Enable or disable the display of backdrops."
+msgstr "Ενεργοποιήστε ή απενεργοποιήστε την εμφάνιση των σκηνικών."
+
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Ενεργοποιήστε ή απενεργοποιήστε την εμφάνιση των λογότυπων καναλιών/συμβάντων."
+
+msgid "Enable or disable the display of posters."
+msgstr "Ενεργοποίηση ή απενεργοποίηση της εμφάνισης αφισών."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Ενεργοποίηση της εμφάνισης εκτεταμένων πληροφοριών προγραμμάτων, συμπεριλαμβανομένων του πλήρους καστ, του συνεργείου, της πλοκής και άλλων μεταδεδομένων, στο widget πληροφοριών."
+
+msgid "Enter {} color style name"
+msgstr "Εισαγάγετε {} όνομα στυλ χρώματος"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Σφάλμα κατά την επεξεργασία του αρχείου δέρματος: {}"
+
+msgid "Error downloading files!"
+msgstr "Σφάλμα κατά τη λήψη των αρχείων!"
+
+msgid "Error loading: {}"
+msgstr "Σφάλμα φόρτωσης: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Σφάλμα {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Σφάλμα: {}"
+
+msgid "Espresso Brown"
+msgstr ""
+
+msgid "Event Name (< / >):"
+msgstr "Όνομα συμβάντος (< / >):"
+
+msgid "EventView Style:"
+msgstr "Στυλ προβολής προγραμμάτων:"
+
+msgid "EventView_7_Posters"
+msgstr "Προβολή προγραμμάτων_7 αφίσες"
+
+#, fuzzy
+msgid "EventView_7_Posters_ALL1"
+msgstr "Προβολή προγραμμάτων_7 αφίσες"
+
+msgid "EventView_NO_Posters"
+msgstr "Προβολή προγραμμάτων_Χωρίς αφίσες"
+
+msgid "Evergreen"
+msgstr "Αειθαλής"
+
+msgid "Exit"
+msgstr "Εξοδος"
+
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Εξαγωγή τιμών χρώματος Custom1 στο /etc/enigma2/aglare ως <name>_custum1_color.json."
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Εξαγωγή χρωμάτων Custom1 (ΟΚ)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Εξαγωγή Custom2 χρωμάτων (ΟΚ)"
+
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Εξαγάγετε τις επιλογές χρώματος και διαφάνειας με όνομα Custom2 στο /etc/enigma2/aglare ως <name>_custum2_color.json."
+
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Αποτυχία ελέγχου ενημέρωσης: {}"
+
+msgid "FHD (1920x1080)"
+msgstr ""
+
+msgid "File Commander - Addon"
+msgstr ""
+
+msgid "File {} not found or empty"
+msgstr "Το αρχείο {} δεν βρέθηκε ή είναι άδειο"
+
+msgid "Fjord Gray"
+msgstr "Φιορδ Γκρέυ"
+
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Μπλε"
+
+msgid "Forest Night"
+msgstr "Δασική νύχτα"
+
+msgid "Gentle Haze"
+msgstr "Απαλή ομίχλη"
+
+msgid "Granite Blue"
+msgstr "Μπλε γρανίτης"
+
+#, fuzzy
+msgid "Graphite"
+msgstr "Λευκό"
+
+msgid "Graphite Blue"
+msgstr "Γραφίτης Μπλε"
+
+msgid "Green"
+msgstr "Πράσινο"
+
+#, fuzzy
+msgid "Green2"
+msgstr "Πράσινο"
+
+msgid "Greta"
+msgstr "Greta"
+
+msgid "Gunmetal"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr "HandelGotD"
+
+msgid "Honey Bronze"
+msgstr "Μέλι Χάλκινο"
+
+msgid "Import Custom1 colors"
+msgstr "Εισαγωγή χρωμάτων Custom1"
+
+msgid "Import Custom2 colors"
+msgstr "Εισαγωγή χρωμάτων Custom2"
+
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Αποτυχία ελέγχου ενημέρωσης: {}"
+
+msgid "Import key {0} from {1}?"
+msgstr "Εισαγωγή κλειδιού {0} από {1};"
+
+msgid "Imported {} color style: {}"
+msgstr "Έγινε εισαγωγή {} στυλ χρώματος: {}"
+
+msgid "Indigo Plum"
+msgstr ""
+
+msgid "Info..."
+msgstr "Πληροφορίες..."
+
+msgid "InfoBar Date:"
+msgstr "Ημερομηνία μπάρας πληροφοριών:"
+
+msgid "InfoBar ECM:"
+msgstr "ECM μπάρας πληροφοριών:"
+
+msgid "InfoBar PosterX:"
+msgstr "Αφίσες μπάρας πληροφοριών:"
+
+msgid "InfoBar Style:"
+msgstr "Στυλ μπάρας πληροφοριών:"
+
+msgid "InfoBar Weather:"
+msgstr "Καιρός μπάρας πληροφοριών:"
+
+msgid "InfoBar Xtraevent:"
+msgstr "Έξτρα πρόγραμμα μπάρας πληροφοριών:"
+
+msgid "Infobar lower color."
+msgstr "Κάτω χρώμα γραμμής πληροφοριών."
+
+msgid "Infobar upper color."
+msgstr "Επάνω χρώμα γραμμής πληροφοριών."
+
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Μπάρα πληροφοριών_Ημερομηνία"
+
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Μπάρα πληροφοριών_Ημερομηνία"
+
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Μπάρα πληροφοριών_Ημερομηνία"
+
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Μπάρα πληροφοριών_Ημερομηνία"
+
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Μπάρα πληροφοριών_Ημερομηνία"
+
+msgid "Infobar_MSNWeather"
+msgstr "Μπάρα πληροφοριών_Καιρός MSN"
+
+msgid "Infobar_NO_Date"
+msgstr "Μπάρα πληροφοριών_Χωρίς ημερομηνία"
+
+msgid "Infobar_NO_Weather"
+msgstr "Μπάρα πληροφοριών_Χωρίς καιρό"
+
+msgid "Infobar_OAWeather"
+msgstr "Μπάρα πληροφοριών_Καιρός OA"
+
+msgid "Ink Steel"
+msgstr "Μελάνι Χάλυβας"
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Εγκατάσταση ενημερώσεων..."
+
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Μη έγκυρη τιμή χρώματος. Χρησιμοποιήστε #RRGGBB ή #AARRGGBB, για παράδειγμα ff0000 ή #80ff0000"
+
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Μη έγκυρη τιμή χρώματος. Χρησιμοποιήστε ακριβώς 6 εξαγωνικά ψηφία, για παράδειγμα ff0000"
+
+msgid "Invalid preset name."
+msgstr "Μη έγκυρο προκαθορισμένο όνομα."
+
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Μπλε"
+
+msgid "Iron Mist"
+msgstr ""
+
+msgid "JSON Write Error:"
+msgstr "Σφάλμα εγγραφής JSON:"
+
+msgid "Jade Smoke"
+msgstr "Καπνός νεφρίτη"
+
+msgid "Key empty"
+msgstr "Κενό κλειδί"
+
+msgid "Key {} successfully loaded!"
+msgstr "Το κλειδί {} φορτώθηκε επιτυχώς!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtboldRegular"
+
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+msgid "Lavender Smoke"
+msgstr "Καπνός λεβάντας"
+
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Μπλε"
+
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Πρασινοκίτρινο"
+
+msgid "LightGray"
+msgstr "Ανοιχτό γκρι"
+
+msgid "LimeGreen"
+msgstr "Πρασινοκίτρινο"
+
+msgid "List background color."
+msgstr "Χρώμα φόντου λίστας."
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Φόρτωση από το αρχείο /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Η τοπική έκδοση ({}) είναι νεότερη από αυτή του διακομιστή ({})."
+
+msgid "Location code"
+msgstr "Κωδικός τοποθεσίας"
+
+msgid "Lucida"
+msgstr "Λουσίδα"
+
+msgid "MENU: Settings"
+msgstr "ΜΕΝΟΥ: Ρυθμίσεις"
+
+msgid "MSN location search result"
+msgstr "Αποτέλεσμα αναζήτησης τοποθεσίας MSN"
+
+msgid "MV Boli"
+msgstr "MV Boli"
+
+msgid "Magenta"
+msgstr "Ματζέντα"
+
+msgid "Marine Gray"
+msgstr "Marine Grey"
+
+msgid "Medium Gray"
+msgstr "Μεσαίο γκρι"
+
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+msgid "Menu selector middle color."
+msgstr "Μεσαίο χρώμα επιλογέα μενού."
+
+msgid "Menu selector upper and lower color."
+msgstr "Άνω και κάτω χρώμα επιλογέα μενού."
+
+msgid "Midnight Ink"
+msgstr "Μελάνι Midnight"
+
+msgid "Midnight Navy"
+msgstr "Μεσονύκτιο Ναυτικό"
+
+msgid "Mild Steel"
+msgstr "Χαλυβδοσίδηρος"
+
+msgid "Mint"
+msgstr "Μέντα"
+
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Μπλε"
+
+msgid "Mix1"
+msgstr "Ανακατεύουμε 1"
+
+#, fuzzy
+msgid "Moss Green"
+msgstr "Πράσινο"
+
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Καφέ"
+
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Βυσσινί"
+
+msgid "Muted Denim"
+msgstr ""
+
+msgid "Muted Emerald"
+msgstr "Σίγαση Emerald"
+
+msgid "Muted Fog"
+msgstr "Σίγαση ομίχλης"
+
+msgid "Muted Gold"
+msgstr "Σιγασμένος χρυσός"
+
+msgid "Muted Graphite"
+msgstr "Σίγαση γραφίτη"
+
+#, fuzzy
+msgid "Muted Green"
+msgstr "Πράσινο"
+
+msgid "Muted Haze"
+msgstr "Σίγαση Haze"
+
+msgid "Muted Indigo Gray"
+msgstr "Σίγαση Indigo Grey"
+
+msgid "Muted Navy"
+msgstr "Σιγασμένο Ναυτικό"
+
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Μοβ"
+
+msgid "Muted Purple Gray"
+msgstr "Muted Purple Grey"
+
+msgid "Muted Rose"
+msgstr ""
+
+msgid "Muted Saffron"
+msgstr "Σιωπητό σαφράν"
+
+msgid "Muted Slate"
+msgstr "Σίγαση σε σίγαση"
+
+msgid "Muted Storm"
+msgstr ""
+
+msgid "Muted Violet"
+msgstr "Σίγαση Violet"
+
+msgid "Navy Slate"
+msgstr "Ναυτικό Σχιστόλιθος"
+
+msgid "Near Black Blue"
+msgstr "Κοντά στο Μαύρο Μπλε"
+
+msgid "Neutral Gray"
+msgstr "Ουδέτερο Γκρι"
+
+#, fuzzy
+msgid "Night Navy"
+msgstr "Ανοιχτό γκρι"
+
+msgid "No active providers enabled"
+msgstr "Δεν υπάρχουν ενεργοί πάροχοι"
+
+msgid "No description available for this option."
+msgstr "Δεν υπάρχει διαθέσιμη περιγραφή για αυτήν την επιλογή."
+
+msgid "No saved {} color style available to import."
+msgstr "Δεν υπάρχει αποθηκευμένο στυλ χρώματος {} διαθέσιμο για εισαγωγή."
+
+msgid "No saved {} color styles"
+msgstr "Δεν υπάρχουν αποθηκευμένα {} στυλ χρώματος"
+
+msgid "Nord Blue Gray"
+msgstr "Nord Blue Grey"
+
+msgid "Nord Gray"
+msgstr "Νορντ Γκρέι"
+
+msgid "OFF"
+msgstr "Απενεργοποίηση"
+
+msgid "OK"
+msgstr "ΕΝΤΑΞΕΙ"
+
+msgid "OMDB Only"
+msgstr "Μόνο OMDB"
+
+msgid "ON"
+msgstr "Ενεργοποίηση"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Υποστήριξη θεμάτων E2iplayer:"
+
+msgid "ON/OFF ECM in infobar style."
+msgstr "ON/OFF ECM σε στυλ γραμμής πληροφοριών."
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr ""
+
+msgid "Obsidian Blue"
+msgstr "Μπλε οψιδιανός"
+
+msgid "Ocean Mist"
+msgstr ""
+
+msgid "Ocean Steel"
+msgstr ""
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Old Gold"
+msgstr "Παλιός Χρυσός"
+
+msgid "Orange"
+msgstr "Πορτοκαλί"
+
+msgid "Original Name (Native)"
+msgstr "Πρωτότυπο όνομα (Εγγενές)"
+
+msgid "Oxblood"
+msgstr ""
+
+msgid "Pale Slate"
+msgstr "Χλωμός σχιστόλιθος"
+
+msgid "Personal API key for {}"
+msgstr "Προσωπικό κλειδί API για {}"
+
+#, fuzzy
+msgid "Petrol Blue"
+msgstr "Γκριζογάλανο"
+
+msgid "Pine Night"
+msgstr "Νύχτα πεύκου"
+
+msgid "Pink"
+msgstr "Ροζ"
+
+msgid "Please enter a valid city name."
+msgstr "Εισαγάγετε ένα έγκυρο όνομα πόλης."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Εισαγάγετε έναν έγκυρο κωδικό τοποθεσίας για την πόλη."
+
+msgid "Plum Smoke"
+msgstr "Καπνός δαμάσκηνου"
+
+msgid "Poster download error: {}"
+msgstr "Σφάλμα λήψης αφίσας: {}"
+
+msgid "Progress bar background color."
+msgstr "Χρώμα φόντου γραμμής προόδου."
+
+msgid "Purple"
+msgstr "Μοβ"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Να διαγραφεί πραγματικά αυτή η καταχώριση WeatherPlugin;"
+
+msgid "Red"
+msgstr "Κόκκινο"
+
+msgid "Red Night"
+msgstr "Κόκκινη νύχτα"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Αφαίρεση όλων των png (αφίσα - σκηνικό) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Να γίνει επανεκκίνηση του γραφικού περιβάλλοντος τώρα;"
+
+msgid "Rosewood"
+msgstr "Ροδόξυλο"
+
+msgid "Rounded icon background lower color."
+msgstr "Στρογγυλεμένο εικονίδιο κάτω χρώμα φόντου."
+
+msgid "Rounded icon background upper color."
+msgstr "Στρογγυλεμένο εικονίδιο πάνω χρώμα φόντου."
+
+msgid "Save"
+msgstr "Εκτός"
+
+msgid "Save Selected"
+msgstr "Αποθήκευση επιλεγμένων"
+
+msgid "Screen background lower color."
+msgstr "Χαμηλότερο χρώμα φόντου οθόνης."
+
+msgid "Screen background middle color."
+msgstr "Μεσαίο χρώμα φόντου οθόνης."
+
+msgid "Screen background upper color."
+msgstr "Άνω χρώμα φόντου οθόνης."
+
+msgid "Screen icon background left color."
+msgstr "Αριστερό χρώμα φόντου εικονιδίου οθόνης."
+
+msgid "Screen icon background right color."
+msgstr "Δεξί χρώμα φόντου εικονιδίου οθόνης."
+
+msgid "Sea Ash"
+msgstr "Θαλασσινή τέφρα"
+
+msgid "Sea Slate"
+msgstr "Θάλασσα Σχιστόλιθος"
+
+msgid "Search Code"
+msgstr "Κωδικός αναζήτησης"
+
+#, fuzzy
+msgid "Search Method"
+msgstr "Κωδικός αναζήτησης"
+
+#, fuzzy
+msgid "Search Query:"
+msgstr "Κωδικός αναζήτησης"
+
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Κωδικός αναζήτησης"
+
+msgid "Second Infobar background color."
+msgstr "Χρώμα φόντου δεύτερης γραμμής πληροφοριών."
+
+msgid "Second Infobar_MSNWeather"
+msgstr "2η μπάρα πληροφοριών_Καιρός MSN"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "2η μπάρα πληροφοριών_Χωρίς καιρό"
+
+msgid "Second Infobar_OAWeather"
+msgstr "2η μπάρα πληροφοριών_Καιρός OA"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Αφίσες 2ης μπάρας πληροφοριών:"
+
+msgid "SecondInfobar Style:"
+msgstr "Στυλ 2ης μπάρας πληροφοριών:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Καιρός 2ης μπάρας πληροφοριών:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Έξτρα πρόγραμμα 2ης μπάρας πληροφοριών:"
+
+msgid "Segoe UI light"
+msgstr "Segoe UI light"
+
+msgid "Select Backup Folder"
+msgstr "Επιλέξτε Backup Folder"
+
+msgid "Select EMC style."
+msgstr "Επιλέξτε στυλ EMC."
+
+#, fuzzy
+msgid "Select Folder"
+msgstr "Επιλογή γραμματοσειράς:"
+
+msgid "Select Your Font:"
+msgstr "Επιλογή γραμματοσειράς:"
+
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Επιλέξτε ένα αποθηκευμένο στυλ χρώματος Custom1 JSON από το /etc/enigma2/aglare και, στη συνέχεια, πατήστε OK για να το εισαγάγετε."
+
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Επιλέξτε ένα αποθηκευμένο στυλ χρώματος Custom2 JSON από το /etc/enigma2/aglare και, στη συνέχεια, πατήστε OK για να το εισαγάγετε."
+
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Χρώμα περιγραφής καναλιών:"
+
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Χρώμα προσκήνιου καναλιών:"
+
+msgid "Select channel list scrollbar foreground color."
+msgstr "Επιλέξτε το χρώμα προσκηνίου της γραμμής κύλισης λίστας καναλιών."
+
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Χρώμα περιγραφής επιλεγμένου καναλιού:"
+
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Χρώμα προσκήνιου επιλεγμένου καναλιού:"
+
+msgid "Select channel selection PIG screen style."
+msgstr "Επιλέξτε επιλογή καναλιού στυλ οθόνης PIG."
+
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Στυλ επιλογής καναλιών:"
+
+msgid "Select event view screen style."
+msgstr "Επιλέξτε στυλ οθόνης προβολής συμβάντος."
+
+#, fuzzy
+msgid "Select font style."
+msgstr "Στυλ επιλογής καναλιών:"
+
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Επιλέξτε στυλ γραμμής πληροφοριών. Το Style5 απενεργοποιεί το ECM και επιτρέπει μόνο το OFF/CD για PosterX και Xtraevent. Το Style6 αναγκάζει το OFF για ECM, PosterX και Xtraevent."
+
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Επιλέξτε το κύριο χρώμα του δέρματος. Προσαρμογή = εγγραφή RGB εξάγωνο και ποσοστό διαφάνειας. Custom2 = επιλέξτε προκαθορισμένο χρώμα και διαφάνεια."
+
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 αφίσα"
+
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Στυλ 2ης μπάρας πληροφοριών:"
+
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Επιλέξτε την ανάλυση του δέρματος. Απαιτεί επανεκκίνηση του GUI."
+
+msgid "Select transparency for odem{}."
+msgstr "Επιλέξτε διαφάνεια για το odem{}."
+
+msgid "Select volume style."
+msgstr "Επιλέξτε στυλ έντασης."
+
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Επιλέξτε ποια πεδία ECM θα εμφανίζονται όταν το δέρμα χρησιμοποιεί Short MYEMUPARA."
+
+msgid "Select xtraevent."
+msgstr "Επιλέξτε xtraevent."
+
+msgid "Select {} color style to import"
+msgstr "Επιλέξτε {} στυλ χρώματος για εισαγωγή"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Ορισμός καθυστέρησης - λεπτά για λήψη σκηνικού"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Ορισμός καθυστέρησης - λεπτά για λήψη αφίσας"
+
+msgid "Settings Apikey Server"
+msgstr "Ρυθμίσεις διακομιστή Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Πληροφορίες ρύθμισης θέματος Aglare"
+
+msgid "Shadow Blue"
+msgstr "Μπλε σκιά"
+
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Εμφάνιση εικονιδίων που αντιπροσωπεύουν το είδος κάθε προγράμματος (π.χ. δράση, κωμωδία, δράμα)"
+
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Εμφάνιση εικονιδίων γονικής καθοδήγησης στα προγράμματα για να υποδεικνύουν την καταλληλότητα περιεχομένου και ηλικίας."
+
+msgid "Show poster from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Εμφάνιση αφίσας από ταινία σε τοπικό φάκελο"
+
+msgid "Shows date on infobar."
+msgstr "Εμφανίζει την ημερομηνία στη γραμμή πληροφοριών."
+
+msgid "Shows weather on infobar."
+msgstr "Εμφανίζει τον καιρό στη γραμμή πληροφοριών."
+
+msgid "Shows weather on second infobar."
+msgstr "Εμφανίζει τον καιρό στη δεύτερη γραμμή πληροφοριών."
+
+msgid "Sienna"
+msgstr "Καφέ σιένα"
+
+msgid "Silver Haze"
+msgstr ""
+
+msgid "Silver Slate"
+msgstr "Ασημένιος σχιστόλιθος"
+
+msgid "Skin Resolution:"
+msgstr "Ανάλυση δέρματος:"
+
+msgid "Skin Style:"
+msgstr "Στυλ θέματος:"
+
+msgid "Slate Carbon"
+msgstr ""
+
+msgid "Slate Dust"
+msgstr ""
+
+msgid "Slate Fog"
+msgstr "Ομίχλη από σχιστόλιθο"
+
+msgid "Slate Haze"
+msgstr ""
+
+msgid "Slate Mist"
+msgstr ""
+
+msgid "Slate Night"
+msgstr ""
+
+msgid "Slate Ocean"
+msgstr ""
+
+msgid "Smoke Slate"
+msgstr ""
+
+msgid "Smoky Blue"
+msgstr ""
+
+msgid "Smoky Steel"
+msgstr ""
+
+msgid "SnowWhite"
+msgstr "Λευκό χιονιού"
+
+#, fuzzy
+msgid "Soft Black"
+msgstr "Μαύρο"
+
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Καφέ"
+
+#, fuzzy
+msgid "Soft Green"
+msgstr "Πράσινο"
+
+msgid "Soft Haze"
+msgstr "Απαλή ομίχλη"
+
+msgid "Soft Indigo"
+msgstr "Μαλακό Indigo"
+
+msgid "Soft Lavender"
+msgstr "Μαλακή λεβάντα"
+
+msgid "Soft Mustard"
+msgstr "Μαλακή μουστάρδα"
+
+msgid "Soft Red"
+msgstr "Απαλό κόκκινο"
+
+msgid "Soft Steel"
+msgstr "Μαλακό ατσάλι"
+
+#, fuzzy
+msgid "Soft White"
+msgstr "Λευκό χιονιού"
+
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Πηγή + Caid + Αναγνώστης + Πρωτόκολλο + Διακομιστής + Θύρα + Ώρα ECM"
+
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Πηγή + Caid + Αναγνώστης + Ώρα ECM"
+
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Πηγή + Prov + Caid + Ώρα ECM"
+
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Πηγή + Prov + Caid + Πρωτόκολλο + Διακομιστής + Θύρα + Ώρα ECM"
+
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Πηγή + Prov + Caid + Διακομιστής + Θύρα + Ώρα ECM"
+
+msgid "Standard Name (Translated)"
+msgstr "Τυπικό όνομα (Μετάφραση)"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Άμεση έναρξη λήψης του σκηνικού"
+
+msgid "Start downloading poster immediately"
+msgstr "Άμεση έναρξη λήψης της αφίσας"
+
+msgid "Steel Fog"
+msgstr "Ομίχλη από χάλυβα"
+
+msgid "Steel Gray"
+msgstr "Ατσάλινο γκρι"
+
+msgid "Steel Mist"
+msgstr ""
+
+msgid "SteelBlue"
+msgstr "Γκριζογάλανο"
+
+#, fuzzy
+msgid "Stone Blue"
+msgstr "Γκριζογάλανο"
+
+msgid "Stone Gray"
+msgstr "Stone Grey"
+
+#, fuzzy
+msgid "Storm Blue"
+msgstr "Γκριζογάλανο"
+
+msgid "Storm Fog"
+msgstr "Καταιγίδα Ομίχλη"
+
+msgid "Storm Gray"
+msgstr "Storm Grey"
+
+msgid "Storm Haze"
+msgstr "Καταιγίδα Haze"
+
+msgid "Storm Mist"
+msgstr "Καταιγίδα Ομίχλη"
+
+msgid "Style2"
+msgstr "Στυλ2"
+
+msgid "Style3"
+msgstr "Στυλ3"
+
+msgid "Style4"
+msgstr "Στυλ4"
+
+#, fuzzy
+msgid "Style5 CD"
+msgstr "Στυλ2"
+
+#, fuzzy
+msgid "Style6"
+msgstr "Στυλ2"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Υποστήριξη θεμάτων E2iplayer:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Υποστήριξη θεμάτων E2iplayer:"
+
+msgid "System"
+msgstr "Σύστημα"
+
+msgid "TMDB Only"
+msgstr "Μόνο TMDB"
+
+msgid "Tailwind Gray"
+msgstr "Tailwind Grey"
+
+msgid "Teal"
+msgstr "Γαλαζοπράσινο"
+
+msgid "Teal Smoke"
+msgstr "Καπνός κιρκίρι"
+
+msgid "The file %s is empty."
+msgstr "Το αρχείο %s είναι άδειο."
+
+msgid "The file %s was not found."
+msgstr "Το αρχείο %s δεν βρέθηκε."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Αυτή η λειτουργία ενεργοποιεί την εμφάνιση αστεριών αξιολόγησης για τα προγράμματα, με βάση την επιλεγμένη πηγή αξιολόγησης."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Αυτή η λειτουργία αφαιρεί όλα τα png από τον φάκελο της συσκευής (Αφίσα-Φόντο)"
+
+msgid "Title Preference"
+msgstr "Προτίμηση τίτλου"
+
+msgid "Tomato"
+msgstr "Χρώμα ντομάτας"
+
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Ποσοστό διαφάνειας για το odem{}. 0 = OFF, 100 = πλήρως διαφανές."
+
+msgid "Twilight Blue"
+msgstr ""
+
+msgid "Update URL not initialised – open the plugin once from the Plugins menu first."
+msgstr "Η διεύθυνση URL ενημέρωσης δεν έχει αρχικοποιηθεί – ανοίξτε πρώτα το πρόσθετο από το μενού πρόσθετων."
+
+msgid "Update check failed: {}"
+msgstr "Αποτυχία ελέγχου ενημέρωσης: {}"
+
+msgid "Update package not found!"
+msgstr "Το πακέτο ενημέρωσης δεν βρέθηκε!"
+
+msgid "Violet Night"
+msgstr "Βιολετί Νύχτα"
+
+msgid "VolumeBar Style:"
+msgstr "Στυλ μπάρας έντασης ήχου:"
+
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+msgid "Walnut"
+msgstr "Καρυδιά"
+
+msgid "Warm Brass"
+msgstr "Ζεστό ορείχαλκο"
+
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Καφέ"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Επεξεργασία καταχώρισης"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Λίστα καταχωρήσεων"
+
+msgid "White"
+msgstr "Λευκό"
+
+msgid "YellowGreen"
+msgstr "Κιτρινοπράσινο"
+
+msgid "You already have the latest version ({})."
+msgstr "Έχετε ήδη την πιο πρόσφατη έκδοση ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Πρέπει να εισαγάγετε ένα έγκυρο όνομα πόλης για να μπορέσετε να αναζητήσετε τον κωδικό τοποθεσίας."
+
+msgid "imperial system"
+msgstr "αυτοκρατορικό σύστημα"
+
+msgid "metric system"
+msgstr "μετρικό σύστημα"
+
+msgid "odem{} color"
+msgstr "odem{} χρώμα"
+
+msgid "odem{} transparency"
+msgstr "odem{} διαφάνεια"
+
+msgid "odem{} transparency %"
+msgstr "odem{} διαφάνεια %"
+
+msgid "play/show Files"
+msgstr "αναπαραγωγή/εμφάνιση Αρχείων"
+
+msgid "volume2"
+msgstr "Ένταση2"
+
+msgid "window title foreground."
+msgstr "πρώτο πλάνο τίτλου παραθύρου."
+
+msgid "{} color style exported to {}"
+msgstr "{} στυλ χρώματος εξήχθη σε {}"
+
+msgid "{} preset data was not found in this file."
+msgstr "Δεν βρέθηκαν προκαθορισμένα δεδομένα {} σε αυτό το αρχείο."

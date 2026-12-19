@@ -1,0 +1,299 @@
+<templates>
+	<template component="serviceList" name="Default" screens="ChannelSelectionDefault" fonts="Regular;40,OpenSans;37,Regular;33,Regular;29">
+		<mode name="services" itemHeight="67" foregroundColorSelected="yellow" foregroundColor="white" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa">
+			<panel position="13,0" size="e-72,67" layout="horizontal" spacing="13">
+				<pixmap index="Picon" position="left,7" size="77,53" alpha="blend" scale="centerScaled"/>
+				<text index="Number" position="left" size="80,67" font="1" horizontalAlignment="right" verticalAlignment="center"/>
+				<pixmap index="IsInBouquetImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<text index="ServiceName" position="left" size="300,67" autoFit="Title1" font="0" verticalAlignment="center" wrap="noWrap"/>
+				<text index="Title1" position="left" size="333,67" font="1" autoGrow="1" verticalAlignment="center" wrap="noWrap" foregroundColorSelected="white" foregroundColor="mint"/>
+				<progress index="Progress" position="right,24" size="67,13" borderWidth="3" foregroundColor="green,yellow,red,vertical"/>
+			</panel>
+		</mode>
+		<mode name="other" itemHeight="67" foregroundColorSelected="yellow" foregroundColor="white">
+			<panel position="13,0" size="e-40,67" layout="horizontal" spacing="13">
+				<pixmap index="MarkerImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<pixmap index="FolderImage" position="left,16" size="32,32" alpha="blend" scale="centerScaled"/>
+				<text index="EntryName" position="left" size="e-40,67" font="0" verticalAlignment="center"/>
+				<text index="MarkerName" position="left" size="e-200,67" foregroundColor="green" font="0" verticalAlignment="center"/>
+			</panel>
+		</mode>
+		<mode name="bouquets" itemHeight="67" foregroundColorSelected="yellow" foregroundColor="white" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa">
+			<panel position="13,0" size="e-72,67" layout="horizontal" spacing="13">
+				<text index="Number" position="left" size="80,67" font="1" horizontalAlignment="right" verticalAlignment="center"/>
+				<pixmap index="Picon" position="left,7" size="77,53" alpha="blend" scale="centerScaled"/>
+				<pixmap index="CryptoImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<pixmap index="ServiceTypeImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<pixmap index="RecordingIndicator" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<pixmap index="MarkerImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<pixmap index="FolderImage" position="left,16" size="32,32" alpha="blend" scale="centerScaled"/>
+				<text index="ServiceName" position="left" size="300,67" autoFit="Title1" font="0" verticalAlignment="center" wrap="noWrap"/>
+				<text index="MarkerName" position="left" size="e-200,67" foregroundColor="green" font="0" verticalAlignment="center" wrap="noWrap"/>
+				<text index="Title1" position="left" size="333,67" font="1" autoGrow="1" verticalAlignment="center" wrap="noWrap" foregroundColorSelected="white" foregroundColor="mint"/>
+				<progress index="Progress" position="right,24" size="67,13" borderWidth="3" foregroundColor="green,yellow,red,vertical"/>
+			</panel>
+		</mode>
+	</template>
+	<template component="serviceList" name="2 Lines" screens="ChannelSelectionDefault" fonts="Regular;29,OpenSans;27,Regular;24,Regular;40">
+		<mode name="services" itemHeight="67" foregroundColorSelected="yellow" foregroundColor="white" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa">
+			<panel position="13,0" size="e-72,67" layout="horizontal" spacing="13">
+				<pixmap index="Picon" position="left,7" size="77,53" alpha="blend" scale="centerScaled"/>
+				<text index="Number" position="left" size="80,67" font="1" horizontalAlignment="right" verticalAlignment="center"/>
+				<pixmap index="IsInBouquetImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<text index="ServiceName" position="left" size="300,67" autoFit="Title1" font="3" verticalAlignment="center" wrap="noWrap"/>
+				<text index="Title1" position="left" size="333,67" font="1" autoGrow="1" verticalAlignment="center" wrap="noWrap" foregroundColorSelected="white" foregroundColor="mint"/>
+				<progress index="Progress" position="right,24" size="67,13" borderWidth="3" foregroundColor="green,yellow,red,vertical"/>
+			</panel>
+		</mode>
+		<mode name="other" itemHeight="67" foregroundColorSelected="yellow" foregroundColor="white">
+			<panel position="13,0" size="e-40,67" layout="horizontal" spacing="13">
+				<pixmap index="MarkerImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<pixmap index="FolderImage" position="left,16" size="32,32" alpha="blend" scale="centerScaled"/>
+				<text index="EntryName" position="left" size="e-40,67" font="3" verticalAlignment="center"/>
+				<text index="MarkerName" position="left" size="e-200,67" foregroundColor="green" font="0" verticalAlignment="center"/>
+			</panel>
+		</mode>
+		<mode name="bouquets" itemHeight="67" foregroundColorSelected="yellow" foregroundColor="white" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa">
+			<panel position="13,0" size="e-72,67" layout="horizontal" spacing="7">
+				<text index="Number" position="left" size="80,67" font="0" horizontalAlignment="right" verticalAlignment="center"/>
+				<pixmap index="Picon" position="left,7" size="77,53" alpha="blend" scale="centerScaled"/>
+				<pixmap index="MarkerImage" position="left,17" size="32,32" alpha="blend" scale="centerScaled"/>
+				<text index="MarkerName" position="left" size="e-200,67" foregroundColor="green" font="0" verticalAlignment="center" wrap="noWrap"/>
+				<panel position="left" size="35,67" layout="vertical">
+					<pixmap index="CryptoImage" position="1,1" size="32,32" alpha="blend" scale="centerScaled"/>
+					<pixmap index="ServiceTypeImage" position="1,35" size="32,32" alpha="blend" scale="centerScaled"/>
+				</panel>
+				<panel position="left" size="333,67">
+					<text index="ServiceName" position="0,0" size="e,33" font="0" verticalAlignment="center" wrap="noWrap"/>
+					<text index="Title1" position="0,33" size="e,33" font="2" verticalAlignment="center" wrap="noWrap" foregroundColorSelected="white" foregroundColor="mint"/>
+				</panel>
+				<progress index="Progress" position="right,24" size="67,13" borderWidth="3" foregroundColor="green,yellow,red,vertical"/>
+			</panel>
+		</mode>
+	</template>
+	<template component="serviceList"
+          name="Grid"
+          screens="ChannelSelectionGrid,ChannelSelectionFull"
+          fonts="Regular;40,OpenSans;37,Regular;33,Regular;29">
+
+    <mode name="services"
+          itemWidth="376"
+          itemHeight="291"
+          orientation="grid"
+          foregroundColorSelected="yellow"
+          foregroundColor="white" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa">
+
+        <!-- Top row: number + status icons -->
+        <panel position="11,8" size="352,37" layout="horizontal" spacing="7">
+            <text index="Number"
+                  position="left,1"
+                  size="45,35"
+                  font="1"
+                  horizontalAlignment="right"
+                  verticalAlignment="center" />
+
+            <pixmap index="CryptoImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="ServiceTypeImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="RecordingIndicator"
+                    position="left,3"
+                    size="29,29"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="IsInBouquetImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+        </panel>
+
+        <!-- Picon: outside the top panel, so it will not be clipped -->
+        <pixmap index="Picon"
+                position="95,56"
+                size="187,107"
+                alpha="blend"
+                scale="centerScaled" />
+
+        <!-- Channel name below picon -->
+        <text index="ServiceName"
+              position="13,168"
+              size="349,43"
+              font="1"
+              horizontalAlignment="center"
+              verticalAlignment="center"
+              wrap="noWrap" />
+
+        <!-- Event titles -->
+        <panel position="13,213" size="349,72" layout="vertical" spacing="0">
+            <text index="Title1"
+                  position="top"
+                  size="349,24"
+                  font="3"
+                  wrap="noWrap"
+                  foregroundColor="green"
+                  foregroundColorSelected="white" />
+
+            <text index="Title2"
+                  position="top"
+                  size="349,24"
+                  font="3"
+                  wrap="noWrap"
+                  foregroundColor="orange"
+                  foregroundColorSelected="white" />
+
+            <text index="Title3"
+                  position="top"
+                  size="349,24"
+                  font="3"
+                  wrap="noWrap"
+                  foregroundColor="grey"
+                  foregroundColorSelected="white" />
+        </panel>
+    </mode>
+
+    <mode name="other"
+          itemWidth="376"
+          itemHeight="291"
+          orientation="grid"
+          foregroundColorSelected="yellow"
+          foregroundColor="white">
+
+        <pixmap index="MarkerImage"
+                position="27,27"
+                size="43,43"
+                alpha="blend"
+                scale="centerScaled" />
+
+        <pixmap index="FolderImage"
+                position="27,27"
+                size="43,43"
+                alpha="blend"
+                scale="centerScaled" />
+
+        <text index="EntryName"
+              position="87,21"
+              size="267,56"
+              font="0"
+              verticalAlignment="center"
+              wrap="noWrap" />
+
+        <text index="MarkerName"
+              position="27,100"
+              size="320,60"
+              foregroundColor="green"
+              font="0"
+              horizontalAlignment="center"
+              verticalAlignment="center"
+              wrap="noWrap" />
+    </mode>
+
+    <mode name="bouquets"
+          itemWidth="376"
+          itemHeight="291"
+          orientation="grid"
+          foregroundColorSelected="yellow"
+          foregroundColor="white" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa">
+
+        <!-- Top row: number + icons only -->
+        <panel position="11,8" size="352,37" layout="horizontal" spacing="7">
+            <text index="Number"
+                  position="left,1"
+                  size="45,35"
+                  font="1"
+                  horizontalAlignment="right"
+                  verticalAlignment="center" />
+
+            <pixmap index="CryptoImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="ServiceTypeImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="RecordingIndicator"
+                    position="left,3"
+                    size="29,29"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="MarkerImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+
+            <pixmap index="FolderImage"
+                    position="left,3"
+                    size="32,32"
+                    alpha="blend"
+                    scale="centerScaled" />
+        </panel>
+
+        <!-- Picon moved outside clipped panel -->
+        <pixmap index="Picon"
+                position="95,56"
+                size="187,107"
+                alpha="blend"
+                scale="centerScaled" />
+
+        <!-- Service / marker name moved down to avoid overlap -->
+        <text index="ServiceName"
+              position="13,168"
+              size="349,43"
+              font="1"
+              horizontalAlignment="center"
+              verticalAlignment="center"
+              wrap="noWrap" />
+
+        <text index="MarkerName"
+              position="13,168"
+              size="349,43"
+              foregroundColor="green"
+              font="1"
+              horizontalAlignment="center"
+              verticalAlignment="center"
+              wrap="noWrap" />
+
+        <panel position="13,213" size="349,72" layout="vertical" spacing="0">
+            <text index="Title1"
+                  position="top"
+                  size="349,24"
+                  font="3"
+                  wrap="noWrap"
+                  foregroundColor="green"
+                  foregroundColorSelected="white" />
+
+            <text index="Title2"
+                  position="top"
+                  size="349,24"
+                  font="3"
+                  wrap="noWrap"
+                  foregroundColor="orange"
+                  foregroundColorSelected="white" />
+
+            <text index="Title3"
+                  position="top"
+                  size="349,24"
+                  font="3"
+                  wrap="noWrap"
+                  foregroundColor="grey"
+                  foregroundColorSelected="white" />
+        </panel>
+    </mode>
+</template>
+</templates>

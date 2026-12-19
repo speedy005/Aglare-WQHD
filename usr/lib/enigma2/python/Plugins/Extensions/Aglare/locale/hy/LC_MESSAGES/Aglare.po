@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Armenian\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s բանալի ներմուծվել է:"
+
+msgid "1 poster"
+msgstr "1 պաստառ"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Ակտիվացնել/անջատել ELCINEMA-ն"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Ակտիվացնել/անջատել GOOGLE-ը"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Ակտիվացնել/անջատել IMDB-ն"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Ակտիվացնել/անջատել MOLOTOV-ը"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Ակտիվացնել/անջատել PROGRAMMETV-ն"
+
+msgid "Activate/Deactivate {}"
+msgstr "Ակտիվացնել/անջատել {}"
+
+msgid "Add"
+msgstr "Ավելացնել"
+
+msgid "All png are removed from folder!"
+msgstr "Բոլոր png-ները հեռացվել են պանակից:"
+
+msgid "Automatic"
+msgstr "Ավտոմատ"
+
+msgid "Automatic download of backdrop"
+msgstr "Հետին պլանի ավտոմատ ներբեռնում"
+
+msgid "Automatic download of poster"
+msgstr "Պաստառի ավտոմատ ներբեռնում"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Ավտոմատ կերպով վերցնել հետնաշերտը EPG-ի հիման վրա սիրված իրադարձությունների համար"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Ավտոմատ կերպով վերցրեք EPG-ի հիման վրա սիրված իրադարձությունների պաստառները"
+
+msgid "Back"
+msgstr "Ետ"
+
+msgid "Backdrop"
+msgstr "Հետին պլան"
+
+msgid "Backdrop download error: {}"
+msgstr "Հետնաշերտի ներբեռնման սխալ՝ {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Սեւ"
+
+msgid "Blue"
+msgstr "Կապույտ"
+
+msgid "Brown"
+msgstr "Շագանակագույն"
+
+msgid "Cancel"
+msgstr "Չեղարկել"
+
+msgid "Channel Description Color:"
+msgstr "Ալիքի նկարագրությունը Գույն:"
+
+msgid "Channel Foreground Color:"
+msgstr "Ալիքի առաջին պլանի գույնը."
+
+msgid "Channel Selected Description Color:"
+msgstr "Ընտրված ալիքի նկարագրությունը Գույն:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Ալիքի ընտրված առաջին պլանի գույնը."
+
+msgid "ChannelSelection Style:"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_պաստառներ"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Քաղաք"
+
+msgid "Color Style:"
+msgstr "Գույնի ոճը."
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Կարգավորեք հետաձգման ժամանակը (րոպեներով) նախքան պաստառի ավտոմատ ներբեռնումը սկսելը"
+
+msgid "Crimson"
+msgstr "Բոսորագույն"
+
+msgid "Customization tool for %s Skin"
+msgstr "Անհատականացման գործիք %s մաշկի համար"
+
+msgid "Dark Green"
+msgstr "Մուգ կանաչ"
+
+msgid "Default"
+msgstr "Կանխադրված"
+
+msgid "Del Line"
+msgstr "Դել Լայն"
+
+msgid "Delete"
+msgstr "Ջնջել"
+
+msgid "Download error: {}"
+msgstr "Ներբեռնման սխալ՝ {}"
+
+msgid "Download in progress"
+msgstr "Ներբեռնումն ընթացքի մեջ է"
+
+msgid "Download now backdrop"
+msgstr "Ներբեռնեք հիմա հետնապատկերը"
+
+msgid "Download now poster"
+msgstr "Ներբեռնեք հիմա պաստառը"
+
+msgid "Downloading Aglare..."
+msgstr ""
+
+msgid "Edit"
+msgstr "Խմբագրել"
+
+msgid "Enable Display Genre icons:"
+msgstr "Միացնել Ցուցադրման ժանրի պատկերակները."
+
+msgid "Enable Display InfoEvents:"
+msgstr "Միացնել Display InfoEvents-ը."
+
+msgid "Enable Display XMC Poster:"
+msgstr "Միացնել Display XMC պաստառը՝"
+
+msgid "Enable Parental Icons:"
+msgstr "Միացնել ծնողական պատկերակները."
+
+msgid "Enable Rating Star:"
+msgstr "Միացնել վարկանիշային աստղը."
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Միջոցառումների ներբեռնման ժամանակ միացրեք կամ անջատեք քեշավորումը՝ կրկնվող որոնումները արագացնելու համար:"
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Միացրեք իրադարձությունների ընդլայնված տեղեկատվության ցուցադրումը, ներառյալ ամբողջական դերասանական կազմը, անձնակազմը, սյուժեի մանրամասները և այլ մետատվյալներ, տեղեկատվական վիջեթում:"
+
+msgid "Error downloading files!"
+msgstr "Չհաջողվեց ներբեռնել ֆայլերը:"
+
+msgid "Error loading: {}"
+msgstr "Սխալ բեռնելիս՝ {}"
+
+msgid "Error {0}: {1}"
+msgstr "Սխալ {0}՝ {1}"
+
+msgid "Error: {}"
+msgstr "Սխալ՝ {}"
+
+msgid "EventView Style:"
+msgstr "EventView ոճը."
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_պաստառներ"
+
+msgid "EventView_NO_Posters"
+msgstr "EventView_NO_պաստառներ"
+
+msgid "Exit"
+msgstr "Ելք"
+
+msgid "File Commander - Addon"
+msgstr "Ֆայլի հրամանատար - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Ֆայլը {} չի գտնվել կամ դատարկ է"
+
+msgid "Green"
+msgstr "Կանաչ"
+
+msgid "Greta"
+msgstr "Գրետա"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Ներմուծե՞լ {0} բանալին {1}-ից:"
+
+msgid "Info..."
+msgstr "Տեղեկություն..."
+
+msgid "InfoBar Date:"
+msgstr "InfoBar Ամսաթիվ:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr ""
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Եղանակը:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr ""
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNԵղանակ"
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr "Infobar_OAWԵղանակ"
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Թարմացումների տեղադրում..."
+
+msgid "Key empty"
+msgstr "Բանալին դատարկ է"
+
+msgid "Key {} successfully loaded!"
+msgstr "Բանալին {} հաջողությամբ բեռնվեց:"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Բաց Մոխրագույն"
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Բեռնել /tmp/{}key.txt-ից"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Տեղական կառուցվածքը ({}) ավելի նոր է, քան սերվերի կառուցվածքը ({}):"
+
+msgid "Location code"
+msgstr "Տեղադրության կոդը"
+
+msgid "MSN location search result"
+msgstr "MSN-ի տեղադրության որոնման արդյունքը"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr "Մագենտա"
+
+msgid "Mint"
+msgstr "Անանուխ"
+
+msgid "No active providers enabled"
+msgstr "Ակտիվ պրովայդերներ միացված չեն"
+
+msgid "OFF"
+msgstr "ԱՆՋԱՏՎԱԾ"
+
+msgid "OK"
+msgstr "Լավ"
+
+msgid "OMDB Only"
+msgstr "Միայն OMDB"
+
+msgid "ON"
+msgstr "ՄԻԱՑՎԱԾ"
+
+msgid "Off"
+msgstr "Անջատված"
+
+msgid "Orange"
+msgstr "Նարնջագույն"
+
+msgid "Personal API key for {}"
+msgstr "Անձնական API բանալի {}-ի համար"
+
+msgid "Pink"
+msgstr "Վարդագույն"
+
+msgid "Please enter a valid city name."
+msgstr "Խնդրում ենք մուտքագրել վավեր քաղաքի անունը:"
+
+msgid "Please enter a valid location code for the city."
+msgstr "Խնդրում ենք մուտքագրել քաղաքի վավեր գտնվելու վայրի կոդը:"
+
+msgid "Poster download error: {}"
+msgstr "Պաստառի ներբեռնման սխալ՝ {}"
+
+msgid "Purple"
+msgstr "Մանուշակագույն"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Իսկապե՞ս ջնջել այս WeatherPlugin գրառումը:"
+
+msgid "Red"
+msgstr "Կարմիր"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Հեռացնել բոլոր png-ները (պաստառ - հետնապատկեր) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Վերագործարկե՞լ GUI-ն հիմա:"
+
+msgid "Save"
+msgstr "Պահպանել"
+
+msgid "Search Code"
+msgstr "Որոնման կոդը"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Երկրորդ Infobar_MSNԵղանակ"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Երկրորդ Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Երկրորդ Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "SecondInfobar ոճը."
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Եղանակ:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI լույս"
+
+msgid "Select Your Font:"
+msgstr "Ընտրեք ձեր տառատեսակը."
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Սահմանեք մեր րոպեն՝ հետնաշերտի ներբեռնման համար"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Պաստառների ներբեռնման համար սահմանեք մեր ժամանակը"
+
+msgid "Settings Apikey Server"
+msgstr "Կարգավորումներ Apikey սերվեր"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Կարգավորեք Aglare Skin Info-ը"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Ցույց տալ յուրաքանչյուր իրադարձության ժանրը ներկայացնող սրբապատկերներ (օրինակ՝ գործողություն, կատակերգություն, դրամա)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Ցույց տալ ծնողների առաջնորդության պատկերակները իրադարձությունների վերաբերյալ՝ բովանդակության վարկանիշը և տարիքային համապատասխանությունը ցույց տալու համար:"
+
+msgid "Show poster from movie in local folder"
+msgstr "Ցուցադրել պաստառը ֆիլմից տեղական պանակում"
+
+msgid "Sienna"
+msgstr "Սիեննա"
+
+msgid "Skin Style:"
+msgstr "Մաշկի ոճը."
+
+msgid "SnowWhite"
+msgstr ""
+
+msgid "Start downloading backdrop immediately"
+msgstr "Անմիջապես սկսեք ներբեռնել հետնաշերտը"
+
+msgid "Start downloading poster immediately"
+msgstr "Անմիջապես սկսեք ներբեռնել պաստառը"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Ոճ 2"
+
+msgid "Style3"
+msgstr "Ոճ 3"
+
+msgid "Style4"
+msgstr "Ոճ 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Աջակցեք E2iplayer Skins-ին."
+
+msgid "System"
+msgstr "Համակարգ"
+
+msgid "TMDB Only"
+msgstr "Միայն TMDB"
+
+msgid "Teal"
+msgstr "Շագանակագույն"
+
+msgid "The file %s is empty."
+msgstr "%s ֆայլը դատարկ է:"
+
+msgid "The file %s was not found."
+msgstr "%s ֆայլը չի ​​գտնվել:"
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Այս գործողությունը հնարավորություն է տալիս ցուցադրել վարկանիշային աստղերը իրադարձությունների համար՝ հիմնվելով ընտրված գնահատման աղբյուրի վրա:"
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Այս գործողությունը հեռացնում է բոլոր png-ները թղթապանակի սարքից (Պաստառ-Հետնապատկեր)"
+
+msgid "Tomato"
+msgstr "Լոլիկ"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Թարմացնել URL-ը, որը նախաստորագրված չէ, բացեք plugin-ը մեկ անգամ Plugins ցանկից:"
+
+msgid "Update check failed: {}"
+msgstr "Թարմացման ստուգումը ձախողվեց՝ {}"
+
+msgid "Update package not found!"
+msgstr "Թարմացման փաթեթը չի գտնվել:"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar ոճը."
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin. Խմբագրել մուտքը"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin. Գրառումների ցանկ"
+
+msgid "White"
+msgstr "Սպիտակ"
+
+msgid "YellowGreen"
+msgstr "ԴեղինԿանաչ"
+
+msgid "You already have the latest version ({})."
+msgstr "Դուք արդեն ունեք վերջին տարբերակը ({}):"
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Տեղադրության կոդը որոնելու համար դուք պետք է մուտքագրեք վավեր քաղաքի անունը:"
+
+msgid "imperial system"
+msgstr "կայսերական համակարգ"
+
+msgid "metric system"
+msgstr "մետրային համակարգ"
+
+msgid "play/show Files"
+msgstr "խաղալ/ցուցադրել Ֆայլեր"
+
+msgid "volume2"
+msgstr "հատոր 2"

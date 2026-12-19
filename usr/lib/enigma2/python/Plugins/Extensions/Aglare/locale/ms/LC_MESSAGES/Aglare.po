@@ -1,0 +1,1494 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Malay <translation-team-ms@lists.sourceforge.net>\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s kunci diimport!"
+
+msgid "1 poster"
+msgstr ""
+
+msgid "ALL1"
+msgstr "SEMUA1"
+
+msgid "ALL2"
+msgstr "SEMUA2"
+
+msgid "API Key Search"
+msgstr "Carian Kunci API"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktifkan / Nyahaktifkan ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktifkan/Nyahaktifkan GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktifkan/Nyahaktifkan IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktifkan/Nyahaktifkan MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktifkan/Nyahaktifkan PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktifkan/Nyahaktifkan {}"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "Aero Slate"
+msgstr ""
+
+msgid "All png are removed from folder!"
+msgstr "Semua png dialih keluar daripada folder!"
+
+msgid "Anthracite Blue"
+msgstr "Biru Antrasit"
+
+msgid "Arctic Blue Gray"
+msgstr "Artik Biru Kelabu"
+
+msgid "Ash Fog"
+msgstr "Kabus Abu"
+
+msgid "Asphalt Blue"
+msgstr "Biru Asfalt"
+
+msgid "Automatic"
+msgstr "Automatik"
+
+msgid "Automatic download of backdrop"
+msgstr "Muat turun automatik tirai latar"
+
+msgid "Automatic download of poster"
+msgstr "Muat turun poster secara automatik"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Ambil tirai latar secara automatik untuk acara kegemaran berdasarkan EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Ambil poster secara automatik untuk acara kegemaran berdasarkan EPG"
+
+msgid "Back"
+msgstr "belakang"
+
+msgid "Backdrop"
+msgstr "Tirai latar"
+
+msgid "Backdrop download error: {}"
+msgstr "Ralat muat turun tirai latar: {}"
+
+msgid "Backup Folder (Press OK to change)"
+msgstr "Folder Sandaran (Tekan OK untuk menukar)"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Bitrate Unit:"
+msgstr "Unit Kadar Bit:"
+
+msgid "Black"
+msgstr "Hitam"
+
+msgid "Blue"
+msgstr "Biru"
+
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Biru"
+
+msgid "Blue Charcoal"
+msgstr "Arang Biru"
+
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Biru"
+
+msgid "Blue Granite"
+msgstr "Granit Biru"
+
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Biru"
+
+msgid "Blue Gray 700"
+msgstr "Biru Kelabu 700"
+
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Biru"
+
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Biru"
+
+msgid "Blue Smoke"
+msgstr "Asap Biru"
+
+msgid "Brick Red"
+msgstr "Merah Bata"
+
+msgid "Bronze Night"
+msgstr "Malam Gangsa"
+
+msgid "Brown"
+msgstr "coklat"
+
+#, fuzzy
+msgid "Brown Night"
+msgstr "coklat"
+
+msgid "Burgundy Night"
+msgstr "Malam Burgundy"
+
+msgid "Buttons background color."
+msgstr "Warna latar belakang butang."
+
+msgid "CD"
+msgstr ""
+
+msgid "CD1"
+msgstr ""
+
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + Protokol + Pelayan + Masa ECM"
+
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr "Caid + Pembaca + Protokol + Pelayan + Masa ECM"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Carbon Gray"
+msgstr "Kelabu Karbon"
+
+msgid "Channel Description Color:"
+msgstr "Warna Penerangan Saluran:"
+
+msgid "Channel Foreground Color:"
+msgstr "Warna Latar Depan Saluran:"
+
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Warna Latar Depan Saluran:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Warna Penerangan Pilihan Saluran:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Warna Latar Depan yang Dipilih Saluran:"
+
+msgid "ChannelSelection Style:"
+msgstr "Gaya Pemilihan Saluran:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Gaya Pemilihan Saluran:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "ChannelSelection_NO_Poster"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "ChannelSelection_NO_Poster"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "ChannelSelection_NO_Poster"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "ChannelSelection_NO_Poster"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "ChannelSelection_NO_Poster"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "ChannelSelection_NO_Poster"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "ChannelSelection_NO_Poster"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_Poster"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "ChannelSelection_NO_Poster_NO_Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "Charcoal"
+msgstr "arang"
+
+msgid "Chestnut"
+msgstr "berangan"
+
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Pilih sama ada kadar bit ditunjukkan dalam Kb/s atau Mb/s."
+
+msgid "City"
+msgstr "Bandar"
+
+msgid "Classic Gray"
+msgstr "Kelabu Klasik"
+
+msgid "Cloud Blue"
+msgstr "Biru Awan"
+
+msgid "Cloud Navy"
+msgstr "Tentera Laut Awan"
+
+msgid "Clouded Steel"
+msgstr "Keluli Berawan"
+
+msgid "Coal"
+msgstr "arang batu"
+
+msgid "Cocoa"
+msgstr "koko"
+
+msgid "Coffee Brown"
+msgstr "Kopi Coklat"
+
+msgid "Cold Fog"
+msgstr "Kabus Sejuk"
+
+msgid "Cold Mist"
+msgstr "Kabus Sejuk"
+
+msgid "Cold Steel"
+msgstr "Keluli Sejuk"
+
+msgid "Color Style:"
+msgstr "Gaya Warna:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Konfigurasikan masa tunda (dalam minit) sebelum memulakan muat turun poster automatik"
+
+msgid "Could not create preset folder: {}"
+msgstr "Tidak dapat mencipta folder pratetap: {}"
+
+msgid "Crimson"
+msgstr "Lembayung"
+
+msgid "Custom"
+msgstr "Adat"
+
+msgid "Custom2"
+msgstr "Adat2"
+
+msgid "Customization tool for %s Skin"
+msgstr "Alat penyesuaian untuk %s Skin"
+
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Hijau Gelap"
+
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Hijau Gelap"
+
+msgid "Dark Silver Blue"
+msgstr "Biru Perak Gelap"
+
+msgid "Dark Steel Blue"
+msgstr "Biru Keluli Gelap"
+
+msgid "Dark Teal Gray"
+msgstr "Kelabu Teal Gelap"
+
+msgid "Dark Walnut"
+msgstr "Walnut Gelap"
+
+msgid "Deep Indigo"
+msgstr "Indigo dalam"
+
+msgid "Deep Ochre"
+msgstr "Oker Dalam"
+
+msgid "Deep Olive Green"
+msgstr "Hijau Zaitun Dalam"
+
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Ungu"
+
+msgid "Deep Slate"
+msgstr "Batu Tulis Dalam"
+
+msgid "Deep Wine"
+msgstr "Wain Dalam"
+
+msgid "Default"
+msgstr "Lalai"
+
+msgid "Default Search (No API)"
+msgstr "Carian Lalai (Tiada API)"
+
+msgid "Del Line"
+msgstr "Talian Del"
+
+msgid "Delete"
+msgstr "Padam"
+
+msgid "Dim Mist"
+msgstr "Kabus Malap"
+
+msgid "Dim Navy"
+msgstr "Tentera Laut Samar"
+
+msgid "Directory creation error:"
+msgstr "Ralat penciptaan direktori:"
+
+msgid "Download error: {}"
+msgstr "Ralat muat turun: {}"
+
+#, fuzzy
+msgid "Download in progress"
+msgstr "Muat turun sedang dijalankan"
+
+msgid "Download now backdrop"
+msgstr "Muat turun sekarang tirai latar"
+
+msgid "Download now poster"
+msgstr "Muat turun poster sekarang"
+
+msgid "Downloading Aglare..."
+msgstr "Memuat turun Aglare..."
+
+msgid "Dusk Gray"
+msgstr "Kelabu Senja"
+
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Biru"
+
+msgid "Dust Gold"
+msgstr "Debu Emas"
+
+msgid "Dust Haze"
+msgstr "Jerebu Debu"
+
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Ungu"
+
+msgid "Dust Slate"
+msgstr "Batu tulis habuk"
+
+msgid "Dusty Red"
+msgstr "Merah Berhabuk"
+
+msgid "Dusty Teal"
+msgstr ""
+
+msgid "ECM Short Format:"
+msgstr "Format Pendek ECM:"
+
+msgid "EMC PX"
+msgstr ""
+
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Gaya Warna:"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Edit Event Name"
+msgstr "Edit Nama Acara"
+
+msgid "Edit Search Query"
+msgstr "Edit Pertanyaan Carian"
+
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Tirai latar"
+
+msgid "Enable Display Genre icons:"
+msgstr "Dayakan ikon Genre Paparan:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Dayakan Paparan InfoEvents:"
+
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+msgid "Enable Logo:"
+msgstr "Dayakan Logo:"
+
+msgid "Enable Parental Icons:"
+msgstr "Dayakan Ikon Ibu Bapa:"
+
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Dayakan Poster XMC Paparan:"
+
+msgid "Enable Rating Star:"
+msgstr "Dayakan Bintang Penilaian:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Dayakan atau lumpuhkan caching semasa muat turun acara untuk mempercepatkan carian berulang."
+
+msgid "Enable or disable the display of backdrops."
+msgstr "Dayakan atau lumpuhkan paparan tirai latar."
+
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Dayakan atau lumpuhkan paparan logo saluran/acara."
+
+msgid "Enable or disable the display of posters."
+msgstr "Dayakan atau lumpuhkan paparan poster."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Dayakan paparan maklumat acara lanjutan, termasuk pelakon penuh, krew, butiran plot dan metadata lain, dalam widget maklumat."
+
+msgid "Enter {} color style name"
+msgstr "Masukkan {} nama gaya warna"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Ralat dengan memproses fail kulit: {}"
+
+msgid "Error downloading files!"
+msgstr "Ralat memuat turun fail!"
+
+msgid "Error loading: {}"
+msgstr "Ralat memuatkan: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Ralat {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Ralat: {}"
+
+msgid "Espresso Brown"
+msgstr ""
+
+msgid "Event Name (< / >):"
+msgstr "Nama Acara (< / >):"
+
+msgid "EventView Style:"
+msgstr "Gaya EventView:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_7_Posters_ALL1"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Evergreen"
+msgstr "malar hijau"
+
+msgid "Exit"
+msgstr "Keluar"
+
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Eksport nilai warna Custom1 ke /etc/enigma2/aglare sebagai <name>_custum1_color.json."
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Eksport Custom1 warna (OK)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Eksport tersuai2 warna (OK)"
+
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Eksport pilihan warna dan ketelusan bernama Custom2 ke /etc/enigma2/aglare sebagai <name>_custum2_color.json."
+
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Semakan kemas kini gagal: {}"
+
+msgid "FHD (1920x1080)"
+msgstr ""
+
+msgid "File Commander - Addon"
+msgstr "Komander Fail - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Fail {} tidak ditemui atau kosong"
+
+msgid "Fjord Gray"
+msgstr "Fjord Grey"
+
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Biru"
+
+msgid "Forest Night"
+msgstr "Malam Hutan"
+
+msgid "Gentle Haze"
+msgstr "Jerebu Lembut"
+
+msgid "Granite Blue"
+msgstr "Biru Granit"
+
+#, fuzzy
+msgid "Graphite"
+msgstr "putih"
+
+msgid "Graphite Blue"
+msgstr "Biru Grafit"
+
+msgid "Green"
+msgstr "hijau"
+
+#, fuzzy
+msgid "Green2"
+msgstr "hijau"
+
+msgid "Greta"
+msgstr ""
+
+msgid "Gunmetal"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Honey Bronze"
+msgstr "Gangsa Madu"
+
+msgid "Import Custom1 colors"
+msgstr "Import warna Tersuai1"
+
+msgid "Import Custom2 colors"
+msgstr "Import Custom2 warna"
+
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Semakan kemas kini gagal: {}"
+
+msgid "Import key {0} from {1}?"
+msgstr "Import kunci {0} daripada {1}?"
+
+msgid "Imported {} color style: {}"
+msgstr "Gaya warna {} yang diimport: {}"
+
+msgid "Indigo Plum"
+msgstr ""
+
+msgid "Info..."
+msgstr "Maklumat..."
+
+msgid "InfoBar Date:"
+msgstr "Tarikh Bar Info:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Gaya InfoBar:"
+
+msgid "InfoBar Weather:"
+msgstr "Cuaca InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar lower color."
+msgstr "Warna bawah bar maklumat."
+
+msgid "Infobar upper color."
+msgstr "Warna atas bar maklumat."
+
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Tarikh Bar Info:"
+
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Tarikh Bar Info:"
+
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Tarikh Bar Info:"
+
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Tarikh Bar Info:"
+
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Tarikh Bar Info:"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobar_NO_Cuaca"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ink Steel"
+msgstr "Keluli Dakwat"
+
+msgid "Ins Line"
+msgstr "Talian Ins"
+
+msgid "Installing updates..."
+msgstr "Memasang kemas kini..."
+
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Nilai warna tidak sah. Gunakan #RRGGBB atau #AARRGGBB, contohnya ff0000 atau #80ff0000"
+
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Nilai warna tidak sah. Gunakan tepat 6 digit hex, contohnya ff0000"
+
+msgid "Invalid preset name."
+msgstr "Nama pratetap tidak sah."
+
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Biru"
+
+msgid "Iron Mist"
+msgstr "Kabus Besi"
+
+msgid "JSON Write Error:"
+msgstr "Ralat Tulis JSON:"
+
+msgid "Jade Smoke"
+msgstr "Asap Jade"
+
+msgid "Key empty"
+msgstr "Kunci kosong"
+
+msgid "Key {} successfully loaded!"
+msgstr "Kunci {} berjaya dimuatkan!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+msgid "Lavender Smoke"
+msgstr "Asap Lavender"
+
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Biru"
+
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Hijau Limau"
+
+msgid "LightGray"
+msgstr "Kelabu Muda"
+
+msgid "LimeGreen"
+msgstr "Hijau Limau"
+
+msgid "List background color."
+msgstr "Senaraikan warna latar belakang."
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Muatkan daripada /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Binaan setempat ({}) lebih baharu daripada binaan pelayan ({})."
+
+msgid "Location code"
+msgstr "Kod lokasi"
+
+msgid "Lucida"
+msgstr ""
+
+msgid "MENU: Settings"
+msgstr "MENU: Tetapan"
+
+msgid "MSN location search result"
+msgstr "Hasil carian lokasi MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Marine Gray"
+msgstr "Kelabu Marin"
+
+msgid "Medium Gray"
+msgstr "Kelabu Sederhana"
+
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+msgid "Menu selector middle color."
+msgstr "Warna tengah pemilih menu."
+
+msgid "Menu selector upper and lower color."
+msgstr "Pemilih menu warna atas dan bawah."
+
+msgid "Midnight Ink"
+msgstr "Dakwat Tengah Malam"
+
+msgid "Midnight Navy"
+msgstr "Tentera Laut Tengah Malam"
+
+msgid "Mild Steel"
+msgstr "Keluli Lembut"
+
+msgid "Mint"
+msgstr "Pudina"
+
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Biru"
+
+msgid "Mix1"
+msgstr "Campuran1"
+
+#, fuzzy
+msgid "Moss Green"
+msgstr "hijau"
+
+#, fuzzy
+msgid "Muted Brown"
+msgstr "coklat"
+
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Lembayung"
+
+msgid "Muted Denim"
+msgstr "Denim yang disenyapkan"
+
+msgid "Muted Emerald"
+msgstr "Zamrud yang disenyapkan"
+
+msgid "Muted Fog"
+msgstr "Kabus yang diredam"
+
+msgid "Muted Gold"
+msgstr "Emas yang disenyapkan"
+
+msgid "Muted Graphite"
+msgstr "Grafit yang disenyapkan"
+
+#, fuzzy
+msgid "Muted Green"
+msgstr "hijau"
+
+msgid "Muted Haze"
+msgstr "Jerebu yang disenyapkan"
+
+msgid "Muted Indigo Gray"
+msgstr "Indigo Grey diredamkan"
+
+msgid "Muted Navy"
+msgstr "Tentera Laut yang disenyapkan"
+
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Ungu"
+
+msgid "Muted Purple Gray"
+msgstr "Diredamkan Kelabu Ungu"
+
+msgid "Muted Rose"
+msgstr "Rose disenyapkan"
+
+msgid "Muted Saffron"
+msgstr "Safron yang disenyapkan"
+
+msgid "Muted Slate"
+msgstr "Slate yang diredamkan"
+
+msgid "Muted Storm"
+msgstr "Ribut yang disenyapkan"
+
+msgid "Muted Violet"
+msgstr "Violet disenyapkan"
+
+msgid "Navy Slate"
+msgstr "Tentera Laut Slate"
+
+msgid "Near Black Blue"
+msgstr "Dekat Black Blue"
+
+msgid "Neutral Gray"
+msgstr "Kelabu Neutral"
+
+#, fuzzy
+msgid "Night Navy"
+msgstr "Kelabu Muda"
+
+msgid "No active providers enabled"
+msgstr "Tiada pembekal aktif didayakan"
+
+msgid "No description available for this option."
+msgstr "Tiada perihalan tersedia untuk pilihan ini."
+
+msgid "No saved {} color style available to import."
+msgstr "Tiada gaya warna {} disimpan tersedia untuk diimport."
+
+msgid "No saved {} color styles"
+msgstr "Tiada gaya warna {} disimpan"
+
+msgid "Nord Blue Gray"
+msgstr "Kelabu Biru Nord"
+
+msgid "Nord Gray"
+msgstr "Kelabu Nord"
+
+msgid "OFF"
+msgstr "DIMATIKAN"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "OMDB Sahaja"
+
+msgid "ON"
+msgstr "HIDUP"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Sokong Kulit E2iplayer:"
+
+msgid "ON/OFF ECM in infobar style."
+msgstr "HIDUP/MATI ECM dalam gaya bar maklumat."
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr "HIDUP/MATI SubsSupport Skins."
+
+msgid "Obsidian Blue"
+msgstr "Biru Obsidian"
+
+msgid "Ocean Mist"
+msgstr "Kabus Lautan"
+
+msgid "Ocean Steel"
+msgstr "Keluli Lautan"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Old Gold"
+msgstr "Emas Lama"
+
+msgid "Orange"
+msgstr "Jingga"
+
+msgid "Original Name (Native)"
+msgstr "Nama Asal (Asli)"
+
+msgid "Oxblood"
+msgstr "Darah lembu"
+
+msgid "Pale Slate"
+msgstr "Batu tulis pucat"
+
+msgid "Personal API key for {}"
+msgstr "Kunci API peribadi untuk {}"
+
+msgid "Petrol Blue"
+msgstr "Biru Petrol"
+
+msgid "Pine Night"
+msgstr "Malam Pine"
+
+msgid "Pink"
+msgstr "Merah jambu"
+
+msgid "Please enter a valid city name."
+msgstr "Sila masukkan nama bandar yang sah."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Sila masukkan kod lokasi yang sah untuk bandar."
+
+msgid "Plum Smoke"
+msgstr "Asap Plum"
+
+msgid "Poster download error: {}"
+msgstr "Ralat muat turun poster: {}"
+
+msgid "Progress bar background color."
+msgstr "Warna latar belakang bar kemajuan."
+
+msgid "Purple"
+msgstr "Ungu"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Betul-betul padamkan Entri WeatherPlugin ini?"
+
+msgid "Red"
+msgstr "Merah"
+
+msgid "Red Night"
+msgstr "Malam Merah"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Alih keluar semua png (poster - tirai latar) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Mulakan semula GUI sekarang?"
+
+msgid "Rosewood"
+msgstr ""
+
+msgid "Rounded icon background lower color."
+msgstr "Warna bawah latar belakang ikon bulat."
+
+msgid "Rounded icon background upper color."
+msgstr "Warna atas latar belakang ikon bulat."
+
+msgid "Save"
+msgstr "Jimat"
+
+msgid "Save Selected"
+msgstr "Simpan Dipilih"
+
+msgid "Screen background lower color."
+msgstr "Warna bawah latar belakang skrin."
+
+msgid "Screen background middle color."
+msgstr "Warna tengah latar belakang skrin."
+
+msgid "Screen background upper color."
+msgstr "Warna atas latar belakang skrin."
+
+msgid "Screen icon background left color."
+msgstr "Warna kiri latar belakang ikon skrin."
+
+msgid "Screen icon background right color."
+msgstr "Warna latar belakang ikon skrin yang betul."
+
+msgid "Sea Ash"
+msgstr "Abu Laut"
+
+msgid "Sea Slate"
+msgstr "Batu Batu Laut"
+
+msgid "Search Code"
+msgstr "Kod Carian"
+
+#, fuzzy
+msgid "Search Method"
+msgstr "Kod Carian"
+
+#, fuzzy
+msgid "Search Query:"
+msgstr "Kod Carian"
+
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Kod Carian"
+
+msgid "Second Infobar background color."
+msgstr "Warna latar belakang Infobar kedua."
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Infobar_MSNWeather Kedua"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Bar Info Kedua_NO_Cuaca"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Infobar_OAWeather kedua"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Gaya SecondInfobar:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Cuaca SecondInfobar:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI cahaya"
+
+msgid "Select Backup Folder"
+msgstr "Pilih Folder Sandaran"
+
+msgid "Select EMC style."
+msgstr "Pilih gaya EMC."
+
+#, fuzzy
+msgid "Select Folder"
+msgstr "Pilih Fon Anda:"
+
+msgid "Select Your Font:"
+msgstr "Pilih Fon Anda:"
+
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Pilih gaya warna Custom1 JSON yang disimpan daripada /etc/enigma2/aglare, kemudian tekan OK untuk mengimportnya."
+
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Pilih gaya warna Custom2 JSON yang disimpan daripada /etc/enigma2/aglare, kemudian tekan OK untuk mengimportnya."
+
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Warna Penerangan Saluran:"
+
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Warna Latar Depan Saluran:"
+
+msgid "Select channel list scrollbar foreground color."
+msgstr "Pilih warna latar depan bar skrol senarai saluran."
+
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Warna Penerangan Pilihan Saluran:"
+
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Warna Latar Depan yang Dipilih Saluran:"
+
+msgid "Select channel selection PIG screen style."
+msgstr "Pilih gaya skrin PIG pemilihan saluran."
+
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Gaya Pemilihan Saluran:"
+
+msgid "Select event view screen style."
+msgstr "Pilih gaya skrin paparan acara."
+
+#, fuzzy
+msgid "Select font style."
+msgstr "Gaya Pemilihan Saluran:"
+
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Pilih gaya bar maklumat. Style5 memaksa ECM dimatikan dan membenarkan OFF/CD sahaja untuk PosterX dan Xtraevent. Style6 memaksa OFF untuk ECM, PosterX dan Xtraevent."
+
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Pilih warna utama kulit. Tersuai = tulis peratus heks dan ketelusan RGB. Custom2 = pilih warna dan ketelusan yang telah ditetapkan."
+
+msgid "Select posterx."
+msgstr "Pilih posterx."
+
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Gaya SecondInfobar:"
+
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Pilih resolusi kulit. Memerlukan permulaan semula GUI."
+
+msgid "Select transparency for odem{}."
+msgstr "Pilih ketelusan untuk odem{}."
+
+msgid "Select volume style."
+msgstr "Pilih gaya kelantangan."
+
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Pilih medan ECM yang ditunjukkan apabila kulit menggunakan Short MYEMUPARA."
+
+msgid "Select xtraevent."
+msgstr "Pilih xtraevent."
+
+msgid "Select {} color style to import"
+msgstr "Pilih {} gaya warna untuk diimport"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Tetapkan Masa kami - minit untuk muat turun Tirai Latar"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Tetapkan Masa kami - minit untuk muat turun Poster"
+
+msgid "Settings Apikey Server"
+msgstr "Tetapan Pelayan Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Sediakan Maklumat Kulit Aglare"
+
+msgid "Shadow Blue"
+msgstr "Biru Bayangan"
+
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Tunjukkan ikon yang mewakili genre setiap acara (cth., aksi, komedi, drama)"
+
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Tunjukkan ikon bimbingan ibu bapa pada acara untuk menunjukkan penilaian kandungan dan kesesuaian umur."
+
+msgid "Show poster from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Tunjukkan poster daripada filem dalam folder tempatan"
+
+msgid "Shows date on infobar."
+msgstr "Menunjukkan tarikh pada bar maklumat."
+
+msgid "Shows weather on infobar."
+msgstr "Menunjukkan cuaca pada bar maklumat."
+
+msgid "Shows weather on second infobar."
+msgstr "Menunjukkan cuaca pada bar maklumat kedua."
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Silver Haze"
+msgstr "Jerebu Perak"
+
+msgid "Silver Slate"
+msgstr "Batu Batu Perak"
+
+msgid "Skin Resolution:"
+msgstr "Resolusi Kulit:"
+
+msgid "Skin Style:"
+msgstr "Gaya Kulit:"
+
+msgid "Slate Carbon"
+msgstr "Karbon Batu tulis"
+
+msgid "Slate Dust"
+msgstr "Debu Batu Tulis"
+
+msgid "Slate Fog"
+msgstr "Kabus Batu Tulis"
+
+msgid "Slate Haze"
+msgstr "Jerebu Batu Tulis"
+
+msgid "Slate Mist"
+msgstr "Kabus Batu Tulis"
+
+msgid "Slate Night"
+msgstr "Malam Slate"
+
+msgid "Slate Ocean"
+msgstr "Lautan Slate"
+
+msgid "Smoke Slate"
+msgstr ""
+
+msgid "Smoky Blue"
+msgstr "Biru Berasap"
+
+msgid "Smoky Steel"
+msgstr "Keluli Berasap"
+
+msgid "SnowWhite"
+msgstr ""
+
+#, fuzzy
+msgid "Soft Black"
+msgstr "Hitam"
+
+#, fuzzy
+msgid "Soft Brown"
+msgstr "coklat"
+
+#, fuzzy
+msgid "Soft Green"
+msgstr "hijau"
+
+msgid "Soft Haze"
+msgstr "Jerebu Lembut"
+
+msgid "Soft Indigo"
+msgstr "nila lembut"
+
+msgid "Soft Lavender"
+msgstr "Lavender lembut"
+
+msgid "Soft Mustard"
+msgstr "Mustard Lembut"
+
+msgid "Soft Red"
+msgstr "Merah Lembut"
+
+msgid "Soft Steel"
+msgstr "Keluli Lembut"
+
+#, fuzzy
+msgid "Soft White"
+msgstr "putih"
+
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Sumber + Caid + Pembaca + Protokol + Pelayan + Port + Masa ECM"
+
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Sumber + Caid + Pembaca + Masa ECM"
+
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Sumber + Prov + Caid + Masa ECM"
+
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Sumber + Prov + Caid + Protokol + Pelayan + Port + Masa ECM"
+
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Sumber + Prov + Caid + Server + Port + Masa ECM"
+
+msgid "Standard Name (Translated)"
+msgstr "Nama Standard (Diterjemah)"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Mula memuat turun tirai latar dengan segera"
+
+msgid "Start downloading poster immediately"
+msgstr "Mula memuat turun poster dengan segera"
+
+msgid "Steel Fog"
+msgstr "Kabus Keluli"
+
+msgid "Steel Gray"
+msgstr "Keluli Kelabu"
+
+msgid "Steel Mist"
+msgstr "Kabus Keluli"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Stone Blue"
+msgstr "Biru Batu"
+
+msgid "Stone Gray"
+msgstr "Kelabu Batu"
+
+msgid "Storm Blue"
+msgstr "Biru Ribut"
+
+msgid "Storm Fog"
+msgstr "Kabus Ribut"
+
+msgid "Storm Gray"
+msgstr "Kelabu Ribut"
+
+msgid "Storm Haze"
+msgstr "Jerebu Ribut"
+
+msgid "Storm Mist"
+msgstr "Kabus Ribut"
+
+msgid "Style2"
+msgstr "Gaya2"
+
+msgid "Style3"
+msgstr "Gaya3"
+
+msgid "Style4"
+msgstr "Gaya4"
+
+#, fuzzy
+msgid "Style5 CD"
+msgstr "Gaya2"
+
+#, fuzzy
+msgid "Style6"
+msgstr "Gaya2"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Sokong Kulit E2iplayer:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Sokong Kulit E2iplayer:"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "TMDB Only"
+msgstr "TMDB Sahaja"
+
+msgid "Tailwind Gray"
+msgstr "Kelabu Angin Ekor"
+
+msgid "Teal"
+msgstr ""
+
+msgid "Teal Smoke"
+msgstr "Asap Teal"
+
+msgid "The file %s is empty."
+msgstr "Fail %s kosong."
+
+msgid "The file %s was not found."
+msgstr "Fail %s tidak ditemui."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Operasi ini membolehkan paparan bintang penilaian untuk acara, berdasarkan sumber penilaian yang dipilih."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Operasi ini mengalih keluar semua png daripada peranti folder (Poster-Latar Belakang)"
+
+msgid "Title Preference"
+msgstr "Keutamaan Tajuk"
+
+msgid "Tomato"
+msgstr "tomato"
+
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Peratus ketelusan untuk odem{}. 0 = MATI, 100 = telus sepenuhnya."
+
+msgid "Twilight Blue"
+msgstr "Biru Senja"
+
+#, fuzzy
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Kemas kini URL yang tidak dimulakan, buka pemalam sekali daripada menu Pemalam dahulu."
+
+msgid "Update check failed: {}"
+msgstr "Semakan kemas kini gagal: {}"
+
+msgid "Update package not found!"
+msgstr "Kemas kini pakej tidak ditemui!"
+
+msgid "Violet Night"
+msgstr "Malam Violet"
+
+msgid "VolumeBar Style:"
+msgstr "Gaya VolumeBar:"
+
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+msgid "Walnut"
+msgstr "kenari"
+
+msgid "Warm Brass"
+msgstr "Loyang Panas"
+
+#, fuzzy
+msgid "Warm Brown"
+msgstr "coklat"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Edit Entri"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Senarai Entri"
+
+msgid "White"
+msgstr "putih"
+
+msgid "YellowGreen"
+msgstr "KuningHijau"
+
+msgid "You already have the latest version ({})."
+msgstr "Anda sudah mempunyai versi terkini ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Anda perlu memasukkan nama bandar yang sah sebelum anda boleh mencari kod lokasi."
+
+msgid "imperial system"
+msgstr "sistem empayar"
+
+msgid "metric system"
+msgstr "sistem metrik"
+
+msgid "odem{} color"
+msgstr "warna odem{}."
+
+msgid "odem{} transparency"
+msgstr "odem{} ketelusan"
+
+msgid "odem{} transparency %"
+msgstr "% ketelusan{} odem"
+
+msgid "play/show Files"
+msgstr "main/tunjukkan Fail"
+
+msgid "volume2"
+msgstr "jilid2"
+
+msgid "window title foreground."
+msgstr "tajuk tetingkap latar depan."
+
+msgid "{} color style exported to {}"
+msgstr "{} gaya warna dieksport ke {}"
+
+msgid "{} preset data was not found in this file."
+msgstr "Data pratetap {} tidak ditemui dalam fail ini."

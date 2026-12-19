@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Occitan\n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s clau importada !"
+
+msgid "1 poster"
+msgstr "1 aficha"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Activar/Desactivar ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Activar/Desactivar GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Activar/Desactivar IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Activar/Desactivar MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Activar/Desactivar PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Activar/Desactivar {}"
+
+msgid "Add"
+msgstr "Apondre"
+
+msgid "All png are removed from folder!"
+msgstr "Todos los png son eliminados del carpeta!"
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Automatic download of backdrop"
+msgstr "Telecargament automatic de fons"
+
+msgid "Automatic download of poster"
+msgstr "Telecargament automatic de l'aficha"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Recuperar automaticament lo fons pels eveniments favorits en foncion de l'EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Recuperar automaticament d'afichas pels eveniments favorits basats sus EPG"
+
+msgid "Back"
+msgstr "Arrièr"
+
+msgid "Backdrop"
+msgstr "Telón de fons"
+
+msgid "Backdrop download error: {}"
+msgstr "Error de telecargament de fons : {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Negre"
+
+msgid "Blue"
+msgstr "Blau"
+
+msgid "Brown"
+msgstr "Marron"
+
+msgid "Cancel"
+msgstr "Anullar"
+
+msgid "Channel Description Color:"
+msgstr "Descripcion del canal Color:"
+
+msgid "Channel Foreground Color:"
+msgstr "Color del primièr plan del canal:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Canal seleccionat descripcion color:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Color de primièr plan seleccionat del canal:"
+
+msgid "ChannelSelection Style:"
+msgstr "Estil de seleccion de canal:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Seleccion de Canal_1_Aficha_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "Seleccion de Canal_1_Aficha_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "Seleccion de Canal_4_Afichas_EX"
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "Seleccion de Canal_4_Afichas_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "Seleccion de Canal_6_Afichas_EX"
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "Seleccion de Canal_6_Afichas_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "Seleccion_Canal_Retrocedente_H_EX"
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "Seleccion de canal_retorn_H_PX"
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr "Seleccion de canal_retrocèu_V_EX"
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "Seleccion de canal_retorn_V_PX"
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "Seleccion de Canal_PAS_Afichas"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "Seleccion de Canal_PAS_Afichas_PAS_Picòn"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "CanalSeleccion_big_mini_tv"
+
+msgid "City"
+msgstr "Vila"
+
+msgid "Color Style:"
+msgstr "Estil de color:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Configuratz lo temps de retard (en minutas) abans de començar lo telecargament automatic de l'aficha"
+
+msgid "Crimson"
+msgstr "Carmesí"
+
+msgid "Customization tool for %s Skin"
+msgstr "Aisina de personalizacion per %s Skin"
+
+msgid "Dark Green"
+msgstr "Verd Escur"
+
+msgid "Default"
+msgstr "Defaut"
+
+msgid "Del Line"
+msgstr "Del Linha"
+
+msgid "Delete"
+msgstr "Escafar"
+
+msgid "Download error: {}"
+msgstr "Error de telecargament : {}"
+
+msgid "Download in progress"
+msgstr "Telecargament en cors"
+
+msgid "Download now backdrop"
+msgstr "Telecargatz ara fons"
+
+msgid "Download now poster"
+msgstr "Telecargatz ara l'aficha"
+
+msgid "Downloading Aglare..."
+msgstr "En telecargament d'Aglare..."
+
+msgid "Edit"
+msgstr "Modificar"
+
+msgid "Enable Display Genre icons:"
+msgstr "Activar l'afichatge de las icònas de genre :"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Activar l'afichatge dels eveniments d'informacion :"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Activar l'afichatge de l'aficha XMC :"
+
+msgid "Enable Parental Icons:"
+msgstr "Activar las icònas parentalas :"
+
+msgid "Enable Rating Star:"
+msgstr "Activar l'estela de classament:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Activar o desactivar lo cache pendent lo telecargament d'eveniments per accelerar las recèrcas repetidas."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Activar l'afichatge d'informacions d'eveniments estendudas, inclusent lo cast complet, l'equipa, los detalhs de l'intriga e d'autras metadonadas, dins lo widget d'informacions."
+
+msgid "Error downloading files!"
+msgstr "Error al moment de telecargar de fichièrs !"
+
+msgid "Error loading: {}"
+msgstr "Error al moment de cargament : {}"
+
+msgid "Error {0}: {1}"
+msgstr "Error {0} : {1}"
+
+msgid "Error: {}"
+msgstr ""
+
+msgid "EventView Style:"
+msgstr "Estil de vista d'eveniments:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Sortida"
+
+msgid "File Commander - Addon"
+msgstr "Comandant de fichièrs - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Fichièr {} pas trobat o void"
+
+msgid "Green"
+msgstr "Verd"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Importar la clau {0} dempuèi {1}?"
+
+msgid "Info..."
+msgstr "Informacions..."
+
+msgid "InfoBar Date:"
+msgstr "Data de l'InfoBar:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Estil de la barra d'informacion:"
+
+msgid "InfoBar Weather:"
+msgstr "Temps de l'InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Data_de_infobar"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNMeteo"
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobar_NO_Meteo"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "Linha Ins"
+
+msgid "Installing updates..."
+msgstr "Installacion de mesas a jorn..."
+
+msgid "Key empty"
+msgstr "clau voida"
+
+msgid "Key {} successfully loaded!"
+msgstr "La clau {} cargada amb succès !"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Gris clar"
+
+msgid "LimeGreen"
+msgstr "Verd Lime"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Cargar dempuèi /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "La version locala ({}) es mai novèla que la version del servidor ({})."
+
+msgid "Location code"
+msgstr "Còdi d'emplaçament"
+
+msgid "MSN location search result"
+msgstr "Resultat de recèrca d'emplaçament MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Menta"
+
+msgid "No active providers enabled"
+msgstr "Cap de provesidor actiu pas activat"
+
+msgid "OFF"
+msgstr "DESACTIVAT"
+
+msgid "OK"
+msgstr "ÒC BEN"
+
+msgid "OMDB Only"
+msgstr "OMDB solament"
+
+msgid "ON"
+msgstr "SUS"
+
+msgid "Off"
+msgstr "Desactivat"
+
+msgid "Orange"
+msgstr "Irange"
+
+msgid "Personal API key for {}"
+msgstr "Clau API personala per {}"
+
+msgid "Pink"
+msgstr "Ròsa"
+
+msgid "Please enter a valid city name."
+msgstr "Picatz un nom de vila valid."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Picatz un còdi d'emplaçament valid per la vila."
+
+msgid "Poster download error: {}"
+msgstr "Error de telecargament de l'aficha : {}"
+
+msgid "Purple"
+msgstr "Violet"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Suprimir vertadièrament aquesta entrada WeatherPlugin?"
+
+msgid "Red"
+msgstr "Roge"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Suprimir tot png (aficha - fons) (D'acòrdi)"
+
+msgid "Restart GUI now?"
+msgstr "Tornatz aviar l'interfaci utilizaire ara?"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Search Code"
+msgstr "Còde de recèrca"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Segonda Infobar_MSNMeteo"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Segonda Infobar_PAS_Meteo"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Segonda Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Estil de la Segonda Infobar:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SegondInfobar Meteo:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Second Infobar Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Lutz de l'interfàcia utilizaire de Segoe"
+
+msgid "Select Your Font:"
+msgstr "Seleccionatz vòstra poliça:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Definir l'ora nòstre - minuta per lo telecargament de fons"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Definir l'ora nòstra - minuta per la telecargament de l'aficha"
+
+msgid "Settings Apikey Server"
+msgstr "Paramètres del servidor Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Configuracion d'informacions sus la pèl d'Aglare"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Mostrar las icònas representant lo genre de cada eveniment (per exemple, accion, comèdia, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Afichar las icònas d'orientacion parentala suls eveniments per indicar la nòta del contengut e l'adequacion per l'edat."
+
+msgid "Show poster from movie in local folder"
+msgstr "Afichar l'aficha del filme dins lo dorsièr local"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Estil de pèl:"
+
+msgid "SnowWhite"
+msgstr "Blancanèu"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Començatz de telecargar de fons immediatament"
+
+msgid "Start downloading poster immediately"
+msgstr "Començatz de telecargar l'aficha immediatament"
+
+msgid "SteelBlue"
+msgstr "Blau d'acièr"
+
+msgid "Style2"
+msgstr "Estil2"
+
+msgid "Style3"
+msgstr "Estil3"
+
+msgid "Style4"
+msgstr "Estil4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Supòrt de pèls E2iplayer:"
+
+msgid "System"
+msgstr "Sistèma"
+
+msgid "TMDB Only"
+msgstr "TMDB solament"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Lo fichièr %s es void."
+
+msgid "The file %s was not found."
+msgstr "Lo fichièr %s es pas estat trobat."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Aquesta operacion permet l'afichatge de las estelas de nòta pels eveniments, en foncion de la font de nòta seleccionada."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Aquesta operacion suprimís totes los png del periferic de dorsièr (Poster-Backdrop)"
+
+msgid "Tomato"
+msgstr "Tomata"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "L'URL de mesa a jorn pas inicializada dobrissètz l'ensamblador un còp dempuèi lo menú Ensambladors d'en primièr."
+
+msgid "Update check failed: {}"
+msgstr "La verificacion de la mesa a jorn a fracassat : {}"
+
+msgid "Update package not found!"
+msgstr "Lo paquet de mesa a jorn pas trobat !"
+
+msgid "VolumeBar Style:"
+msgstr "Estil de barra de volum:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Modificar l'entrada"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Lista de las dintradas"
+
+msgid "White"
+msgstr "Blanc"
+
+msgid "YellowGreen"
+msgstr "JauneVèrd"
+
+msgid "You already have the latest version ({})."
+msgstr "Avètz ja la darrièra version ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Vos cal picar un nom de vila valid abans de poder recercar lo còde d'emplaçament."
+
+msgid "imperial system"
+msgstr "sistèma imperial"
+
+msgid "metric system"
+msgstr "sistèma metric"
+
+msgid "play/show Files"
+msgstr "jogar/afichar los fichièrs"
+
+msgid "volume2"
+msgstr "volum2"

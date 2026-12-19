@@ -1,0 +1,58 @@
+<screen name="SecondInfoBar" position="0,0" size="2560,1440" backgroundColor="transparent" flags="wfNoBorder">
+  <panel name="infobartemp" />
+  <eLabel backgroundColor="igsd,igsdt,vertical" cornerRadius="40" position="13,41" size="2533,1012" zPosition="-99" />
+  <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="27,979" size="2507,67" zPosition="-80" />
+  <eLabel name="" position="27,147" size="2507,400" zPosition="-70" cornerRadius="40" backgroundColor="mcolor7" foregroundColor="mcolor7" />
+  <eLabel name="" position="27,568" size="2507,400" zPosition="-71" cornerRadius="40" backgroundColor="mcolor7" foregroundColor="mcolor7" />
+  <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="53,223" size="2015,4" zPosition="99" />
+  <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="53,644" size="2015,4" zPosition="99" />
+  <!-- /* sep #####################################################-->
+  <widget source="session.Event_Now" render="Label" position="347,160" size="960,53" font="Regular; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
+    <convert type="EventName">Name</convert>
+  </widget>
+  <widget source="session.Event_Next" render="Label" position="347,581" size="960,53" font="Regular; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
+    <convert type="EventName">Name</convert>
+  </widget>
+<widget source="session.Event_Now" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="53,237" size="2180,299" halign="left" font="Regular; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="white">
+    <convert type="EventName">ExtendedDescription</convert>
+  </widget>
+  <widget source="session.Event_Next" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="53,659" size="2180,299" halign="left" font="Regular; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="white">
+    <convert type="EventName">ExtendedDescription</convert>
+  </widget>
+  <widget source="session.Event_Now" render="Label" position="1285,160" size="400,53" halign="center" font="Regular; 35" transparent="1" backgroundColor="background" valign="center" zPosition="1" noWrap="1">
+    <convert type="EventName">Genre</convert>
+  </widget>
+  <widget source="session.Event_Now" render="Label" position="1693,160" size="533,53" halign="center" font="Regular; 35" transparent="1" backgroundColor="background" valign="center" zPosition="1" noWrap="1">
+    <convert type="EventName">Rating</convert>
+  </widget>
+  <widget source="session.Event_Next" render="Label" position="1285,581" size="400,53" halign="center" font="Regular; 35" transparent="1" backgroundColor="background" valign="center" zPosition="1" noWrap="1">
+    <convert type="EventName">Genre</convert>
+  </widget>
+  <widget source="session.Event_Next" render="Label" position="1693,581" size="533,53" halign="center" font="Regular; 35" transparent="1" backgroundColor="background" valign="center" zPosition="1" noWrap="1">
+    <convert type="EventName">Rating</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1013,985" size="533,53" font="Regular; 32" backgroundColor="background" transparent="1" halign="center" zPosition="99" valign="center" noWrap="1">
+  <convert type="AglareServName2">StreamType</convert>
+<convert type="AglareServName2">StreamHost</convert>
+    <convert type="ConverterRotator">3</convert>
+  </widget>
+  <widget source="session.Event_Now" render="Label" position="80,160" size="267,53" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+    <convert type="EventTime">Times</convert>
+    <convert type="ClockToText">Format:%H:%M</convert>
+  </widget>
+  <widget source="session.Event_Next" render="Label" position="80,581" size="267,53" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+    <convert type="EventTime">Times</convert>
+    <convert type="ClockToText">Format:%H:%M</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1956,985" size="564,53" font="Regular; 32" backgroundColor="background" transparent="1" halign="right" zPosition="99" valign="center" noWrap="1">
+  <convert type="AglareServName2">Reference</convert>
+</widget>
+  <eLabel name="" position="33,164" size="51,51" font="icomoon; 48" text="" transparent="1" valign="center" halign="center" zPosition="99" foregroundColor="green" backgroundColor="black" />
+  <eLabel name="" position="33,585" size="51,51" font="icomoon; 48" text="" transparent="1" valign="center" halign="center" zPosition="99" foregroundColor="red" backgroundColor="black" />
+  <widget font="Bold; 40" halign="right" position="2129,61" render="Label" size="395,67" source="global.CurrentTime" transparent="1" zPosition="1">
+  <convert type="ClockToText">Format:%a %d.%m. | %H:%M</convert>
+</widget>
+  <widget source="session.CurrentService" render="Label" position="40,985" size="744,53" font="Regular; 35" transparent="1" zPosition="5" foregroundColor="white" backgroundColor="background" halign="left" valign="center" noWrap="1" text="PidInfo">
+    <convert type="AglareBase">PidHexInfo</convert>
+  </widget>
+  

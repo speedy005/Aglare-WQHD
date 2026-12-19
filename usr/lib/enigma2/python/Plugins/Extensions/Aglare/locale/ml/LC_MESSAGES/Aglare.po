@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Malayalam <smc-discuss@googlegroups.com>\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s കീ ഇറക്കുമതി ചെയ്തു!"
+
+msgid "1 poster"
+msgstr "1 പോസ്റ്റർ"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA സജീവമാക്കുക/നിർജ്ജീവമാക്കുക"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE സജീവമാക്കുക/നിർജ്ജീവമാക്കുക"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB സജീവമാക്കുക/നിർജ്ജീവമാക്കുക"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOV സജീവമാക്കുക/നിർജ്ജീവമാക്കുക"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMMETV സജീവമാക്കുക/നിർജ്ജീവമാക്കുക"
+
+msgid "Activate/Deactivate {}"
+msgstr "{} സജീവമാക്കുക/നിർജ്ജീവമാക്കുക"
+
+msgid "Add"
+msgstr "ചേർക്കുക"
+
+msgid "All png are removed from folder!"
+msgstr "എല്ലാ png ഫോൾഡറിൽ നിന്നും നീക്കം ചെയ്തു!"
+
+msgid "Automatic"
+msgstr "ഓട്ടോമാറ്റിക്"
+
+msgid "Automatic download of backdrop"
+msgstr "ബാക്ക്‌ഡ്രോപ്പിൻ്റെ യാന്ത്രിക ഡൗൺലോഡ്"
+
+msgid "Automatic download of poster"
+msgstr "പോസ്റ്ററിൻ്റെ യാന്ത്രിക ഡൗൺലോഡ്"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "ഇപിജി അടിസ്ഥാനമാക്കി പ്രിയപ്പെട്ട ഇവൻ്റുകൾക്കായി സ്വയമേവ ബാക്ക്‌ഡ്രോപ്പ് ലഭ്യമാക്കുക"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "ഇപിജി അടിസ്ഥാനമാക്കി പ്രിയപ്പെട്ട ഇവൻ്റുകൾക്കായി സ്വയമേവ പോസ്റ്ററുകൾ ലഭ്യമാക്കുക"
+
+msgid "Back"
+msgstr "തിരികെ"
+
+msgid "Backdrop"
+msgstr "പശ്ചാത്തലം"
+
+msgid "Backdrop download error: {}"
+msgstr "ബാക്ക്‌ഡ്രോപ്പ് ഡൗൺലോഡ് പിശക്: {}"
+
+msgid "BebasNeue"
+msgstr "ഫ്രീന്യൂ"
+
+msgid "Black"
+msgstr "കറുപ്പ്"
+
+msgid "Blue"
+msgstr "നീല"
+
+msgid "Brown"
+msgstr "തവിട്ട്"
+
+msgid "Cancel"
+msgstr "റദ്ദാക്കുക"
+
+msgid "Channel Description Color:"
+msgstr "ചാനൽ വിവരണം നിറം:"
+
+msgid "Channel Foreground Color:"
+msgstr "ചാനൽ ഫോർഗ്രൗണ്ട് വർണ്ണം:"
+
+msgid "Channel Selected Description Color:"
+msgstr "ചാനൽ തിരഞ്ഞെടുത്ത വിവരണ വർണ്ണം:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "ചാനൽ തിരഞ്ഞെടുത്ത മുൻഭാഗം നിറം:"
+
+msgid "ChannelSelection Style:"
+msgstr "ചാനൽ തിരഞ്ഞെടുക്കൽ ശൈലി:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "നഗരം"
+
+msgid "Color Style:"
+msgstr "വർണ്ണ ശൈലി:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "ഓട്ടോമാറ്റിക് പോസ്റ്റർ ഡൗൺലോഡ് ആരംഭിക്കുന്നതിന് മുമ്പ് കാലതാമസം സമയം (മിനിറ്റുകളിൽ) കോൺഫിഗർ ചെയ്യുക"
+
+msgid "Crimson"
+msgstr "സിന്ദൂരം"
+
+msgid "Customization tool for %s Skin"
+msgstr "%s ചർമ്മത്തിനായുള്ള ഇഷ്‌ടാനുസൃതമാക്കൽ ഉപകരണം"
+
+msgid "Dark Green"
+msgstr "ഇരുണ്ട പച്ച"
+
+msgid "Default"
+msgstr "സ്ഥിരസ്ഥിതി"
+
+msgid "Del Line"
+msgstr "ഡെൽ ലൈൻ"
+
+msgid "Delete"
+msgstr "ഇല്ലാതാക്കുക"
+
+msgid "Download error: {}"
+msgstr "ഡൗൺലോഡ് പിശക്: {}"
+
+msgid "Download in progress"
+msgstr "ഡൗൺലോഡ് പുരോഗമിക്കുന്നു"
+
+msgid "Download now backdrop"
+msgstr "ബാക്ക്‌ഡ്രോപ്പ് ഇപ്പോൾ ഡൗൺലോഡ് ചെയ്യുക"
+
+msgid "Download now poster"
+msgstr "ഇപ്പോൾ പോസ്റ്റർ ഡൗൺലോഡ് ചെയ്യുക"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare ഡൗൺലോഡ് ചെയ്യുന്നു..."
+
+msgid "Edit"
+msgstr "എഡിറ്റ് ചെയ്യുക"
+
+msgid "Enable Display Genre icons:"
+msgstr "ഡിസ്പ്ലേ ജെനർ ഐക്കണുകൾ പ്രവർത്തനക്ഷമമാക്കുക:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "ഡിസ്പ്ലേ ഇൻഫോ ഇവൻ്റുകൾ പ്രവർത്തനക്ഷമമാക്കുക:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "ഡിസ്പ്ലേ എക്സ്എംസി പോസ്റ്റർ പ്രവർത്തനക്ഷമമാക്കുക:"
+
+msgid "Enable Parental Icons:"
+msgstr "രക്ഷാകർതൃ ഐക്കണുകൾ പ്രവർത്തനക്ഷമമാക്കുക:"
+
+msgid "Enable Rating Star:"
+msgstr "റേറ്റിംഗ് സ്റ്റാർ പ്രവർത്തനക്ഷമമാക്കുക:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "ആവർത്തിച്ചുള്ള തിരയലുകൾ വേഗത്തിലാക്കാൻ ഇവൻ്റ് ഡൗൺലോഡ് സമയത്ത് കാഷെ ചെയ്യൽ പ്രവർത്തനക്ഷമമാക്കുക അല്ലെങ്കിൽ പ്രവർത്തനരഹിതമാക്കുക."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "വിവര വിജറ്റിൽ പൂർണ്ണ അഭിനേതാക്കൾ, ജോലിക്കാർ, പ്ലോട്ട് വിശദാംശങ്ങൾ, മറ്റ് മെറ്റാഡാറ്റ എന്നിവയുൾപ്പെടെ വിപുലമായ ഇവൻ്റ് വിവരങ്ങളുടെ പ്രദർശനം പ്രവർത്തനക്ഷമമാക്കുക."
+
+msgid "Error downloading files!"
+msgstr "ഫയലുകൾ ഡൗൺലോഡ് ചെയ്യുന്നതിൽ പിശക്!"
+
+msgid "Error loading: {}"
+msgstr "ലോഡുചെയ്യുന്നതിൽ പിശക്: {}"
+
+msgid "Error {0}: {1}"
+msgstr "പിശക് {0}: {1}"
+
+msgid "Error: {}"
+msgstr "പിശക്: {}"
+
+msgid "EventView Style:"
+msgstr "ഇവൻ്റ് വ്യൂ ശൈലി:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "പുറത്ത്"
+
+msgid "File Commander - Addon"
+msgstr "ഫയൽ കമാൻഡർ - ആഡോൺ"
+
+msgid "File {} not found or empty"
+msgstr "ഫയൽ {} കണ്ടെത്തിയില്ല അല്ലെങ്കിൽ ശൂന്യമാണ്"
+
+msgid "Green"
+msgstr "പച്ച"
+
+msgid "Greta"
+msgstr "ഗ്രെറ്റ"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "{1}-ൽ നിന്ന് കീ {0} ഇറക്കുമതി ചെയ്യണോ?"
+
+msgid "Info..."
+msgstr "വിവരം..."
+
+msgid "InfoBar Date:"
+msgstr "ഇൻഫോബാർ തീയതി:"
+
+msgid "InfoBar ECM:"
+msgstr "ഇൻഫോബാർ ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr "ഇൻഫോബാർ പോസ്റ്റർ എക്സ്:"
+
+msgid "InfoBar Style:"
+msgstr "ഇൻഫോബാർ ശൈലി:"
+
+msgid "InfoBar Weather:"
+msgstr "ഇൻഫോബാർ കാലാവസ്ഥ:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "ഇൻഫോബാർ_തീയതി"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "ഇൻഫോബാർ_NO_തീയതി"
+
+msgid "Infobar_NO_Weather"
+msgstr "ഇൻഫോബാർ_NO_Weather"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "ഇൻസ് ലൈൻ"
+
+msgid "Installing updates..."
+msgstr "അപ്ഡേറ്റുകൾ ഇൻസ്റ്റാൾ ചെയ്യുന്നു..."
+
+msgid "Key empty"
+msgstr "താക്കോൽ ശൂന്യമാണ്"
+
+msgid "Key {} successfully loaded!"
+msgstr "കീ {} വിജയകരമായി ലോഡുചെയ്‌തു!"
+
+msgid "KhalidArtboldRegular"
+msgstr "ഖാലിദ് ആർട്ട്ബോൾഡ് റെഗുലർ"
+
+msgid "LightGray"
+msgstr "ഇളം ചാരനിറം"
+
+msgid "LimeGreen"
+msgstr "ലൈംഗ്രീൻ"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "/tmp/{}key.txt-ൽ നിന്ന് ലോഡ് ചെയ്യുക"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "ലോക്കൽ ബിൽഡ് ({}) സെർവർ ബിൽഡിനേക്കാൾ ({}) പുതിയതാണ്."
+
+msgid "Location code"
+msgstr "ലൊക്കേഷൻ കോഡ്"
+
+msgid "MSN location search result"
+msgstr "MSN ലൊക്കേഷൻ തിരയൽ ഫലം"
+
+msgid "MV Boli"
+msgstr "എം വി ബോളി"
+
+msgid "Magenta"
+msgstr "മജന്ത"
+
+msgid "Mint"
+msgstr "തുളസി"
+
+msgid "No active providers enabled"
+msgstr "സജീവ ദാതാക്കളൊന്നും പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല"
+
+msgid "OFF"
+msgstr "ഓഫ്"
+
+msgid "OK"
+msgstr "ശരി"
+
+msgid "OMDB Only"
+msgstr "OMDB മാത്രം"
+
+msgid "ON"
+msgstr "ഓൺ"
+
+msgid "Off"
+msgstr "ഓഫ്"
+
+msgid "Orange"
+msgstr "ഓറഞ്ച്"
+
+msgid "Personal API key for {}"
+msgstr "{} എന്നതിനായുള്ള വ്യക്തിഗത API കീ"
+
+msgid "Pink"
+msgstr "പിങ്ക്"
+
+msgid "Please enter a valid city name."
+msgstr "സാധുവായ ഒരു നഗരത്തിൻ്റെ പേര് നൽകുക."
+
+msgid "Please enter a valid location code for the city."
+msgstr "നഗരത്തിനായുള്ള സാധുവായ ഒരു ലൊക്കേഷൻ കോഡ് നൽകുക."
+
+msgid "Poster download error: {}"
+msgstr "പോസ്റ്റർ ഡൗൺലോഡ് പിശക്: {}"
+
+msgid "Purple"
+msgstr "പർപ്പിൾ"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "ഈ WeatherPlugin എൻട്രി ശരിക്കും ഇല്ലാതാക്കണോ?"
+
+msgid "Red"
+msgstr "ചുവപ്പ്"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "എല്ലാ png (പോസ്റ്റർ - ബാക്ക്‌ഡ്രോപ്പ്) നീക്കം ചെയ്യുക (ശരി)"
+
+msgid "Restart GUI now?"
+msgstr "GUI ഇപ്പോൾ പുനരാരംഭിക്കണോ?"
+
+msgid "Save"
+msgstr "സംരക്ഷിക്കുക"
+
+msgid "Search Code"
+msgstr "തിരയൽ കോഡ്"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "രണ്ടാമത്തെ Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "രണ്ടാമത്തെ Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "രണ്ടാമത്തെ Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "സെക്കൻഡ് ഇൻഫോബാർ ശൈലി:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar കാലാവസ്ഥ:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "സെഗോ യുഐ ലൈറ്റ്"
+
+msgid "Select Your Font:"
+msgstr "നിങ്ങളുടെ ഫോണ്ട് തിരഞ്ഞെടുക്കുക:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "ബാക്ക്‌ഡ്രോപ്പ് ഡൗൺലോഡിനായി ഞങ്ങളുടെ - മിനിറ്റ് സമയം സജ്ജമാക്കുക"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "പോസ്റ്റർ ഡൗൺലോഡ് ചെയ്യുന്നതിനായി നമ്മുടെ - മിനിറ്റ് സമയം സജ്ജമാക്കുക"
+
+msgid "Settings Apikey Server"
+msgstr "ക്രമീകരണങ്ങൾ Apikey സെർവർ"
+
+msgid "Setup Aglare Skin Info"
+msgstr "അഗ്ലയർ സ്കിൻ വിവരം സജ്ജീകരിക്കുക"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "ഓരോ ഇവൻ്റിൻ്റെയും വിഭാഗത്തെ പ്രതിനിധീകരിക്കുന്ന ഐക്കണുകൾ കാണിക്കുക (ഉദാ. ആക്ഷൻ, കോമഡി, നാടകം)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "ഉള്ളടക്ക റേറ്റിംഗും പ്രായ അനുയോജ്യതയും സൂചിപ്പിക്കാൻ ഇവൻ്റുകളിൽ രക്ഷാകർതൃ മാർഗ്ഗനിർദ്ദേശ ഐക്കണുകൾ കാണിക്കുക."
+
+msgid "Show poster from movie in local folder"
+msgstr "ലോക്കൽ ഫോൾഡറിൽ സിനിമയിൽ നിന്നുള്ള പോസ്റ്റർ കാണിക്കുക"
+
+msgid "Sienna"
+msgstr "സിയന്ന"
+
+msgid "Skin Style:"
+msgstr "ചർമ്മ ശൈലി:"
+
+msgid "SnowWhite"
+msgstr "മഞ്ഞുപോലെ വെളുത്ത"
+
+msgid "Start downloading backdrop immediately"
+msgstr "ബാക്ക്‌ഡ്രോപ്പ് ഡൗൺലോഡ് ചെയ്യാൻ ഉടൻ ആരംഭിക്കുക"
+
+msgid "Start downloading poster immediately"
+msgstr "പോസ്റ്റർ ഉടൻ ഡൗൺലോഡ് ചെയ്യാൻ ആരംഭിക്കുക"
+
+msgid "SteelBlue"
+msgstr "സ്റ്റീൽബ്ലൂ"
+
+msgid "Style2"
+msgstr "ശൈലി2"
+
+msgid "Style3"
+msgstr "ശൈലി3"
+
+msgid "Style4"
+msgstr "ശൈലി4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "E2iplayer Skins പിന്തുണയ്ക്കുക:"
+
+msgid "System"
+msgstr "സിസ്റ്റം"
+
+msgid "TMDB Only"
+msgstr "TMDB മാത്രം"
+
+msgid "Teal"
+msgstr "ടീൽ"
+
+msgid "The file %s is empty."
+msgstr "%s ഫയൽ ശൂന്യമാണ്."
+
+msgid "The file %s was not found."
+msgstr "%s ഫയൽ കണ്ടെത്തിയില്ല."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "തിരഞ്ഞെടുത്ത റേറ്റിംഗ് ഉറവിടത്തെ അടിസ്ഥാനമാക്കി ഇവൻ്റുകൾക്കായി റേറ്റിംഗ് നക്ഷത്രങ്ങൾ പ്രദർശിപ്പിക്കുന്നത് ഈ പ്രവർത്തനം പ്രാപ്തമാക്കുന്നു."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "ഈ പ്രവർത്തനം ഫോൾഡർ ഉപകരണത്തിൽ നിന്ന് എല്ലാ png നീക്കം ചെയ്യുന്നു (പോസ്റ്റർ-ബാക്ക്‌ഡ്രോപ്പ്)"
+
+msgid "Tomato"
+msgstr "തക്കാളി"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "അപ്‌ഡേറ്റ് URL ആരംഭിച്ചിട്ടില്ല, ആദ്യം പ്ലഗിൻ മെനുവിൽ നിന്ന് പ്ലഗിൻ തുറക്കുക."
+
+msgid "Update check failed: {}"
+msgstr "അപ്‌ഡേറ്റ് പരിശോധന പരാജയപ്പെട്ടു: {}"
+
+msgid "Update package not found!"
+msgstr "അപ്‌ഡേറ്റ് പാക്കേജ് കണ്ടെത്തിയില്ല!"
+
+msgid "VolumeBar Style:"
+msgstr "വോളിയംബാർ ശൈലി:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: എൻട്രി എഡിറ്റ് ചെയ്യുക"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: എൻട്രികളുടെ പട്ടിക"
+
+msgid "White"
+msgstr "വെള്ള"
+
+msgid "YellowGreen"
+msgstr "മഞ്ഞപച്ച"
+
+msgid "You already have the latest version ({})."
+msgstr "നിങ്ങൾക്ക് ഇതിനകം ഏറ്റവും പുതിയ പതിപ്പ് ({}) ഉണ്ട്."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "ലൊക്കേഷൻ കോഡിനായി തിരയുന്നതിന് മുമ്പ് നിങ്ങൾ സാധുവായ ഒരു നഗരത്തിൻ്റെ പേര് നൽകേണ്ടതുണ്ട്."
+
+msgid "imperial system"
+msgstr "സാമ്രാജ്യത്വ വ്യവസ്ഥ"
+
+msgid "metric system"
+msgstr "മെട്രിക് സിസ്റ്റം"
+
+msgid "play/show Files"
+msgstr "ഫയലുകൾ പ്ലേ ചെയ്യുക/കാണിക്കുക"
+
+msgid "volume2"
+msgstr "വോളിയം2"

@@ -1,0 +1,6 @@
+<skin>
+  <screen name="AglareOptionalRadioM" flags="wfNoBorder">
+    <eLabel position="0,907" size="2560,533" backgroundColor="igsd" zPosition="-1" />
+    <widget conditional="back" name="back" position="0,0" size="2560,1440" scale="1" zPosition="-2" />
+  </screen>
+</skin>

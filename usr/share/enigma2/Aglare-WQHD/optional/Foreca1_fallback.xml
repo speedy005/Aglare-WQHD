@@ -1,0 +1,13 @@
+<skin>
+  <screen name="AglareOptionalForeca1" flags="wfNoBorder">
+    <widget conditional="icon_moon" name="icon_moon" position="477,460" size="120,120" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="icon_moon_light" name="icon_moon_light" position="53,627" size="67,67" pixmap="Aglare-WQHD/moonphases/moonlight.png" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="illum_bar" name="illum_bar" position="129,683" size="333,20" foregroundColor="yellow" borderWidth="3" borderColor="#cccccc" zPosition="9" />
+    <widget conditional="icon_moon_dist" name="icon_moon_dist" position="933,624" size="107,67" pixmap="Aglare-WQHD/moonphases/moondist.png" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="icon_moonrise" name="icon_moonrise" position="53,451" size="67,67" pixmap="Aglare-WQHD/moonphases/moonrise.png" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="icon_moonset" name="icon_moonset" position="973,451" size="67,67" pixmap="Aglare-WQHD/moonphases/moonset.png" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="icon_sunrise" name="icon_sunrise" position="53,347" size="67,67" pixmap="Aglare-WQHD/moonphases/sunrise.png" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="icon_sunset" name="icon_sunset" position="973,347" size="67,67" pixmap="Aglare-WQHD/moonphases/sunset.png" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+    <widget conditional="icon_solar" name="icon_solar" pixmap="Aglare-WQHD/icons/sun.png" position="973,1220" size="67,67" scale="1" zPosition="10" backgroundColor="igsd" transparent="1" alphatest="blend" />
+  </screen>
+</skin>

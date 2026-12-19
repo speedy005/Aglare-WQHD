@@ -1,0 +1,5 @@
+<skin>
+  <screen name="AglareOptionalOAWeather" flags="wfNoBorder">
+    <ePixmap name="" position="2208,1119" size="267,107" pixmap="Aglare-WQHD/icons/plugins/oaweather.png" zPosition="1" scale="1" />
+  </screen>
+</skin>

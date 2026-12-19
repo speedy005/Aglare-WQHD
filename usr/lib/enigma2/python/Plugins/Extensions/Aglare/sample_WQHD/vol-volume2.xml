@@ -1,0 +1,6 @@
+<screen name="Volume" position="27,187" size="93,805" backgroundColor="transparent" flags="wfNoBorder" zPosition="100" transparent="0">
+  <widget name="VolumeText" position="3,3" size="88,87" font="Regular; 45" backgroundColor="background" foregroundColor="white" halign="center" valign="center" zPosition="99" transparent="1" />
+  <widget name="Volume" position="32,93" size="33,619" backgroundColor="progbg" foregroundColor="red,yellow,green,vertical" cornerRadius="13" zPosition="88" orientation="orBottomToTop" />
+  <eLabel name="" position="3,716" size="88,87" font="icomoon; 59" text="" transparent="1" valign="center" halign="center" />
+  <eLabel backgroundColor="igsd,igsl,igsd,vertical" cornerRadius="40" position="0,0" size="93,805" zPosition="-99" />
+</screen>

@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Swahili <(nothing)>\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "Kitufe %s kimeingizwa!"
+
+msgid "1 poster"
+msgstr "bango 1"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Washa/Zima ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Washa/Zima GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Washa/Zima IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Washa/Zima MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Washa/Zima PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Washa/Zima {}"
+
+msgid "Add"
+msgstr "Ongeza"
+
+msgid "All png are removed from folder!"
+msgstr "Png zote zimeondolewa kwenye folda!"
+
+msgid "Automatic"
+msgstr "Otomatiki"
+
+msgid "Automatic download of backdrop"
+msgstr "Upakuaji wa kiotomatiki wa mandhari"
+
+msgid "Automatic download of poster"
+msgstr "Upakuaji otomatiki wa bango"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Leta mandhari kiotomatiki kwa matukio unayopenda kulingana na EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Leta mabango kiotomatiki kwa matukio unayopenda kulingana na EPG"
+
+msgid "Back"
+msgstr "Nyuma"
+
+msgid "Backdrop"
+msgstr "Mandhari"
+
+msgid "Backdrop download error: {}"
+msgstr "Hitilafu ya upakuaji wa mandhari: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Nyeusi"
+
+msgid "Blue"
+msgstr "Bluu"
+
+msgid "Brown"
+msgstr ""
+
+msgid "Cancel"
+msgstr "Ghairi"
+
+msgid "Channel Description Color:"
+msgstr "Rangi ya Maelezo ya Kituo:"
+
+msgid "Channel Foreground Color:"
+msgstr "Rangi ya Mandhari ya Mbele ya Kituo:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Rangi ya Maelezo Iliyochaguliwa na Kituo:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Idhaa Iliyochaguliwa Rangi ya Mandhari:"
+
+msgid "ChannelSelection Style:"
+msgstr "Mtindo wa Uchaguzi wa Channel:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "ChannelSelection_4_Mabango_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "ChannelSelection_6_Mabango_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_Mabango"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Jiji"
+
+msgid "Color Style:"
+msgstr "Mtindo wa Rangi:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Sanidi muda wa kuchelewa (kwa dakika) kabla ya kuanza upakuaji wa kiotomatiki wa bango"
+
+msgid "Crimson"
+msgstr "Nyekundu"
+
+msgid "Customization tool for %s Skin"
+msgstr "Zana ya kugeuza kukufaa kwa %s Ngozi"
+
+msgid "Dark Green"
+msgstr "Kijani Kijani"
+
+msgid "Default"
+msgstr "Chaguomsingi"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Futa"
+
+msgid "Download error: {}"
+msgstr "Hitilafu ya kupakua: {}"
+
+msgid "Download in progress"
+msgstr "Upakuaji unaendelea"
+
+msgid "Download now backdrop"
+msgstr "Pakua mandhari sasa"
+
+msgid "Download now poster"
+msgstr "Pakua bango sasa"
+
+msgid "Downloading Aglare..."
+msgstr "Inapakua Aglare..."
+
+msgid "Edit"
+msgstr "Hariri"
+
+msgid "Enable Display Genre icons:"
+msgstr "Washa aikoni za Aina ya Maonyesho:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Washa Display InfoEvents:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Washa Bango la Onyesho la XMC:"
+
+msgid "Enable Parental Icons:"
+msgstr "Washa Aikoni za Wazazi:"
+
+msgid "Enable Rating Star:"
+msgstr "Washa Nyota ya Ukadiriaji:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Washa au lemaza uhifadhi wakati wa upakuaji wa tukio ili kuharakisha utafutaji unaorudiwa."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Washa onyesho la maelezo marefu ya tukio, ikijumuisha waigizaji kamili, wafanyakazi, maelezo ya njama na metadata nyingine, katika wijeti ya maelezo."
+
+msgid "Error downloading files!"
+msgstr "Hitilafu katika kupakua faili!"
+
+msgid "Error loading: {}"
+msgstr "Hitilafu katika upakiaji: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Hitilafu {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Hitilafu: {}"
+
+msgid "EventView Style:"
+msgstr "Mtindo wa EventView:"
+
+msgid "EventView_7_Posters"
+msgstr "Mabango ya EventView_7"
+
+msgid "EventView_NO_Posters"
+msgstr "Mabango ya EventView_NO_"
+
+msgid "Exit"
+msgstr "Utgång"
+
+msgid "File Commander - Addon"
+msgstr "Kamanda wa faili - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Faili {} haijapatikana au haina chochote"
+
+msgid "Green"
+msgstr "Kijani"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Leta ufunguo {0} kutoka kwa {1}?"
+
+msgid "Info..."
+msgstr "Taarifa..."
+
+msgid "InfoBar Date:"
+msgstr "Tarehe ya InfoBar:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Mtindo wa InfoBar:"
+
+msgid "InfoBar Weather:"
+msgstr "Hali ya hewa ya InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Infobar_Tarehe"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "Infobar_NO_Tarehe"
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Inasakinisha masasisho..."
+
+msgid "Key empty"
+msgstr "Kitufe tupu"
+
+msgid "Key {} successfully loaded!"
+msgstr "Ufunguo {} umepakiwa!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtbold Kawaida"
+
+msgid "LightGray"
+msgstr ""
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Pakia kutoka /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Ubunifu wa ndani ({}) ni mpya zaidi kuliko muundo wa seva ({})."
+
+msgid "Location code"
+msgstr "Msimbo wa eneo"
+
+msgid "MSN location search result"
+msgstr "Matokeo ya utafutaji wa eneo la MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Minti"
+
+msgid "No active providers enabled"
+msgstr "Hakuna watoa huduma amilifu waliowezeshwa"
+
+msgid "OFF"
+msgstr "IMEZIMWA"
+
+msgid "OK"
+msgstr "Sawa"
+
+msgid "OMDB Only"
+msgstr "OMDB Pekee"
+
+msgid "ON"
+msgstr "WASHA"
+
+msgid "Off"
+msgstr "Imezimwa"
+
+msgid "Orange"
+msgstr "Chungwa"
+
+msgid "Personal API key for {}"
+msgstr "Ufunguo wa API ya kibinafsi ya {}"
+
+msgid "Pink"
+msgstr ""
+
+msgid "Please enter a valid city name."
+msgstr "Tafadhali weka jina halali la jiji."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Tafadhali weka msimbo halali wa eneo wa jiji."
+
+msgid "Poster download error: {}"
+msgstr "Hitilafu ya kupakua bango: {}"
+
+msgid "Purple"
+msgstr "Zambarau"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Je, ungependa kufuta Ingizo hili la WeatherPlugin?"
+
+msgid "Red"
+msgstr "Nyekundu"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Ondoa png zote (bango - mandhari) (Sawa)"
+
+msgid "Restart GUI now?"
+msgstr "Ungependa kuanzisha upya GUI sasa?"
+
+msgid "Save"
+msgstr "Hifadhi"
+
+msgid "Search Code"
+msgstr "Tafuta Msimbo"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Pili Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Pili Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Pili Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Mtindo wa PiliInfobar:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Hali ya hewa ya SecondInfobar:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI mwanga"
+
+msgid "Select Your Font:"
+msgstr "Chagua Fonti Yako:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Weka Muda - dakika yetu kwa upakuaji wa Mandhari"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Weka Muda - dakika yetu ya kupakua Bango"
+
+msgid "Settings Apikey Server"
+msgstr "Mipangilio Seva ya Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Sanidi Maelezo ya Ngozi ya Aglare"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Onyesha aikoni zinazowakilisha aina ya kila tukio (k.m., hatua, vichekesho, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Onyesha aikoni za mwongozo wa wazazi kwenye matukio ili kuonyesha daraja la maudhui na ufaafu wa umri."
+
+msgid "Show poster from movie in local folder"
+msgstr "Onyesha bango kutoka kwa filamu kwenye folda ya ndani"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Mtindo wa Ngozi:"
+
+msgid "SnowWhite"
+msgstr "Theluji Nyeupe"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Anza kupakua mandhari mara moja"
+
+msgid "Start downloading poster immediately"
+msgstr "Anza kupakua bango mara moja"
+
+msgid "SteelBlue"
+msgstr "ChumaBlue"
+
+msgid "Style2"
+msgstr "Mtindo2"
+
+msgid "Style3"
+msgstr "Mtindo3"
+
+msgid "Style4"
+msgstr "Mtindo4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Msaada wa Ngozi za E2iplayer:"
+
+msgid "System"
+msgstr "Mfumo"
+
+msgid "TMDB Only"
+msgstr "TMDB Pekee"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Faili %s ni tupu."
+
+msgid "The file %s was not found."
+msgstr "Faili %s haikupatikana."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Uendeshaji huu unawezesha uonyeshaji wa nyota za ukadiriaji kwa matukio, kulingana na chanzo kilichochaguliwa cha ukadiriaji."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Operesheni hii ondoa png zote kutoka kwa kifaa cha folda (Bango-Nyuma)"
+
+msgid "Tomato"
+msgstr "Nyanya"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Sasisha URL haijaanzishwa fungua programu-jalizi mara moja kutoka kwa menyu ya programu-jalizi kwanza."
+
+msgid "Update check failed: {}"
+msgstr "Ukaguzi wa kusasisha haukufaulu: {}"
+
+msgid "Update package not found!"
+msgstr "Kifurushi cha kusasisha hakijapatikana!"
+
+msgid "VolumeBar Style:"
+msgstr "Mtindo wa VolumeBar:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Badilisha Ingizo"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Orodha ya Maingizo"
+
+msgid "White"
+msgstr "Nyeupe"
+
+msgid "YellowGreen"
+msgstr ""
+
+msgid "You already have the latest version ({})."
+msgstr "Tayari una toleo jipya zaidi ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Unahitaji kuingiza jina halali la jiji kabla ya kutafuta msimbo wa eneo."
+
+msgid "imperial system"
+msgstr "mfumo wa kifalme"
+
+msgid "metric system"
+msgstr "mfumo wa metric"
+
+msgid "play/show Files"
+msgstr "cheza/onyesha Faili"
+
+msgid "volume2"
+msgstr "juzuu ya 2"

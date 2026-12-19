@@ -1,0 +1,5 @@
+<skin>
+  <screen name="AglareRating" flags="wfNoBorder">
+    <widget render="AgpStarX" source="session.Event_Now" pixmap="/usr/share/enigma2/Aglare-WQHD/star/star.png" position="2184,1079" size="267,27" transparent="1" zPosition="22" />
+  </screen>
+</skin>

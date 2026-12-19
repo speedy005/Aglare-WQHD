@@ -1,0 +1,4 @@
+
+    <!--posters-->
+    <widget source="session.Event_Now" render="speedy_xtraPoster" position="53,573" size="320,480" cornerRadius="19" zPosition="1" borderWidth="1" borderColor="igsd" />
+    <widget source="session.Event_Now" render="speedy_xtraPoster" nexts="1" position="2187,573" size="320,480" cornerRadius="19" zPosition="1" borderWidth="1" borderColor="igsd" />

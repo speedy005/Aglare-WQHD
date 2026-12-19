@@ -1,0 +1,5 @@
+<skin>
+  <screen name="AglareOptionalxtraEvent" flags="wfNoBorder">
+    <ePixmap name="" position="2216,1119" size="267,107" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/xtraEvent/plugin.png" zPosition="1" scale="1" />
+  </screen>
+</skin>

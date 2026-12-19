@@ -1,0 +1,19 @@
+
+<screen name="InfoBar" position="0,0" size="2560,1440" title="InfoBar" flags="wfNoBorder" backgroundColor="transparent">
+    <widget name="key_red" position="0,1467" size="0,0" zPosition="1" font="Regular;40" halign="left" valign="center" foregroundColor="white" backgroundColor="background" transparent="1" />
+    <widget name="key_green" position="0,1467" size="0,0" zPosition="1" font="Regular;40" halign="left" valign="center" foregroundColor="white" backgroundColor="background" transparent="1" />
+    <widget name="key_yellow" position="0,1467" size="0,0" zPosition="1" font="Regular;40" halign="left" valign="center" foregroundColor="white" backgroundColor="background" transparent="1" />
+    <widget name="key_blue" position="0,1467" size="0,0" zPosition="1" font="Regular;40" halign="left" valign="center" foregroundColor="white" backgroundColor="background" transparent="1" />
+    <panel name="infobartemp3" />
+    <panel name="InfoBarTemplate_emu" />
+    <widget font="Bold; 29" position="2277,280" size="227,35" render="Label" source="session.CurrentService" valign="center" halign="left" zPosition="1" backgroundColor="black" transparent="1" noWrap="1" foregroundColor="red">
+      <convert type="iBitrate3">%V|%A</convert>
+      <convert type="AglareWQHDBitrate">Video</convert>
+    </widget>
+    <widget font="Bold; 29" position="2277,245" size="227,35" render="Label" source="session.CurrentService" valign="center" halign="left" zPosition="1" backgroundColor="black" transparent="1" noWrap="1" foregroundColor="red">
+      <convert type="iBitrate3">%V|%A</convert>
+      <convert type="AglareWQHDBitrate">Audio</convert>
+    </widget>
+    <eLabel text="Video Bitrate:" position="2068,280" size="220,35" font="Bold; 29" backgroundColor="black" transparent="1" zPosition="1" halign="left" foregroundColor="greenfont" noWrap="1" />
+    <eLabel text="Audio Bitrate:" position="2067,247" size="220,35" font="Bold; 29" backgroundColor="black" transparent="1" zPosition="1" halign="left" noWrap="1" foregroundColor="greenfont" />
+

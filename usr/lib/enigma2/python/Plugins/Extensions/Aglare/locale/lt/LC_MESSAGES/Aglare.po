@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Lithuanian <komp_lt@konferencijos.lt>\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "%s key imported!"
+msgstr "%s raktas importuotas!"
+
+msgid "1 poster"
+msgstr "1 plakatas"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Įjungti / išjungti ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Suaktyvinti / išjungti GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Įjungti / išjungti IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Įjungti / išjungti MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Įjungti / išjungti PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Suaktyvinti / išjungti {}"
+
+msgid "Add"
+msgstr "Pridėti"
+
+msgid "All png are removed from folder!"
+msgstr "Visi png failai pašalinti iš aplanko!"
+
+msgid "Automatic"
+msgstr "Automatinis"
+
+msgid "Automatic download of backdrop"
+msgstr "Automatinis fono atsisiuntimas"
+
+msgid "Automatic download of poster"
+msgstr "Automatinis plakato atsisiuntimas"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Automatiškai gauti mėgstamiausių įvykių foną pagal EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Automatiškai gaukite mėgstamų įvykių plakatus pagal EPG"
+
+msgid "Back"
+msgstr "Atgal"
+
+msgid "Backdrop"
+msgstr "Fonas"
+
+msgid "Backdrop download error: {}"
+msgstr "Fono atsisiuntimo klaida: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Juoda"
+
+msgid "Blue"
+msgstr "Mėlyna"
+
+msgid "Brown"
+msgstr "Ruda"
+
+msgid "Cancel"
+msgstr "Atšaukti"
+
+msgid "Channel Description Color:"
+msgstr "Kanalo aprašymo spalva:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanalo priekinio plano spalva:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Pasirinktas kanalas Aprašymo spalva:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Pasirinkta kanalo priekinio plano spalva:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanalo pasirinkimo stilius:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Miestas"
+
+msgid "Color Style:"
+msgstr "Spalvos stilius:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Prieš pradėdami automatinį plakato atsisiuntimą, sukonfigūruokite delsos laiką (minutėmis)."
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Tinkinimo įrankis %s odai"
+
+msgid "Dark Green"
+msgstr "Tamsiai žalia"
+
+msgid "Default"
+msgstr "Numatytoji"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Ištrinti"
+
+msgid "Download error: {}"
+msgstr "Atsisiuntimo klaida: {}"
+
+msgid "Download in progress"
+msgstr "Atsisiuntimas vyksta"
+
+msgid "Download now backdrop"
+msgstr "Atsisiųskite dabar foną"
+
+msgid "Download now poster"
+msgstr "Atsisiųskite plakatą dabar"
+
+msgid "Downloading Aglare..."
+msgstr "Atsisiunčiama Aglare..."
+
+msgid "Edit"
+msgstr "Redaguoti"
+
+msgid "Enable Display Genre icons:"
+msgstr "Įgalinti ekrano žanro piktogramas:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Įgalinti vaizdo informacijos įvykius:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Įgalinti Display XMC plakatą:"
+
+msgid "Enable Parental Icons:"
+msgstr "Įgalinti tėvų piktogramas:"
+
+msgid "Enable Rating Star:"
+msgstr "Įgalinti įvertinimo žvaigždutę:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Įgalinkite arba išjunkite talpyklą atsisiunčiant įvykį, kad paspartintumėte pakartotines paieškas."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Informacijos valdiklyje įgalinkite išplėstinės įvykio informacijos, įskaitant visus aktorius, komandą, siužeto detales ir kitus metaduomenis, rodymą."
+
+msgid "Error downloading files!"
+msgstr "Klaida atsisiunčiant failus!"
+
+msgid "Error loading: {}"
+msgstr "Klaida įkeliant: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Klaida {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Klaida: {}"
+
+msgid "EventView Style:"
+msgstr "Įvykio peržiūros stilius:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Plakatai"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Išeiti"
+
+msgid "File Commander - Addon"
+msgstr "Failų vadas – priedas"
+
+msgid "File {} not found or empty"
+msgstr "Failas {} nerastas arba tuščias"
+
+msgid "Green"
+msgstr "Žalia"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Importuoti raktą {0} iš {1}?"
+
+msgid "Info..."
+msgstr "Informacija..."
+
+msgid "InfoBar Date:"
+msgstr "Informacijos juostos data:"
+
+msgid "InfoBar ECM:"
+msgstr "Informacijos juostos ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr "Informacijos juostos plakatasX:"
+
+msgid "InfoBar Style:"
+msgstr "Informacijos juostos stilius:"
+
+msgid "InfoBar Weather:"
+msgstr "Informacijos juostos orai:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Infobar_Data"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Diegiami naujinimai..."
+
+msgid "Key empty"
+msgstr "Raktas tuščias"
+
+msgid "Key {} successfully loaded!"
+msgstr "Raktas {} sėkmingai įkeltas!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Šviesiai Pilka"
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Įkelti iš /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Vietinė versija ({}) yra naujesnė nei serverio versija ({})."
+
+msgid "Location code"
+msgstr "Vietos kodas"
+
+msgid "MSN location search result"
+msgstr "MSN vietos paieškos rezultatas"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Mėtų"
+
+msgid "No active providers enabled"
+msgstr "Aktyvių teikėjų neįjungta"
+
+msgid "OFF"
+msgstr "IŠJUNGTA"
+
+msgid "OK"
+msgstr "Gerai"
+
+msgid "OMDB Only"
+msgstr "Tik OMDB"
+
+msgid "ON"
+msgstr "ĮJUNGTA"
+
+msgid "Off"
+msgstr "Išjungta"
+
+msgid "Orange"
+msgstr "Oranžinė"
+
+msgid "Personal API key for {}"
+msgstr "Asmeninis API raktas, skirtas {}"
+
+msgid "Pink"
+msgstr "Rožinė"
+
+msgid "Please enter a valid city name."
+msgstr "Įveskite galiojantį miesto pavadinimą."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Įveskite galiojantį miesto vietos kodą."
+
+msgid "Poster download error: {}"
+msgstr "Plakato atsisiuntimo klaida: {}"
+
+msgid "Purple"
+msgstr "Violetinė"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Tikrai ištrinti šį WeatherPlugin įrašą?"
+
+msgid "Red"
+msgstr "Raudona"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Pašalinti visus png (plakatas – fonas) (Gerai)"
+
+msgid "Restart GUI now?"
+msgstr "Iš naujo paleisti GUI dabar?"
+
+msgid "Save"
+msgstr "Išsaugoti"
+
+msgid "Search Code"
+msgstr "Paieškos kodas"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Antroji informacijos juosta_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Antroji informacijos juosta_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Antroji informacijos juosta_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Antrosios informacijos juostos stilius:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Antrosios informacijos juostos orai:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI lemputė"
+
+msgid "Select Your Font:"
+msgstr "Pasirinkite savo šriftą:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Nustatyti laiką mūsų – minutę fono atsisiuntimui"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Nustatyti laiką mūsų – minutę plakato atsisiuntimui"
+
+msgid "Settings Apikey Server"
+msgstr "Apikey serverio nustatymai"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Nustatykite Aglare odos informaciją"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Rodyti piktogramas, atspindinčias kiekvieno įvykio žanrą (pvz., veiksmą, komediją, dramą)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Rodyti tėvų nurodymų piktogramas įvykiuose, kad nurodytumėte turinio įvertinimą ir tinkamumą pagal amžių."
+
+msgid "Show poster from movie in local folder"
+msgstr "Rodyti plakatą iš filmo vietiniame aplanke"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Odos stilius:"
+
+msgid "SnowWhite"
+msgstr "Snieguolė"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Nedelsdami pradėkite atsisiųsti foną"
+
+msgid "Start downloading poster immediately"
+msgstr "Nedelsdami pradėkite atsisiųsti plakatą"
+
+msgid "SteelBlue"
+msgstr "Plieninis mėlynas"
+
+msgid "Style2"
+msgstr "Stilius 2"
+
+msgid "Style3"
+msgstr "Stilius 3"
+
+msgid "Style4"
+msgstr "Stilius 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Palaikykite E2iplayer skinus:"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "TMDB Only"
+msgstr "Tik TMDB"
+
+msgid "Teal"
+msgstr "žalsvai mėlyna"
+
+msgid "The file %s is empty."
+msgstr "Failas %s tuščias."
+
+msgid "The file %s was not found."
+msgstr "Failas %s nerastas."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ši operacija leidžia rodyti įvykių įvertinimo žvaigždutes pagal pasirinktą vertinimo šaltinį."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ši operacija pašalina visus png iš aplanko įrenginio (plakato fonas)"
+
+msgid "Tomato"
+msgstr "Pomidoras"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Atnaujinti URL nėra inicijuotas vieną kartą atidarykite papildinį iš meniu Papildiniai."
+
+msgid "Update check failed: {}"
+msgstr "Nepavyko patikrinti atnaujinimo: {}"
+
+msgid "Update package not found!"
+msgstr "Atnaujinimo paketas nerastas!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar stilius:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "„Weather“ papildinys: redaguoti įrašą"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "„Weather“ papildinys: įrašų sąrašas"
+
+msgid "White"
+msgstr "Baltas"
+
+msgid "YellowGreen"
+msgstr "Geltona Žalia"
+
+msgid "You already have the latest version ({})."
+msgstr "Jau turite naujausią versiją ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Kad galėtumėte ieškoti vietos kodo, turite įvesti galiojantį miesto pavadinimą."
+
+msgid "imperial system"
+msgstr "imperinė sistema"
+
+msgid "metric system"
+msgstr "metrinė sistema"
+
+msgid "play/show Files"
+msgstr "žaisti / rodyti failus"
+
+msgid "volume2"
+msgstr "tomas2"

@@ -1,0 +1,11 @@
+
+  <eLabel name="" position="53,237" size="2180,299" zPosition="2" backgroundColor="mcolor7" foregroundColor="mcolor7" />
+  <eLabel name="" position="53,659" size="2180,299" zPosition="2" backgroundColor="mcolor7" foregroundColor="mcolor7" />
+  <widget source="session.Event_Now" render="speedy_xtraPoster" position="2253,156" size="253,380" cornerRadius="27" zPosition="1" borderWidth="1" borderColor="igsd" />
+  <widget source="session.Event_Now" render="speedy_xtraPoster" nexts="1" position="2253,575" size="253,380" cornerRadius="27" zPosition="1" borderWidth="1" borderColor="igsd" />
+  <widget source="session.Event_Now" render="AglareInfoEvents" display="poster_right" position="53,237" size="1776,299" font="Regular;29" transparent="1" zPosition="5" />
+  <widget source="session.Event_Now" render="AglareInfoEvents" display="poster_right" nexts="1" position="53,659" size="1776,299" font="Regular;29" transparent="1" zPosition="5" />
+  <widget source="session.Event_Now" render="AgpStarX" position="1976,240" size="267,27" zPosition="22" />
+  <widget source="session.Event_Next" render="AgpStarX" position="1976,661" size="267,27" zPosition="22" />
+  <widget source="session.Event_Now" render="AglareLogoX" position="1848,336" size="400,200" zPosition="95"/>
+  <widget source="session.Event_Now" render="AglareLogoX" nexts="1" position="1848,757" size="400,200" zPosition="95"/>

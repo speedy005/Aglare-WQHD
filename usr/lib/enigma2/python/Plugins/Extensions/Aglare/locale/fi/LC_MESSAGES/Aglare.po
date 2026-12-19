@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Finnish <translation-team-fi@lists.sourceforge.net>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s key imported!"
+msgstr "%s avain tuotu!"
+
+msgid "1 poster"
+msgstr "1 juliste"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktivoi/deaktivoi ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktivoi/deaktivoi GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktivoi/deaktivoi IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktivoi/deaktivoi MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktivoi/deaktivoi PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktivoi/deaktivoi {}"
+
+msgid "Add"
+msgstr "Lisätä"
+
+msgid "All png are removed from folder!"
+msgstr "Kaikki png:t on poistettu kansiosta!"
+
+msgid "Automatic"
+msgstr "Automaattinen"
+
+msgid "Automatic download of backdrop"
+msgstr "Taustan automaattinen lataus"
+
+msgid "Automatic download of poster"
+msgstr "Automaattinen julisteen lataus"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Hae automaattisesti EPG-pohjaisten suosikkitapahtumien tausta"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Hae automaattisesti EPG:hen perustuvien suosikkitapahtumien julisteet"
+
+msgid "Back"
+msgstr "Takaisin"
+
+msgid "Backdrop"
+msgstr "Tausta"
+
+msgid "Backdrop download error: {}"
+msgstr "Taustan latausvirhe: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Musta"
+
+msgid "Blue"
+msgstr "Sininen"
+
+msgid "Brown"
+msgstr "Ruskea"
+
+msgid "Cancel"
+msgstr "Peruuttaa"
+
+msgid "Channel Description Color:"
+msgstr "Kanavan kuvauksen väri:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanavan etualan väri:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Kanava Valittu Kuvaus Väri:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Kanavan valittu etualan väri:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanavanvalintatyyli:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "ChannelSelection_1_Juliste_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "ChannelSelection_1_Juliste_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Kaupunki"
+
+msgid "Color Style:"
+msgstr "Värityyli:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Määritä viive (minuutteina) ennen automaattisen julistelatauksen aloittamista"
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Räätälöintityökalu %s Skinille"
+
+msgid "Dark Green"
+msgstr "Tummanvihreä"
+
+msgid "Default"
+msgstr "Oletus"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Poistaa"
+
+msgid "Download error: {}"
+msgstr "Latausvirhe: {}"
+
+msgid "Download in progress"
+msgstr "Lataus käynnissä"
+
+msgid "Download now backdrop"
+msgstr "Lataa nyt tausta"
+
+msgid "Download now poster"
+msgstr "Lataa nyt juliste"
+
+msgid "Downloading Aglare..."
+msgstr "Ladataan Aglarea..."
+
+msgid "Edit"
+msgstr "Muokata"
+
+msgid "Enable Display Genre icons:"
+msgstr "Ota käyttöön Display Genre -kuvakkeet:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Ota Display InfoEvents käyttöön:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Ota Display XMC Poster käyttöön:"
+
+msgid "Enable Parental Icons:"
+msgstr "Ota vanhempien kuvakkeet käyttöön:"
+
+msgid "Enable Rating Star:"
+msgstr "Ota Rating Star käyttöön:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Ota välimuisti käyttöön tai poista se käytöstä tapahtuman latauksen aikana nopeuttaaksesi toistuvia hakuja."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Ota käyttöön laajennetut tapahtumatiedot, mukaan lukien kaikki näyttelijät, miehistö, juonen tiedot ja muut metatiedot, tietowidgetissä."
+
+msgid "Error downloading files!"
+msgstr "Virhe tiedostojen lataamisessa!"
+
+msgid "Error loading: {}"
+msgstr "Virhe latauksessa: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Virhe {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Virhe: {}"
+
+msgid "EventView Style:"
+msgstr "Tapahtumanäkymän tyyli:"
+
+msgid "EventView_7_Posters"
+msgstr "Tapahtumanäkymä_7_Julisteet"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Poistu"
+
+msgid "File Commander - Addon"
+msgstr "Tiedoston komento - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Tiedostoa {} ei löydy tai se on tyhjä"
+
+msgid "Green"
+msgstr "Vihreä"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Tuodaanko avain {0} kohteesta {1}?"
+
+msgid "Info..."
+msgstr "Tiedot..."
+
+msgid "InfoBar Date:"
+msgstr "Tietopalkin päivämäärä:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Infopalkin tyyli:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Sää:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr ""
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Asennetaan päivityksiä..."
+
+msgid "Key empty"
+msgstr "Avain tyhjä"
+
+msgid "Key {} successfully loaded!"
+msgstr "Avain {} ladattu onnistuneesti!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Vaaleanharmaa"
+
+msgid "LimeGreen"
+msgstr "Lime Green"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Lataa tiedostosta /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Paikallinen koontiversio ({}) on uudempi kuin palvelinkoontiversio ({})."
+
+msgid "Location code"
+msgstr "Sijaintikoodi"
+
+msgid "MSN location search result"
+msgstr "MSN-sijainnin hakutulos"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Minttu"
+
+msgid "No active providers enabled"
+msgstr "Ei aktiivisia palveluntarjoajia käytössä"
+
+msgid "OFF"
+msgstr "POIS"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Vain OMDB"
+
+msgid "ON"
+msgstr "PÄÄLLÄ"
+
+msgid "Off"
+msgstr "Pois"
+
+msgid "Orange"
+msgstr "Oranssi"
+
+msgid "Personal API key for {}"
+msgstr "Henkilökohtainen API-avain kohteelle {}"
+
+msgid "Pink"
+msgstr "Vaaleanpunainen"
+
+msgid "Please enter a valid city name."
+msgstr "Anna kelvollinen kaupungin nimi."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Anna kaupungin kelvollinen sijaintikoodi."
+
+msgid "Poster download error: {}"
+msgstr "Julisteen latausvirhe: {}"
+
+msgid "Purple"
+msgstr "Violetti"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Haluatko todella poistaa tämän WeatherPlugin-merkinnän?"
+
+msgid "Red"
+msgstr "Punainen"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Poista kaikki png (juliste - tausta) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Käynnistetäänkö GUI uudelleen nyt?"
+
+msgid "Save"
+msgstr "Tallentaa"
+
+msgid "Search Code"
+msgstr "Hakukoodi"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Toinen Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Toinen tietopalkki_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Toinen tietopalkki_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Toinen tietopalkin tyyli:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Sää:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI valo"
+
+msgid "Select Your Font:"
+msgstr "Valitse fonttisi:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Aseta aika - minuutti taustan lataamiseen"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Aseta aika - minuutti julisteiden lataamiseen"
+
+msgid "Settings Apikey Server"
+msgstr "Asetukset Apikey-palvelin"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Määritä Aglare Skin Info"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Näytä kuvakkeet, jotka edustavat kunkin tapahtuman lajityyppiä (esim. toiminta, komedia, draama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Näytä tapahtumissa vanhempien opastuskuvakkeet sisällön luokituksen ja iän sopivuuden osoittamiseksi."
+
+msgid "Show poster from movie in local folder"
+msgstr "Näytä elokuvan juliste paikallisessa kansiossa"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Ihon tyyli:"
+
+msgid "SnowWhite"
+msgstr "Lumikki"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Aloita taustan lataaminen välittömästi"
+
+msgid "Start downloading poster immediately"
+msgstr "Aloita julisteen lataaminen välittömästi"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Tyyli 2"
+
+msgid "Style3"
+msgstr "Tyyli 3"
+
+msgid "Style4"
+msgstr "Tyyli 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Tuki E2iplayer-skineille:"
+
+msgid "System"
+msgstr "Järjestelmä"
+
+msgid "TMDB Only"
+msgstr "Vain TMDB"
+
+msgid "Teal"
+msgstr "Sinivihreä"
+
+msgid "The file %s is empty."
+msgstr "Tiedosto %s on tyhjä."
+
+msgid "The file %s was not found."
+msgstr "Tiedostoa %s ei löytynyt."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Tämä toiminto mahdollistaa tapahtumien tähtiluokitusten näyttämisen valitun luokituslähteen perusteella."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Tämä toiminto poistaa kaikki png-tiedostot kansiolaitteesta (juliste-tausta)"
+
+msgid "Tomato"
+msgstr "Tomaatti"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Päivitä URL-osoite ei alustettu avaa laajennus ensin Plugins-valikosta."
+
+msgid "Update check failed: {}"
+msgstr "Päivitystarkistus epäonnistui: {}"
+
+msgid "Update package not found!"
+msgstr "Päivityspakettia ei löydy!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBarin tyyli:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Muokkaa merkintää"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Merkintöjen luettelo"
+
+msgid "White"
+msgstr "Valkoinen"
+
+msgid "YellowGreen"
+msgstr "Keltainen Vihreä"
+
+msgid "You already have the latest version ({})."
+msgstr "Sinulla on jo uusin versio ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Sinun on syötettävä kelvollinen kaupungin nimi, ennen kuin voit etsiä sijaintikoodia."
+
+msgid "imperial system"
+msgstr "keisarillinen järjestelmä"
+
+msgid "metric system"
+msgstr "metrijärjestelmä"
+
+msgid "play/show Files"
+msgstr "toista/näytä tiedostoja"
+
+msgid "volume2"
+msgstr "volyymi 2"

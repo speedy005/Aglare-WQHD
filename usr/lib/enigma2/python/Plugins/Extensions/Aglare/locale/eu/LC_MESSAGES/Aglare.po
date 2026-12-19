@@ -1,0 +1,1496 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:27+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Basque <translation-team-eu@googlegroups.com>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s gakoa inportatu da!"
+
+msgid "1 poster"
+msgstr "1 kartel"
+
+msgid "ALL1"
+msgstr "GUZTIAK1"
+
+msgid "ALL2"
+msgstr "GUZTIAK2"
+
+msgid "API Key Search"
+msgstr "API gakoen bilaketa"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktibatu/Desaktibatu ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktibatu/Desaktibatu GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktibatu/Desaktibatu IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktibatu/Desaktibatu MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktibatu/Desaktibatu PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktibatu/Desaktibatu {}"
+
+msgid "Add"
+msgstr "Gehitu"
+
+msgid "Aero Slate"
+msgstr ""
+
+msgid "All png are removed from folder!"
+msgstr "PNG guztiak karpetatik kendu dira!"
+
+msgid "Anthracite Blue"
+msgstr "Antrazita Urdina"
+
+msgid "Arctic Blue Gray"
+msgstr "Artiko Urdin Grisa"
+
+msgid "Ash Fog"
+msgstr "Errauts Lainoa"
+
+msgid "Asphalt Blue"
+msgstr "Asfalto Urdina"
+
+msgid "Automatic"
+msgstr "Automatikoa"
+
+msgid "Automatic download of backdrop"
+msgstr "Backdrop deskarga automatikoa"
+
+msgid "Automatic download of poster"
+msgstr "Kartelaren deskarga automatikoa"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Lortu automatikoki EPGan oinarritutako gogoko gertaeraren atzealdea"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Lortu automatikoki EPGan oinarritutako gogoko gertakizunen kartelak"
+
+msgid "Back"
+msgstr "Itzuli"
+
+msgid "Backdrop"
+msgstr "Atzealdea"
+
+msgid "Backdrop download error: {}"
+msgstr "Atzeko planoa deskargatzeko errorea: {}"
+
+msgid "Backup Folder (Press OK to change)"
+msgstr "Babeskopia karpeta (sakatu Ados aldatzeko)"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Bitrate Unit:"
+msgstr "Bit-tasa unitatea:"
+
+msgid "Black"
+msgstr "Beltza"
+
+msgid "Blue"
+msgstr "Urdina"
+
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Urdina"
+
+msgid "Blue Charcoal"
+msgstr "Ikatz urdina"
+
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Urdina"
+
+msgid "Blue Granite"
+msgstr "Granito urdina"
+
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Urdina"
+
+msgid "Blue Gray 700"
+msgstr "Urdin Gris 700"
+
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Urdina"
+
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Urdina"
+
+msgid "Blue Smoke"
+msgstr "Ke Urdina"
+
+msgid "Brick Red"
+msgstr "Adreilu Gorria"
+
+msgid "Bronze Night"
+msgstr "Brontze Gaua"
+
+msgid "Brown"
+msgstr "Marroia"
+
+#, fuzzy
+msgid "Brown Night"
+msgstr "Marroia"
+
+msgid "Burgundy Night"
+msgstr "Borgoina Gaua"
+
+msgid "Buttons background color."
+msgstr "Botoien atzeko kolorea."
+
+msgid "CD"
+msgstr "CDa"
+
+msgid "CD1"
+msgstr ""
+
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + Protokoloa + Zerbitzaria + ECM Ordua"
+
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr "Caid + Irakurlea + Protokoloa + Zerbitzaria + ECM Ordua"
+
+msgid "Cancel"
+msgstr "Utzi"
+
+msgid "Carbon Gray"
+msgstr "Karbono grisa"
+
+msgid "Channel Description Color:"
+msgstr "Kanalaren deskribapena Kolorea:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanalaren lehen planoko kolorea:"
+
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Kanalaren lehen planoko kolorea:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Hautatutako kanala Deskribapen Kolorea:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Hautatutako kanala lehen planoko kolorea:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanala hautatzeko estiloa:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Kanala hautatzeko estiloa:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Kanala hautatzeko estiloa:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Kanala hautatzeko estiloa:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Kanala hautatzeko estiloa:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Kanala hautatzeko estiloa:"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Kanala hautatzeko estiloa:"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Kanala hautatzeko estiloa:"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Kanala hautatzeko estiloa:"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "Charcoal"
+msgstr "Egur-ikatza"
+
+msgid "Chestnut"
+msgstr "Gaztaina"
+
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Aukeratu bit-tasa Kb/s edo Mb/s-tan bistaratzen den."
+
+msgid "City"
+msgstr "Hiria"
+
+msgid "Classic Gray"
+msgstr "Gris klasikoa"
+
+msgid "Cloud Blue"
+msgstr "Hodei Urdina"
+
+msgid "Cloud Navy"
+msgstr ""
+
+msgid "Clouded Steel"
+msgstr "Altzairu lainotua"
+
+msgid "Coal"
+msgstr "Ikatza"
+
+msgid "Cocoa"
+msgstr "Kakaoa"
+
+msgid "Coffee Brown"
+msgstr "Kafe Marroia"
+
+msgid "Cold Fog"
+msgstr "Laino Hotza"
+
+msgid "Cold Mist"
+msgstr "Laino Hotza"
+
+msgid "Cold Steel"
+msgstr "Altzairu Hotza"
+
+msgid "Color Style:"
+msgstr "Kolore-estiloa:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Konfiguratu atzerapen-denbora (minututan) kartelaren deskarga automatikoa hasi aurretik"
+
+msgid "Could not create preset folder: {}"
+msgstr "Ezin izan da aurrez ezarritako karpeta sortu: {}"
+
+msgid "Crimson"
+msgstr "Carmesi"
+
+msgid "Custom"
+msgstr "Pertsonalizatua"
+
+msgid "Custom2"
+msgstr "Ohitura2"
+
+msgid "Customization tool for %s Skin"
+msgstr "%s Skin pertsonalizatzeko tresna"
+
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Berde Iluna"
+
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Berde Iluna"
+
+msgid "Dark Silver Blue"
+msgstr "Zilar Iluna Urdin"
+
+msgid "Dark Steel Blue"
+msgstr "Altzairu Urdin Iluna"
+
+msgid "Dark Teal Gray"
+msgstr "Zertzetako Gris Iluna"
+
+msgid "Dark Walnut"
+msgstr "Intxaur iluna"
+
+msgid "Deep Indigo"
+msgstr "Indigo sakona"
+
+msgid "Deep Ochre"
+msgstr "Okre sakona"
+
+msgid "Deep Olive Green"
+msgstr "Oliba Berde sakona"
+
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Morea"
+
+msgid "Deep Slate"
+msgstr "Arbel sakona"
+
+msgid "Deep Wine"
+msgstr "Ardo sakona"
+
+msgid "Default"
+msgstr "Lehenetsia"
+
+msgid "Default Search (No API)"
+msgstr "Bilaketa lehenetsia (APIrik ez)"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Ezabatu"
+
+msgid "Dim Mist"
+msgstr ""
+
+msgid "Dim Navy"
+msgstr ""
+
+msgid "Directory creation error:"
+msgstr "Direktorioa sortzeko errorea:"
+
+msgid "Download error: {}"
+msgstr "Deskargaren errorea: {}"
+
+#, fuzzy
+msgid "Download in progress"
+msgstr "Deskarga abian"
+
+msgid "Download now backdrop"
+msgstr "Deskargatu orain atzealdea"
+
+msgid "Download now poster"
+msgstr "Deskargatu orain kartela"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare deskargatzen..."
+
+msgid "Dusk Gray"
+msgstr "Ilunabarreko grisa"
+
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Urdina"
+
+msgid "Dust Gold"
+msgstr "Hautsa Urrea"
+
+msgid "Dust Haze"
+msgstr ""
+
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Morea"
+
+msgid "Dust Slate"
+msgstr "Hauts Arbel"
+
+msgid "Dusty Red"
+msgstr "Hauts Gorria"
+
+msgid "Dusty Teal"
+msgstr ""
+
+msgid "ECM Short Format:"
+msgstr "ECM formatu laburra:"
+
+msgid "EMC PX"
+msgstr ""
+
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Kolore-estiloa:"
+
+msgid "Edit"
+msgstr "Editatu"
+
+msgid "Edit Event Name"
+msgstr "Editatu Gertaeraren izena"
+
+msgid "Edit Search Query"
+msgstr "Editatu bilaketa-kontsulta"
+
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Atzealdea"
+
+msgid "Enable Display Genre icons:"
+msgstr "Gaitu bistaratzeko generoaren ikonoak:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Gaitu bistaratzeko informazio-gertaerak:"
+
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Gaitu Display XMC Poster:"
+
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Gaitu Display XMC Poster:"
+
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Gaitu Display XMC Poster:"
+
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Gaitu Display XMC Poster:"
+
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Gaitu Display XMC Poster:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Gaitu Display XMC Poster:"
+
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Gaitu Display XMC Poster:"
+
+msgid "Enable Logo:"
+msgstr "Gaitu logotipoa:"
+
+msgid "Enable Parental Icons:"
+msgstr "Gaitu gurasoen ikonoak:"
+
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Gaitu Display XMC Poster:"
+
+msgid "Enable Rating Star:"
+msgstr "Gaitu balorazio izarra:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Gaitu edo desgaitu cachea gertaerak deskargatzean behin eta berriz bilaketak bizkortzeko."
+
+msgid "Enable or disable the display of backdrops."
+msgstr "Gaitu edo desgaitu atzealdeen bistaratzea."
+
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Gaitu edo desgaitu kanalen/gertaeren logotipoak bistaratzea."
+
+msgid "Enable or disable the display of posters."
+msgstr "Gaitu edo desgaitu kartelak bistaratzea."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Gaitu gertaeren informazio hedatua bistaratzea, antzezle osoa, lantaldeak, argumentuaren xehetasunak eta bestelako metadatuak barne, informazio widgetean."
+
+msgid "Enter {} color style name"
+msgstr "Sartu {} kolore-estiloaren izena"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Errore bat gertatu da azalaren fitxategia prozesatzen: {}"
+
+msgid "Error downloading files!"
+msgstr "Errore bat gertatu da fitxategiak deskargatzean!"
+
+msgid "Error loading: {}"
+msgstr "Errorea kargatzean: {}"
+
+msgid "Error {0}: {1}"
+msgstr "{0} errorea: {1}"
+
+msgid "Error: {}"
+msgstr "Errorea: {}"
+
+msgid "Espresso Brown"
+msgstr "Espresso Marroia"
+
+msgid "Event Name (< / >):"
+msgstr "Gertaeraren izena (< / >):"
+
+msgid "EventView Style:"
+msgstr "EventView estiloa:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Posterak"
+
+#, fuzzy
+msgid "EventView_7_Posters_ALL1"
+msgstr "EventView_7_Posterak"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Evergreen"
+msgstr "Hosto iraunkorra"
+
+msgid "Exit"
+msgstr "Irten"
+
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Esportatu Custom1 kolore-balioak /etc/enigma2/aglare-ra <name>_custum1_color.json gisa."
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Esportatu 1 kolore pertsonalizatuak (Ados)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Esportatu 2 kolore pertsonalizatuak (Ados)"
+
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Esportatu Custom2 izeneko kolore eta gardentasun hautaketak /etc/enigma2/aglare-ra <name>_custum2_color.json gisa."
+
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Eguneratzeko egiaztapenak huts egin du: {}"
+
+msgid "FHD (1920x1080)"
+msgstr "FHD (1920 x 1080)"
+
+msgid "File Commander - Addon"
+msgstr "File Commander - Gehigarria"
+
+msgid "File {} not found or empty"
+msgstr "Ez da {} fitxategia aurkitu edo hutsik"
+
+msgid "Fjord Gray"
+msgstr "Fiordo Grisa"
+
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Urdina"
+
+msgid "Forest Night"
+msgstr "Baso Gaua"
+
+msgid "Gentle Haze"
+msgstr "Laino leuna"
+
+msgid "Granite Blue"
+msgstr "Granito Urdina"
+
+#, fuzzy
+msgid "Graphite"
+msgstr "Zuria"
+
+msgid "Graphite Blue"
+msgstr "Grafito Urdina"
+
+msgid "Green"
+msgstr "Berdea"
+
+#, fuzzy
+msgid "Green2"
+msgstr "Berdea"
+
+msgid "Greta"
+msgstr ""
+
+msgid "Gunmetal"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Honey Bronze"
+msgstr "Eztia Brontzea"
+
+msgid "Import Custom1 colors"
+msgstr "Inportatu Custom1 koloreak"
+
+msgid "Import Custom2 colors"
+msgstr "Inportatu 2 kolore pertsonalizatuak"
+
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Eguneratzeko egiaztapenak huts egin du: {}"
+
+msgid "Import key {0} from {1}?"
+msgstr "{0} gakoa {1}tik inportatu nahi duzu?"
+
+msgid "Imported {} color style: {}"
+msgstr "Inportatutako {} kolore-estiloa: {}"
+
+msgid "Indigo Plum"
+msgstr "Indigo Inhara"
+
+msgid "Info..."
+msgstr "Informazioa..."
+
+msgid "InfoBar Date:"
+msgstr "Informazio barraren data:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "InfoBarren estiloa:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Eguraldia:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar lower color."
+msgstr "Informazio barraren beheko kolorea."
+
+msgid "Infobar upper color."
+msgstr "Informazio barraren goiko kolorea."
+
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Informazio barra_Data"
+
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Informazio barra_Data"
+
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Informazio barra_Data"
+
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Informazio barra_Data"
+
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Informazio barra_Data"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobarra_MSNEguraldia"
+
+msgid "Infobar_NO_Date"
+msgstr "Informazio barra_EZ_Data"
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobarra_NO_Eguraldia"
+
+msgid "Infobar_OAWeather"
+msgstr "Infobarra_OAEguraldia"
+
+msgid "Ink Steel"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "Ins Linea"
+
+msgid "Installing updates..."
+msgstr "Eguneraketak instalatzen..."
+
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Kolore-balio baliogabea. Erabili #RRGGBB edo #AARRGGBB, adibidez ff0000 edo #80ff0000"
+
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Kolore-balio baliogabea. Erabili zehatz-mehatz 6 zifra hex, adibidez ff0000"
+
+msgid "Invalid preset name."
+msgstr "Aurrez ezarritako izen baliogabea."
+
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Urdina"
+
+msgid "Iron Mist"
+msgstr "Burdin Lainoa"
+
+msgid "JSON Write Error:"
+msgstr "JSON idazteko errorea:"
+
+msgid "Jade Smoke"
+msgstr "Jade kea"
+
+msgid "Key empty"
+msgstr "Giltza hutsik"
+
+msgid "Key {} successfully loaded!"
+msgstr "{} gakoa behar bezala kargatu da!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+msgid "Lavender Smoke"
+msgstr "Izpilikuaren kea"
+
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Urdina"
+
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Berde Iluna"
+
+msgid "LightGray"
+msgstr "Gris Argia"
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "List background color."
+msgstr "Zerrendatu atzeko planoaren kolorea."
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Kargatu /tmp/{}key.txt-etik"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Eraikuntza lokala ({}) zerbitzariaren eraikuntza ({}) baino berriagoa da."
+
+msgid "Location code"
+msgstr "Kokapen kodea"
+
+msgid "Lucida"
+msgstr ""
+
+msgid "MENU: Settings"
+msgstr "MENUA: Ezarpenak"
+
+msgid "MSN location search result"
+msgstr "MSN kokapenaren bilaketaren emaitza"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Marine Gray"
+msgstr "Itsas Grisa"
+
+msgid "Medium Gray"
+msgstr "Gris ertaina"
+
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+msgid "Menu selector middle color."
+msgstr "Menu hautatzailea erdiko kolorea."
+
+msgid "Menu selector upper and lower color."
+msgstr "Menu hautatzailea goiko eta beheko kolorea."
+
+msgid "Midnight Ink"
+msgstr "Gauerdiko tinta"
+
+msgid "Midnight Navy"
+msgstr "Gauerdiko Armada"
+
+msgid "Mild Steel"
+msgstr "Altzairu Epela"
+
+msgid "Mint"
+msgstr "Menta"
+
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Urdina"
+
+msgid "Mix1"
+msgstr "Nahasketa 1"
+
+#, fuzzy
+msgid "Moss Green"
+msgstr "Berdea"
+
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Marroia"
+
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Carmesi"
+
+msgid "Muted Denim"
+msgstr "Denim mutua"
+
+msgid "Muted Emerald"
+msgstr "Esmeralda mutua"
+
+msgid "Muted Fog"
+msgstr "Laino mututua"
+
+msgid "Muted Gold"
+msgstr "Urrezko isildua"
+
+msgid "Muted Graphite"
+msgstr "Grafito isildua"
+
+#, fuzzy
+msgid "Muted Green"
+msgstr "Berdea"
+
+msgid "Muted Haze"
+msgstr "Moted Haze"
+
+msgid "Muted Indigo Gray"
+msgstr "Indigo gris isila"
+
+msgid "Muted Navy"
+msgstr "Armada mutua"
+
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Morea"
+
+msgid "Muted Purple Gray"
+msgstr "Gris morea isila"
+
+msgid "Muted Rose"
+msgstr "Arrosa mutua"
+
+msgid "Muted Saffron"
+msgstr "Azafraia mutua"
+
+msgid "Muted Slate"
+msgstr "Arbel isilduta"
+
+msgid "Muted Storm"
+msgstr "Ekaitz mutua"
+
+msgid "Muted Violet"
+msgstr "Isilduta Violet"
+
+msgid "Navy Slate"
+msgstr "Itsas Armada Arbela"
+
+msgid "Near Black Blue"
+msgstr "Urdin Beltzatik gertu"
+
+msgid "Neutral Gray"
+msgstr "Gris neutroa"
+
+#, fuzzy
+msgid "Night Navy"
+msgstr "Gris Argia"
+
+msgid "No active providers enabled"
+msgstr "Ez dago gaituta hornitzaile aktiborik"
+
+msgid "No description available for this option."
+msgstr "Aukera honen deskribapenik ez dago eskuragarri."
+
+msgid "No saved {} color style available to import."
+msgstr "Ez dago gordetako {} kolore-estilorik inportatzeko erabilgarri."
+
+msgid "No saved {} color styles"
+msgstr "Ez dago gordetako {} kolore-estilorik"
+
+msgid "Nord Blue Gray"
+msgstr "Nord Blue Grey"
+
+msgid "Nord Gray"
+msgstr ""
+
+msgid "OFF"
+msgstr ""
+
+msgid "OK"
+msgstr "Ados"
+
+msgid "OMDB Only"
+msgstr "OMDB soilik"
+
+msgid "ON"
+msgstr ""
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Onartu E2iplayer Skins:"
+
+msgid "ON/OFF ECM in infobar style."
+msgstr "ON/OFF ECM infobarra estiloan."
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr ""
+
+msgid "Obsidian Blue"
+msgstr "Obsidiana Urdina"
+
+msgid "Ocean Mist"
+msgstr ""
+
+msgid "Ocean Steel"
+msgstr ""
+
+msgid "Off"
+msgstr "Desaktibatuta"
+
+msgid "Old Gold"
+msgstr "Urre Zaharra"
+
+msgid "Orange"
+msgstr "Laranja"
+
+msgid "Original Name (Native)"
+msgstr "Jatorrizko izena (jatorrizkoa)"
+
+msgid "Oxblood"
+msgstr "Idi odola"
+
+msgid "Pale Slate"
+msgstr "Arbel zurbila"
+
+msgid "Personal API key for {}"
+msgstr "{} API gako pertsonala"
+
+msgid "Petrol Blue"
+msgstr "Gasolina Urdina"
+
+msgid "Pine Night"
+msgstr "Pinu Gaua"
+
+msgid "Pink"
+msgstr "Arrosa"
+
+msgid "Please enter a valid city name."
+msgstr "Mesedez, idatzi baliozko hiri-izen bat."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Mesedez, sartu hiriaren baliozko kokapen-kode bat."
+
+msgid "Plum Smoke"
+msgstr "Inhar kea"
+
+msgid "Poster download error: {}"
+msgstr "Kartela deskargatzeko errorea: {}"
+
+msgid "Progress bar background color."
+msgstr "Aurrerapen-barraren atzeko planoaren kolorea."
+
+msgid "Purple"
+msgstr "Morea"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Benetan ezabatu nahi duzu WeatherPlugin sarrera hau?"
+
+msgid "Red"
+msgstr "Gorria"
+
+msgid "Red Night"
+msgstr "Gau Gorria"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Kendu png guztiak (kartela - atzeko planoa) (Ados)"
+
+msgid "Restart GUI now?"
+msgstr "GUI berrabiarazi orain?"
+
+msgid "Rosewood"
+msgstr ""
+
+msgid "Rounded icon background lower color."
+msgstr "Ikono biribilduaren beheko kolorea."
+
+msgid "Rounded icon background upper color."
+msgstr "Ikono biribilduaren goiko kolorea."
+
+msgid "Save"
+msgstr "Gorde"
+
+msgid "Save Selected"
+msgstr "Gorde hautatua"
+
+msgid "Screen background lower color."
+msgstr "Pantailaren atzeko planoaren beheko kolorea."
+
+msgid "Screen background middle color."
+msgstr "Pantailaren atzeko planoaren erdiko kolorea."
+
+msgid "Screen background upper color."
+msgstr "Pantailaren atzeko planoaren goiko kolorea."
+
+msgid "Screen icon background left color."
+msgstr "Pantailaren ikonoaren ezkerreko kolorea."
+
+msgid "Screen icon background right color."
+msgstr "Pantailaren ikonoaren atzeko planoaren eskuineko kolorea."
+
+msgid "Sea Ash"
+msgstr "Itsas lizarra"
+
+msgid "Sea Slate"
+msgstr "Itsas Arbela"
+
+msgid "Search Code"
+msgstr "Bilaketa kodea"
+
+#, fuzzy
+msgid "Search Method"
+msgstr "Bilaketa kodea"
+
+#, fuzzy
+msgid "Search Query:"
+msgstr "Bilaketa kodea"
+
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Bilaketa kodea"
+
+msgid "Second Infobar background color."
+msgstr "Bigarren Infobarren atzeko planoaren kolorea."
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Bigarren Infobar_MSNEguraldia"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Bigarren Infobar_NO_Eguraldia"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Bigarren Infobarra_OAEguraldia"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Bigarren Infobar Posterx:"
+
+msgid "SecondInfobar Style:"
+msgstr "Bigarren informazio barraren estiloa:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Eguraldia:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Bigarren Infobar Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Segoe UI argia"
+
+msgid "Select Backup Folder"
+msgstr "Hautatu Babeskopia karpeta"
+
+msgid "Select EMC style."
+msgstr "Hautatu EMC estiloa."
+
+#, fuzzy
+msgid "Select Folder"
+msgstr "Hautatu zure letra-tipoa:"
+
+msgid "Select Your Font:"
+msgstr "Hautatu zure letra-tipoa:"
+
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Hautatu gordetako Custom1 JSON kolore-estilo bat /etc/enigma2/aglare-tik, eta sakatu Ados inportatzeko."
+
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Hautatu gordetako Custom2 JSON kolore-estilo bat /etc/enigma2/aglare-tik, eta sakatu Ados inportatzeko."
+
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Kanalaren deskribapena Kolorea:"
+
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Kanalaren lehen planoko kolorea:"
+
+msgid "Select channel list scrollbar foreground color."
+msgstr "Hautatu kanal-zerrendako korritze-barraren lehen planoko kolorea."
+
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Hautatutako kanala Deskribapen Kolorea:"
+
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Hautatutako kanala lehen planoko kolorea:"
+
+msgid "Select channel selection PIG screen style."
+msgstr "Hautatu kanal-hautaketa PIG pantaila-estiloa."
+
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Kanala hautatzeko estiloa:"
+
+msgid "Select event view screen style."
+msgstr "Hautatu gertaera ikusteko pantaila-estiloa."
+
+#, fuzzy
+msgid "Select font style."
+msgstr "Kanala hautatzeko estiloa:"
+
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Hautatu informazio barraren estiloa. Style5-ek ECM desaktibatzen du eta PosterX eta Xtraevent-en OFF/CDa bakarrik onartzen du. Style6-k desaktibatu behar du ECM, PosterX eta Xtraevent-etarako."
+
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Hautatu azalaren kolore nagusia. Pertsonalizatua = idatzi RGB hex eta gardentasun ehunekoa. Pertsonalizatua2 = aukeratu aurrez definitutako kolorea eta gardentasuna."
+
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 kartel"
+
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Bigarren informazio barraren estiloa:"
+
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Hautatu azalaren bereizmena. GUI berrabiarazi behar da."
+
+msgid "Select transparency for odem{}."
+msgstr "Hautatu gardentasuna odem{}."
+
+msgid "Select volume style."
+msgstr "Hautatu bolumen estiloa."
+
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Hautatu zein ECM eremu erakusten diren azalak MYEMUPARA laburra erabiltzen duenean."
+
+msgid "Select xtraevent."
+msgstr "Hautatu xtraevent."
+
+msgid "Select {} color style to import"
+msgstr "Hautatu {} kolore-estiloa inportatzeko"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Ezarri ordua gure - minutua Backdrop deskargatzeko"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Ezarri ordua gure - minutua Kartela deskargatzeko"
+
+msgid "Settings Apikey Server"
+msgstr "Ezarpenak Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Konfiguratu Aglare azalaren informazioa"
+
+msgid "Shadow Blue"
+msgstr "Itzala Urdina"
+
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Erakutsi gertaera bakoitzaren generoa adierazten duten ikonoak (adibidez, akzioa, komedia, drama)"
+
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Erakutsi gertaeretan gurasoen gidaritza-ikonoak edukiaren balorazioa eta adinaren egokitasuna adierazteko."
+
+msgid "Show poster from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Erakutsi filmaren kartela tokiko karpetan"
+
+msgid "Shows date on infobar."
+msgstr "Data informazio-barran erakusten du."
+
+msgid "Shows weather on infobar."
+msgstr "Eguraldia erakusten du informazio barran."
+
+msgid "Shows weather on second infobar."
+msgstr "Bigarren informazio barran eguraldia erakusten du."
+
+msgid "Sienna"
+msgstr "Siena"
+
+msgid "Silver Haze"
+msgstr ""
+
+msgid "Silver Slate"
+msgstr "Zilarrezko Arbela"
+
+msgid "Skin Resolution:"
+msgstr "Azalaren bereizmena:"
+
+msgid "Skin Style:"
+msgstr "Azalaren estiloa:"
+
+msgid "Slate Carbon"
+msgstr "Arbel Karbonoa"
+
+msgid "Slate Dust"
+msgstr "Arbel hautsa"
+
+msgid "Slate Fog"
+msgstr "Arbel Lainoa"
+
+msgid "Slate Haze"
+msgstr ""
+
+msgid "Slate Mist"
+msgstr "Arbel Lainoa"
+
+msgid "Slate Night"
+msgstr "Arbel Gaua"
+
+msgid "Slate Ocean"
+msgstr "Arbel Ozeanoa"
+
+msgid "Smoke Slate"
+msgstr "Ske Arbel"
+
+msgid "Smoky Blue"
+msgstr ""
+
+msgid "Smoky Steel"
+msgstr ""
+
+msgid "SnowWhite"
+msgstr ""
+
+#, fuzzy
+msgid "Soft Black"
+msgstr "Beltza"
+
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Marroia"
+
+#, fuzzy
+msgid "Soft Green"
+msgstr "Berdea"
+
+msgid "Soft Haze"
+msgstr "Haze leuna"
+
+msgid "Soft Indigo"
+msgstr "Indigo biguna"
+
+msgid "Soft Lavender"
+msgstr "Izpiliku biguna"
+
+msgid "Soft Mustard"
+msgstr "Mostaza biguna"
+
+msgid "Soft Red"
+msgstr "Gorri leuna"
+
+msgid "Soft Steel"
+msgstr "Altzairu biguna"
+
+#, fuzzy
+msgid "Soft White"
+msgstr "Zuria"
+
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Iturria + Caid + Irakurlea + Protokoloa + Zerbitzaria + Portua + ECM Ordua"
+
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Iturria + Caid + Irakurlea + ECM Ordua"
+
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Iturria + Prov + Caid + ECM Ordua"
+
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Iturria + Prov + Caid + Protokoloa + Zerbitzaria + Portua + ECM Ordua"
+
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Iturria + Prov + Caid + Zerbitzaria + Portua + ECM Ordua"
+
+msgid "Standard Name (Translated)"
+msgstr "Izen estandarra (Itzulia)"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Hasi atzeko planoa berehala deskargatzen"
+
+msgid "Start downloading poster immediately"
+msgstr "Hasi kartela deskargatzen berehala"
+
+msgid "Steel Fog"
+msgstr "Altzairuzko Lainoa"
+
+msgid "Steel Gray"
+msgstr "Altzairu Grisa"
+
+msgid "Steel Mist"
+msgstr "Altzairuzko Lainoa"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Stone Blue"
+msgstr "Harri Urdina"
+
+msgid "Stone Gray"
+msgstr "Harri Grisa"
+
+msgid "Storm Blue"
+msgstr "Ekaitz Urdina"
+
+msgid "Storm Fog"
+msgstr "Ekaitz Lainoa"
+
+msgid "Storm Gray"
+msgstr "Ekaitz Grisa"
+
+msgid "Storm Haze"
+msgstr "Ekaitz Haze"
+
+msgid "Storm Mist"
+msgstr "Ekaitz Lainoa"
+
+msgid "Style2"
+msgstr "Estiloa 2"
+
+msgid "Style3"
+msgstr "Estiloa 3"
+
+msgid "Style4"
+msgstr "Estiloa 4"
+
+#, fuzzy
+msgid "Style5 CD"
+msgstr "Estiloa 2"
+
+#, fuzzy
+msgid "Style6"
+msgstr "Estiloa 2"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Onartu E2iplayer Skins:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Onartu E2iplayer Skins:"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "TMDB Only"
+msgstr "TMDB soilik"
+
+msgid "Tailwind Gray"
+msgstr "Buztan haize grisa"
+
+msgid "Teal"
+msgstr "Zertzeta"
+
+msgid "Teal Smoke"
+msgstr "Zertzetako kea"
+
+msgid "The file %s is empty."
+msgstr "%s fitxategia hutsik dago."
+
+msgid "The file %s was not found."
+msgstr "%s fitxategia ez da aurkitu."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Eragiketa honek gertaeren balorazio-izarrak bistaratzea ahalbidetzen du, hautatutako balorazio-iturriaren arabera."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Eragiketa honek png guztiak kendu karpeta gailutik (Poster-Backdrop)"
+
+msgid "Title Preference"
+msgstr "Izenburuaren hobespena"
+
+msgid "Tomato"
+msgstr "Tomatea"
+
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Odemaren gardentasun ehunekoa{}. 0 = OFF, 100 = guztiz gardena."
+
+msgid "Twilight Blue"
+msgstr ""
+
+#, fuzzy
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Hasieratu gabeko URL eguneratzea ireki plugina behin Plugins menutik lehenik."
+
+msgid "Update check failed: {}"
+msgstr "Eguneratzeko egiaztapenak huts egin du: {}"
+
+msgid "Update package not found!"
+msgstr "Ez da eguneratu paketea aurkitu!"
+
+msgid "Violet Night"
+msgstr "Gau Violeta"
+
+msgid "VolumeBar Style:"
+msgstr "Bolumen barraren estiloa:"
+
+msgid "WQHD (2560x1440)"
+msgstr "WQHD (2560 x 1440)"
+
+msgid "Walnut"
+msgstr "Intxaurrondoa"
+
+msgid "Warm Brass"
+msgstr "Letoi Epela"
+
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Marroia"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Editatu sarrera"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Sarreren zerrenda"
+
+msgid "White"
+msgstr "Zuria"
+
+msgid "YellowGreen"
+msgstr "HoriaBerdea"
+
+msgid "You already have the latest version ({})."
+msgstr "Dagoeneko duzu azken bertsioa ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Baliozko hiri-izen bat sartu behar duzu kokapen-kodea bilatu aurretik."
+
+msgid "imperial system"
+msgstr "sistema inperiala"
+
+msgid "metric system"
+msgstr "sistema metrikoa"
+
+msgid "odem{} color"
+msgstr "odem{} kolorea"
+
+msgid "odem{} transparency"
+msgstr "odem{} gardentasuna"
+
+msgid "odem{} transparency %"
+msgstr "odem{} gardentasun %"
+
+msgid "play/show Files"
+msgstr "erreproduzitu/erakutsi Fitxategiak"
+
+msgid "volume2"
+msgstr "bolumena 2"
+
+msgid "window title foreground."
+msgstr "leihoaren izenburua lehen planoa."
+
+msgid "{} color style exported to {}"
+msgstr "{} kolore-estiloa {}-ra esportatu da"
+
+msgid "{} preset data was not found in this file."
+msgstr "Ez da aurrez ezarritako {} datu aurkitu fitxategi honetan."

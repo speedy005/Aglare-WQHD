@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:27+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Arabic <(nothing)>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "تم استيراد مفتاح %s!"
+
+msgid "1 poster"
+msgstr "1 ملصق"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "تنشيط/إلغاء تنشيط ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "تفعيل/إلغاء تنشيط جوجل"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "تفعيل/إلغاء تنشيط IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "تفعيل/تعطيل مولوتوف"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "تنشيط/إلغاء تنشيط PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "تنشيط/إلغاء تنشيط {}"
+
+msgid "Add"
+msgstr "يضيف"
+
+msgid "All png are removed from folder!"
+msgstr "تتم إزالة جميع ملفات png من المجلد!"
+
+msgid "Automatic"
+msgstr "تلقائي"
+
+msgid "Automatic download of backdrop"
+msgstr "التنزيل التلقائي للخلفية"
+
+msgid "Automatic download of poster"
+msgstr "التنزيل التلقائي للملصق"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "جلب الخلفية تلقائيًا للأحداث المفضلة بناءً على دليل البرامج الإلكتروني"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "جلب الملصقات للأحداث المفضلة تلقائيًا بناءً على دليل البرامج الإلكتروني (EPG)."
+
+msgid "Back"
+msgstr "خلف"
+
+msgid "Backdrop"
+msgstr "الخلفية"
+
+msgid "Backdrop download error: {}"
+msgstr "خطأ في تنزيل الخلفية: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "أسود"
+
+msgid "Blue"
+msgstr "أزرق"
+
+msgid "Brown"
+msgstr "بني"
+
+msgid "Cancel"
+msgstr "يلغي"
+
+msgid "Channel Description Color:"
+msgstr "لون وصف القناة:"
+
+msgid "Channel Foreground Color:"
+msgstr "اللون الأمامي للقناة:"
+
+msgid "Channel Selected Description Color:"
+msgstr "لون وصف القناة المحددة:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "اللون الأمامي المحدد للقناة:"
+
+msgid "ChannelSelection Style:"
+msgstr "نمط اختيار القناة:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "مدينة"
+
+msgid "Color Style:"
+msgstr "نمط اللون:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "قم بتكوين وقت التأخير (بالدقائق) قبل بدء تنزيل الملصق التلقائي"
+
+msgid "Crimson"
+msgstr "قرمزي"
+
+msgid "Customization tool for %s Skin"
+msgstr "أداة التخصيص لـ %s Skin"
+
+msgid "Dark Green"
+msgstr "الأخضر الداكن"
+
+msgid "Default"
+msgstr "تقصير"
+
+msgid "Del Line"
+msgstr "ديل لاين"
+
+msgid "Delete"
+msgstr "يمسح"
+
+msgid "Download error: {}"
+msgstr "خطأ في التنزيل: {}"
+
+msgid "Download in progress"
+msgstr "التنزيل قيد التقدم"
+
+msgid "Download now backdrop"
+msgstr "قم بتنزيل الخلفية الآن"
+
+msgid "Download now poster"
+msgstr "قم بتنزيل الملصق الآن"
+
+msgid "Downloading Aglare..."
+msgstr "تحميل جلاير..."
+
+msgid "Edit"
+msgstr "يحرر"
+
+msgid "Enable Display Genre icons:"
+msgstr "تمكين أيقونات نوع العرض:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "تمكين عرض أحداث المعلومات:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "تمكين عرض ملصق XMC:"
+
+msgid "Enable Parental Icons:"
+msgstr "تمكين الرموز الأبوية:"
+
+msgid "Enable Rating Star:"
+msgstr "تمكين نجمة التقييم:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "قم بتمكين أو تعطيل التخزين المؤقت أثناء تنزيل الحدث لتسريع عمليات البحث المتكررة."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "قم بتمكين عرض معلومات الحدث الموسعة، بما في ذلك الممثلون الكاملون وطاقم العمل وتفاصيل الحبكة وبيانات التعريف الأخرى، في أداة المعلومات."
+
+msgid "Error downloading files!"
+msgstr "خطأ في تنزيل الملفات!"
+
+msgid "Error loading: {}"
+msgstr "خطأ في التحميل: {}"
+
+msgid "Error {0}: {1}"
+msgstr "الخطأ {0}: {1}"
+
+msgid "Error: {}"
+msgstr "خطأ: {}"
+
+msgid "EventView Style:"
+msgstr "نمط عرض الحدث:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "مخرج"
+
+msgid "File Commander - Addon"
+msgstr "قائد الملف - الملحق"
+
+msgid "File {} not found or empty"
+msgstr "الملف {} غير موجود أو فارغ"
+
+msgid "Green"
+msgstr "أخضر"
+
+msgid "Greta"
+msgstr "غريتا"
+
+msgid "HandelGotD"
+msgstr "هاندل جوت د"
+
+msgid "Import key {0} from {1}?"
+msgstr "هل تريد استيراد المفتاح {0} من {1}؟"
+
+msgid "Info..."
+msgstr "معلومات..."
+
+msgid "InfoBar Date:"
+msgstr "تاريخ شريط المعلومات:"
+
+msgid "InfoBar ECM:"
+msgstr "إدارة المحتوى في شريط المعلومات:"
+
+msgid "InfoBar PosterX:"
+msgstr "ملصق شريط المعلوماتX:"
+
+msgid "InfoBar Style:"
+msgstr "نمط شريط المعلومات:"
+
+msgid "InfoBar Weather:"
+msgstr "شريط المعلومات الطقس:"
+
+msgid "InfoBar Xtraevent:"
+msgstr "حدث شريط المعلومات Xtraevent:"
+
+msgid "Infobar_Date"
+msgstr ""
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "شريط المعلومات_NO_Date"
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "خط إنس"
+
+msgid "Installing updates..."
+msgstr "جارٍ تثبيت التحديثات..."
+
+msgid "Key empty"
+msgstr "المفتاح فارغ"
+
+msgid "Key {} successfully loaded!"
+msgstr "تم تحميل المفتاح {} بنجاح!"
+
+msgid "KhalidArtboldRegular"
+msgstr "خالد ارتبولد منتظم"
+
+msgid "LightGray"
+msgstr "رمادي فاتح"
+
+msgid "LimeGreen"
+msgstr "ليموني جرين"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "التحميل من /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "البناء المحلي ({}) أحدث من بناء الخادم ({})."
+
+msgid "Location code"
+msgstr "رمز الموقع"
+
+msgid "MSN location search result"
+msgstr "نتيجة بحث موقع MSN"
+
+msgid "MV Boli"
+msgstr "إم في بولي"
+
+msgid "Magenta"
+msgstr "أرجواني"
+
+msgid "Mint"
+msgstr "نعناع"
+
+msgid "No active providers enabled"
+msgstr "لم يتم تمكين أي مقدمي خدمات نشطين"
+
+msgid "OFF"
+msgstr "عن"
+
+msgid "OK"
+msgstr "نعم"
+
+msgid "OMDB Only"
+msgstr "او ام دي بي فقط"
+
+msgid "ON"
+msgstr "على"
+
+msgid "Off"
+msgstr "عن"
+
+msgid "Orange"
+msgstr "البرتقالي"
+
+msgid "Personal API key for {}"
+msgstr "مفتاح API الشخصي لـ {}"
+
+msgid "Pink"
+msgstr "لون القرنفل"
+
+msgid "Please enter a valid city name."
+msgstr "الرجاء إدخال اسم مدينة صالح."
+
+msgid "Please enter a valid location code for the city."
+msgstr "الرجاء إدخال رمز موقع صالح للمدينة."
+
+msgid "Poster download error: {}"
+msgstr "خطأ في تنزيل الملصق: {}"
+
+msgid "Purple"
+msgstr "أرجواني"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "هل تريد حقًا حذف إدخال WeatherPlugin هذا؟"
+
+msgid "Red"
+msgstr "أحمر"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "إزالة جميع ملفات png (الملصق - الخلفية) (موافق)"
+
+msgid "Restart GUI now?"
+msgstr "هل تريد إعادة تشغيل واجهة المستخدم الرسومية الآن؟"
+
+msgid "Save"
+msgstr "يحفظ"
+
+msgid "Search Code"
+msgstr "كود البحث"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "شريط المعلومات الثاني_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "شريط المعلومات الثاني_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "شريط المعلومات الثاني_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr "ملصق شريط المعلومات الثاني:"
+
+msgid "SecondInfobar Style:"
+msgstr "نمط شريط المعلومات الثاني:"
+
+msgid "SecondInfobar Weather:"
+msgstr "الطقس في شريط المعلومات الثاني:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "الحدث الثاني لشريط المعلومات:"
+
+msgid "Segoe UI light"
+msgstr "ضوء واجهة المستخدم Segoe"
+
+msgid "Select Your Font:"
+msgstr "حدد الخط الخاص بك:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "اضبط الوقت - دقيقة واحدة لتنزيل الصور الخلفية"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "اضبط الوقت لدينا - دقيقة لتنزيل الملصق"
+
+msgid "Settings Apikey Server"
+msgstr "إعدادات خادم Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "إعداد معلومات الجلد الوهج"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "إظهار الأيقونات التي تمثل نوع كل حدث (على سبيل المثال، أكشن، كوميديا، دراما)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "إظهار أيقونات توجيه الوالدين في الأحداث للإشارة إلى تقييم المحتوى ومدى ملاءمته للعمر."
+
+msgid "Show poster from movie in local folder"
+msgstr "إظهار الملصق من الفيلم في المجلد المحلي"
+
+msgid "Sienna"
+msgstr "سيينا"
+
+msgid "Skin Style:"
+msgstr "نمط الجلد:"
+
+msgid "SnowWhite"
+msgstr "سنو وايت"
+
+msgid "Start downloading backdrop immediately"
+msgstr "ابدأ بتنزيل الخلفية على الفور"
+
+msgid "Start downloading poster immediately"
+msgstr "ابدأ بتنزيل الملصق على الفور"
+
+msgid "SteelBlue"
+msgstr "ستيل بلو"
+
+msgid "Style2"
+msgstr "النمط2"
+
+msgid "Style3"
+msgstr "النمط3"
+
+msgid "Style4"
+msgstr "النمط4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "دعم جلود E2iplayer:"
+
+msgid "System"
+msgstr "نظام"
+
+msgid "TMDB Only"
+msgstr "TMDB فقط"
+
+msgid "Teal"
+msgstr "البط البري"
+
+msgid "The file %s is empty."
+msgstr "الملف %s فارغ."
+
+msgid "The file %s was not found."
+msgstr "لم يتم العثور على الملف %s."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "تعمل هذه العملية على تمكين عرض نجوم التصنيف للأحداث، بناءً على مصدر التصنيف المحدد."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "تقوم هذه العملية بإزالة جميع ملفات png من جهاز المجلد (خلفية الملصق)"
+
+msgid "Tomato"
+msgstr "طماطم"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "لم تتم تهيئة عنوان URL للتحديث، افتح المكون الإضافي مرة واحدة من قائمة المكونات الإضافية أولاً."
+
+msgid "Update check failed: {}"
+msgstr "فشل التحقق من التحديث: {}"
+
+msgid "Update package not found!"
+msgstr "لم يتم العثور على حزمة التحديث!"
+
+msgid "VolumeBar Style:"
+msgstr "نمط شريط الصوت:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: تحرير الإدخال"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: قائمة الإدخالات"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "YellowGreen"
+msgstr "أصفرأخضر"
+
+msgid "You already have the latest version ({})."
+msgstr "لديك بالفعل أحدث إصدار ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "تحتاج إلى إدخال اسم مدينة صالح قبل أن تتمكن من البحث عن رمز الموقع."
+
+msgid "imperial system"
+msgstr "النظام الإمبراطوري"
+
+msgid "metric system"
+msgstr "النظام المتري"
+
+msgid "play/show Files"
+msgstr "تشغيل/إظهار الملفات"
+
+msgid "volume2"
+msgstr "حجم2"

@@ -1,0 +1,1508 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aglare\n"
+"POT-Creation-Date: 2025-05-24 16:07+0200\n"
+"PO-Revision-Date: 2025-05-24 16:07+0200\n"
+"Last-Translator: Warder <ciksa@seznam.cz>\n"
+"Language-Team: lululla\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SourceCharset: iso-8859-1\n"
+"X-Poedit-SearchPath-0: .\n"
+
+msgid "%s key imported!"
+msgstr "Klucz %s zaimportowany!"
+
+msgid "1 poster"
+msgstr "1 plakat"
+
+msgid "ALL1"
+msgstr "WSZYSTKO1"
+
+msgid "ALL2"
+msgstr "WSZYSTKO2"
+
+msgid "API Key Search"
+msgstr "Wyszukiwanie klucza API"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktywuj/Dezaktywuj ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktywuj/Dezaktywuj GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktywuj/dezaktywuj IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktywuj/Dezaktywuj MOŁOTOWA"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktywuj/Dezaktywuj PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktywuj/Dezaktywuj {}"
+
+msgid "Add"
+msgstr "Dodać"
+
+msgid "Aero Slate"
+msgstr "Łupek Aero"
+
+msgid "All png are removed from folder!"
+msgstr "Wszystkie png zostały usunięte z folderu!"
+
+msgid "Anthracite Blue"
+msgstr "Antracytowy błękit"
+
+msgid "Arctic Blue Gray"
+msgstr "Arktyczny niebieski szary"
+
+msgid "Ash Fog"
+msgstr "Popielna mgła"
+
+msgid "Asphalt Blue"
+msgstr "Asfaltowy błękit"
+
+msgid "Automatic"
+msgstr "Automatyczny"
+
+msgid "Automatic download of backdrop"
+msgstr "Automatyczne pobieranie tła"
+
+msgid "Automatic download of poster"
+msgstr "Automatyczne pobieranie plakatu"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Automatycznie pobieraj tło dla ulubionych wydarzeń w oparciu o EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Automatycznie pobieraj plakaty z ulubionych wydarzeń w oparciu o EPG"
+
+msgid "Back"
+msgstr "Z powrotem"
+
+msgid "Backdrop"
+msgstr "Zasłona"
+
+msgid "Backdrop download error: {}"
+msgstr "Błąd pobierania tła: {}"
+
+msgid "Backup Folder (Press OK to change)"
+msgstr "Folder kopii zapasowej (naciśnij OK, aby zmienić)"
+
+msgid "BebasNeue"
+msgstr "BezpłatneNeue"
+
+msgid "Bitrate Unit:"
+msgstr "Jednostka przepływności:"
+
+msgid "Black"
+msgstr "Czarny"
+
+msgid "Blue"
+msgstr "Niebieski"
+
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Niebieski"
+
+msgid "Blue Charcoal"
+msgstr "Niebieski węgiel"
+
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Niebieski"
+
+msgid "Blue Granite"
+msgstr "Niebieski granit"
+
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Niebieski"
+
+msgid "Blue Gray 700"
+msgstr "Niebiesko-szary 700"
+
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Niebieski"
+
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Niebieski"
+
+msgid "Blue Smoke"
+msgstr "Niebieski dym"
+
+msgid "Brick Red"
+msgstr "Ceglasty"
+
+msgid "Bronze Night"
+msgstr "Brązowa Noc"
+
+msgid "Brown"
+msgstr "Brązowy"
+
+#, fuzzy
+msgid "Brown Night"
+msgstr "Brązowy"
+
+msgid "Burgundy Night"
+msgstr "Burgundowa noc"
+
+msgid "Buttons background color."
+msgstr "Kolor tła przycisków."
+
+msgid "CD"
+msgstr "płyta CD"
+
+msgid "CD1"
+msgstr ""
+
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + Protokół + Serwer + Czas ECM"
+
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr "Caid + czytnik + protokół + serwer + czas ECM"
+
+msgid "Cancel"
+msgstr "Anulować"
+
+msgid "Carbon Gray"
+msgstr "Węglowy szary"
+
+msgid "Channel Description Color:"
+msgstr "Opis kanału Kolor:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kolor pierwszego planu kanału:"
+
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Kolor pierwszego planu kanału:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Wybrany kanał Opis Kolor:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Wybrany kanał Kolor pierwszego planu:"
+
+msgid "ChannelSelection Style:"
+msgstr "Styl wyboru kanału:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Styl wyboru kanału:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Styl wyboru kanału:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Styl wyboru kanału:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Styl wyboru kanału:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Styl wyboru kanału:"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Styl wyboru kanału:"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Styl wyboru kanału:"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Styl wyboru kanału:"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "Charcoal"
+msgstr "Węgiel drzewny"
+
+msgid "Chestnut"
+msgstr "Kasztan"
+
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Wybierz, czy szybkość transmisji ma być pokazywana w Kb/s czy Mb/s."
+
+msgid "City"
+msgstr "Miasto"
+
+msgid "Classic Gray"
+msgstr "Klasyczny szary"
+
+msgid "Cloud Blue"
+msgstr "Chmurny Błękit"
+
+msgid "Cloud Navy"
+msgstr "Chmurna Marynarka Wojenna"
+
+msgid "Clouded Steel"
+msgstr "Zachmurzona stal"
+
+msgid "Coal"
+msgstr "Węgiel"
+
+msgid "Cocoa"
+msgstr "Kakao"
+
+msgid "Coffee Brown"
+msgstr "Kawowy Brąz"
+
+msgid "Cold Fog"
+msgstr "Zimna mgła"
+
+msgid "Cold Mist"
+msgstr "Zimna Mgła"
+
+msgid "Cold Steel"
+msgstr "Biała broń"
+
+msgid "Color Style:"
+msgstr "Styl kolorów:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Skonfiguruj czas opóźnienia (w minutach) przed rozpoczęciem automatycznego pobierania plakatu"
+
+msgid "Could not create preset folder: {}"
+msgstr "Nie można utworzyć gotowego folderu: {}"
+
+msgid "Crimson"
+msgstr "Karmazynowy"
+
+msgid "Custom"
+msgstr "Zwyczaj"
+
+msgid "Custom2"
+msgstr "Niestandardowe2"
+
+msgid "Customization tool for %s Skin"
+msgstr "Narzędzie do dostosowywania skórki %s"
+
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Ciemnozielony"
+
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Ciemnozielony"
+
+msgid "Dark Silver Blue"
+msgstr "Ciemny Srebrny Niebieski"
+
+#, fuzzy
+msgid "Dark Steel Blue"
+msgstr "Stalowy Niebieski"
+
+msgid "Dark Teal Gray"
+msgstr "Ciemny turkusowy szary"
+
+msgid "Dark Walnut"
+msgstr "Ciemny Orzech"
+
+msgid "Deep Indigo"
+msgstr "Głęboki indygo"
+
+msgid "Deep Ochre"
+msgstr "Głęboka ochra"
+
+msgid "Deep Olive Green"
+msgstr "Głęboka oliwkowa zieleń"
+
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Fioletowy"
+
+msgid "Deep Slate"
+msgstr "Głęboki Łupek"
+
+msgid "Deep Wine"
+msgstr "Głębokie Wino"
+
+msgid "Default"
+msgstr "Domyślny"
+
+msgid "Default Search (No API)"
+msgstr "Domyślne wyszukiwanie (bez interfejsu API)"
+
+msgid "Del Line"
+msgstr "Linia Del"
+
+msgid "Delete"
+msgstr "Usuwać"
+
+msgid "Dim Mist"
+msgstr "Ciemna mgła"
+
+msgid "Dim Navy"
+msgstr "Ciemna marynarka wojenna"
+
+msgid "Directory creation error:"
+msgstr "Błąd tworzenia katalogu:"
+
+msgid "Download error: {}"
+msgstr "Błąd pobierania: {}"
+
+msgid "Download in progress…"
+msgstr "Pobieranie w toku…"
+
+msgid "Download now backdrop"
+msgstr "Pobierz teraz tło"
+
+msgid "Download now poster"
+msgstr "Pobierz teraz plakat"
+
+msgid "Downloading Aglare..."
+msgstr "Pobieram Aglare..."
+
+msgid "Dusk Gray"
+msgstr "Szarość zmierzchu"
+
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Niebieski"
+
+msgid "Dust Gold"
+msgstr "Pyłowe złoto"
+
+msgid "Dust Haze"
+msgstr "Mgła kurzu"
+
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Fioletowy"
+
+msgid "Dust Slate"
+msgstr "Pyłowy łupek"
+
+msgid "Dusty Red"
+msgstr "Zakurzona czerwień"
+
+msgid "Dusty Teal"
+msgstr "Zakurzony turkusowy"
+
+msgid "ECM Short Format:"
+msgstr "Krótki format ECM:"
+
+msgid "EMC PX"
+msgstr ""
+
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Styl kolorów:"
+
+msgid "Edit"
+msgstr "Redagować"
+
+msgid "Edit Event Name"
+msgstr "Edytuj nazwę wydarzenia"
+
+msgid "Edit Search Query"
+msgstr "Edytuj zapytanie"
+
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Zasłona"
+
+msgid "Enable Display Genre icons:"
+msgstr "Włącz wyświetlanie ikon gatunku:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Włącz zdarzenia informacyjne dotyczące wyświetlania:"
+
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+msgid "Enable Logo:"
+msgstr "Włącz logo:"
+
+msgid "Enable Parental Icons:"
+msgstr "Włącz ikony rodzicielskie:"
+
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+msgid "Enable Rating Star:"
+msgstr "Włącz gwiazdkę oceny:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Włącz lub wyłącz buforowanie podczas pobierania zdarzeń, aby przyspieszyć powtarzające się wyszukiwania."
+
+msgid "Enable or disable the display of backdrops."
+msgstr "Włącz lub wyłącz wyświetlanie tła."
+
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Włącz lub wyłącz wyświetlanie logo kanału/wydarzenia."
+
+msgid "Enable or disable the display of posters."
+msgstr "Włącz lub wyłącz wyświetlanie plakatów."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Włącz wyświetlanie rozszerzonych informacji o wydarzeniu, w tym pełnej obsady, ekipy, szczegółów fabuły i innych metadanych, w widgecie informacyjnym."
+
+msgid "Enter {} color style name"
+msgstr "Wprowadź nazwę stylu koloru {}"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Błąd podczas przetwarzania pliku skórki: {}"
+
+msgid "Error downloading files!"
+msgstr "Błąd podczas pobierania plików!"
+
+msgid "Error loading: {}"
+msgstr "Błąd ładowania: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Błąd {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Błąd: {}"
+
+msgid "Espresso Brown"
+msgstr "Brązowy espresso"
+
+msgid "Event Name (< / >):"
+msgstr "Nazwa wydarzenia (< / >):"
+
+msgid "EventView Style:"
+msgstr "Styl EventView:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_7_Posters_ALL1"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Evergreen"
+msgstr "Zimozielony"
+
+msgid "Exit"
+msgstr "Wyjście"
+
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Eksportuj wartości kolorów Custom1 do /etc/enigma2/aglare jako <nazwa>_custum1_color.json."
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Eksportuj kolory niestandardowe 1 (OK)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Eksportuj niestandardowe 2 kolory (OK)"
+
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Eksportuj nazwane wybory kolorów i przezroczystości Custom2 do pliku /etc/enigma2/aglare jako <nazwa>_custum2_color.json."
+
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Sprawdzanie aktualizacji nie powiodło się: {}"
+
+msgid "FHD (1920x1080)"
+msgstr ""
+
+msgid "File Commander - Addon"
+msgstr "Dowódca plików - dodatek"
+
+msgid "File {} not found or empty"
+msgstr "Nie znaleziono pliku {} lub jest on pusty"
+
+msgid "Fjord Gray"
+msgstr "Szary fiord"
+
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Niebieski"
+
+msgid "Forest Night"
+msgstr "Leśna Noc"
+
+msgid "Gentle Haze"
+msgstr "Delikatna mgła"
+
+msgid "Granite Blue"
+msgstr "Granitowy błękit"
+
+#, fuzzy
+msgid "Graphite"
+msgstr "Biały"
+
+msgid "Graphite Blue"
+msgstr "Grafitowy błękit"
+
+msgid "Green"
+msgstr "Zielony"
+
+#, fuzzy
+msgid "Green2"
+msgstr "Zielony"
+
+msgid "Greta"
+msgstr ""
+
+msgid "Gunmetal"
+msgstr "Brązowy"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Honey Bronze"
+msgstr "Miodowy Brąz"
+
+msgid "Import Custom1 colors"
+msgstr "Importuj kolory niestandardowe1"
+
+msgid "Import Custom2 colors"
+msgstr "Importuj niestandardowe2 kolory"
+
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Sprawdzanie aktualizacji nie powiodło się: {}"
+
+msgid "Import key {0} from {1}?"
+msgstr "Zaimportować klucz {0} z {1}?"
+
+msgid "Imported {} color style: {}"
+msgstr "Zaimportowany styl koloru {}: {}"
+
+msgid "Indigo Plum"
+msgstr "Indygo Śliwka"
+
+msgid "Info..."
+msgstr "Informacje..."
+
+msgid "InfoBar Date:"
+msgstr "Data paska informacyjnego:"
+
+msgid "InfoBar ECM:"
+msgstr "Pasek informacyjny ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Styl paska informacyjnego:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Pogoda:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar lower color."
+msgstr "Dolny kolor paska informacyjnego."
+
+msgid "Infobar upper color."
+msgstr "Górny kolor paska informacyjnego."
+
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Informacja"
+
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Informacja"
+
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Informacja"
+
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Informacja"
+
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Informacja"
+
+#, fuzzy
+msgid "Infobar_MSNWeather"
+msgstr "Informacja"
+
+msgid "Infobar_NO_Date"
+msgstr "Pasek informacyjny_NO_Data"
+
+msgid "Infobar_NO_Weather"
+msgstr "Pasek informacyjny_NO_Pogoda"
+
+#, fuzzy
+msgid "Infobar_OAWeather"
+msgstr "Informacja"
+
+msgid "Ink Steel"
+msgstr "Atramentowa stal"
+
+msgid "Ins Line"
+msgstr "Linia Ins"
+
+msgid "Installing updates..."
+msgstr "Instaluję aktualizacje..."
+
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Nieprawidłowa wartość koloru. Użyj #RRGGBB lub #AARRGGBB, na przykład ff0000 lub #80ff0000"
+
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Nieprawidłowa wartość koloru. Użyj dokładnie 6 cyfr szesnastkowych, na przykład ff0000"
+
+msgid "Invalid preset name."
+msgstr "Nieprawidłowa nazwa ustawienia wstępnego."
+
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Niebieski"
+
+msgid "Iron Mist"
+msgstr "Żelazna Mgła"
+
+msgid "JSON Write Error:"
+msgstr "Błąd zapisu JSON:"
+
+msgid "Jade Smoke"
+msgstr "Jadeitowy dym"
+
+msgid "Key empty"
+msgstr "Klucz pusty"
+
+msgid "Key {} successfully loaded!"
+msgstr "Klucz {} pomyślnie załadowany!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtboldRegularny"
+
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+msgid "Lavender Smoke"
+msgstr "Lawendowy Dym"
+
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Niebieski"
+
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Limonkowy"
+
+msgid "LightGray"
+msgstr "Jasnoszary"
+
+msgid "LimeGreen"
+msgstr "Limonkowy"
+
+msgid "List background color."
+msgstr "Kolor tła listy."
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Załaduj z /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Kompilacja lokalna ({}) jest nowsza niż kompilacja serwerowa ({})."
+
+msgid "Location code"
+msgstr "Kod lokalizacji"
+
+msgid "Lucida"
+msgstr ""
+
+msgid "MENU: Settings"
+msgstr "MENU: Ustawienia"
+
+msgid "MSN location search result"
+msgstr "Wynik wyszukiwania lokalizacji MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Marine Gray"
+msgstr "Morski szary"
+
+msgid "Medium Gray"
+msgstr "Średni szary"
+
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+msgid "Menu selector middle color."
+msgstr "Środkowy kolor selektora menu."
+
+msgid "Menu selector upper and lower color."
+msgstr "Górny i dolny kolor selektora menu."
+
+msgid "Midnight Ink"
+msgstr "Atrament o północy"
+
+msgid "Midnight Navy"
+msgstr "Marynarka Północy"
+
+msgid "Mild Steel"
+msgstr "Łagodna stal"
+
+msgid "Mint"
+msgstr "Mennica"
+
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Niebieski"
+
+msgid "Mix1"
+msgstr "Mieszanka 1"
+
+#, fuzzy
+msgid "Moss Green"
+msgstr "Zielony"
+
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Brązowy"
+
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Karmazynowy"
+
+msgid "Muted Denim"
+msgstr "Stonowany dżins"
+
+msgid "Muted Emerald"
+msgstr "Wyciszony szmaragd"
+
+msgid "Muted Fog"
+msgstr "Stłumiona mgła"
+
+msgid "Muted Gold"
+msgstr "Stonowane złoto"
+
+msgid "Muted Graphite"
+msgstr "Stonowany grafit"
+
+#, fuzzy
+msgid "Muted Green"
+msgstr "Zielony"
+
+msgid "Muted Haze"
+msgstr "Wyciszona mgła"
+
+msgid "Muted Indigo Gray"
+msgstr "Stonowany szary indygo"
+
+msgid "Muted Navy"
+msgstr "Wyciszona marynarka wojenna"
+
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Fioletowy"
+
+msgid "Muted Purple Gray"
+msgstr "Stonowany fioletowo-szary"
+
+msgid "Muted Rose"
+msgstr "Stłumiona róża"
+
+msgid "Muted Saffron"
+msgstr "Wyciszony szafran"
+
+msgid "Muted Slate"
+msgstr "Wyciszony łupek"
+
+msgid "Muted Storm"
+msgstr "Wyciszona burza"
+
+msgid "Muted Violet"
+msgstr "Stonowany fiolet"
+
+msgid "Navy Slate"
+msgstr "Łupek Marynarki Wojennej"
+
+msgid "Near Black Blue"
+msgstr "Blisko Czarnego Błękitu"
+
+msgid "Neutral Gray"
+msgstr "Neutralny szary"
+
+#, fuzzy
+msgid "Night Navy"
+msgstr "Jasnoszary"
+
+msgid "No active providers enabled"
+msgstr "Brak włączonych aktywnych dostawców"
+
+msgid "No description available for this option."
+msgstr "Brak opisu dla tej opcji."
+
+msgid "No saved {} color style available to import."
+msgstr "Brak zapisanego stylu kolorów {} do zaimportowania."
+
+msgid "No saved {} color styles"
+msgstr "Brak zapisanych stylów kolorów {}"
+
+msgid "Nord Blue Gray"
+msgstr "Nord-niebieski szary"
+
+msgid "Nord Gray"
+msgstr "Nord Grey"
+
+msgid "OFF"
+msgstr "WYŁĄCZONY"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Tylko OMDB"
+
+#, fuzzy
+msgid "ON"
+msgstr "LEW"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Wsparcie skórek E2iplayer:"
+
+msgid "ON/OFF ECM in infobar style."
+msgstr "WŁ./WYŁ. ECM w stylu paska informacyjnego."
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr "WŁ./WYŁ. Skórki wsparcia pomocniczego."
+
+msgid "Obsidian Blue"
+msgstr "Obsydianowy błękit"
+
+msgid "Ocean Mist"
+msgstr "Mgła oceaniczna"
+
+msgid "Ocean Steel"
+msgstr "Stal oceaniczna"
+
+msgid "Off"
+msgstr "Wyłączony"
+
+msgid "Old Gold"
+msgstr "Stare złoto"
+
+msgid "Orange"
+msgstr "Pomarańczowy"
+
+msgid "Original Name (Native)"
+msgstr "Oryginalna nazwa (natywna)"
+
+msgid "Oxblood"
+msgstr ""
+
+msgid "Pale Slate"
+msgstr "Blady łupek"
+
+msgid "Personal API key for {}"
+msgstr "Osobisty klucz API dla {}"
+
+#, fuzzy
+msgid "Petrol Blue"
+msgstr "Stalowy Niebieski"
+
+msgid "Pine Night"
+msgstr "Sosnowa Noc"
+
+msgid "Pink"
+msgstr "Różowy"
+
+msgid "Please enter a valid city name."
+msgstr "Proszę wprowadzić poprawną nazwę miasta."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Proszę wprowadzić prawidłowy kod lokalizacji dla miasta."
+
+msgid "Plum Smoke"
+msgstr "Śliwkowy dym"
+
+msgid "Poster download error: {}"
+msgstr "Błąd pobierania plakatu: {}"
+
+msgid "Progress bar background color."
+msgstr "Kolor tła paska postępu."
+
+msgid "Purple"
+msgstr "Fioletowy"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Naprawdę usunąć ten wpis WeatherPlugin?"
+
+msgid "Red"
+msgstr "Czerwony"
+
+msgid "Red Night"
+msgstr "Czerwona Noc"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Usuń wszystko png (plakat - tło) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Zrestartować GUI teraz?"
+
+msgid "Rosewood"
+msgstr "Drzewo różane"
+
+msgid "Rounded icon background lower color."
+msgstr "Zaokrąglony dolny kolor tła ikony."
+
+msgid "Rounded icon background upper color."
+msgstr "Zaokrąglony górny kolor tła ikony."
+
+msgid "Save"
+msgstr "Ratować"
+
+msgid "Save Selected"
+msgstr "Zapisz wybrane"
+
+msgid "Screen background lower color."
+msgstr "Dolny kolor tła ekranu."
+
+msgid "Screen background middle color."
+msgstr "Środkowy kolor tła ekranu."
+
+msgid "Screen background upper color."
+msgstr "Kolor górnego tła ekranu."
+
+msgid "Screen icon background left color."
+msgstr "Kolor tła ikony ekranu po lewej stronie."
+
+msgid "Screen icon background right color."
+msgstr "Prawy kolor tła ikony ekranu."
+
+msgid "Sea Ash"
+msgstr "Popiół morski"
+
+msgid "Sea Slate"
+msgstr "Łupek morski"
+
+msgid "Search Code"
+msgstr "Szukaj kodu"
+
+#, fuzzy
+msgid "Search Method"
+msgstr "Szukaj kodu"
+
+#, fuzzy
+msgid "Search Query:"
+msgstr "Szukaj kodu"
+
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Szukaj kodu"
+
+msgid "Second Infobar background color."
+msgstr "Drugi kolor tła paska informacyjnego."
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Drugi pasek informacyjny_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Drugi pasek informacyjny_NO_Weather"
+
+#, fuzzy
+msgid "Second Infobar_OAWeather"
+msgstr "Informacja"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Drugi pasek informacyjny Posterx:"
+
+msgid "SecondInfobar Style:"
+msgstr "Drugi styl paska informacyjnego:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Drugi Infobar Pogoda:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Drugie wydarzenie Infobar Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Światło interfejsu użytkownika Segoe"
+
+msgid "Select Backup Folder"
+msgstr "Wybierz Folder kopii zapasowej"
+
+msgid "Select EMC style."
+msgstr "Wybierz styl EMC."
+
+#, fuzzy
+msgid "Select Folder"
+msgstr "Wybierz swoją czcionkę:"
+
+msgid "Select Your Font:"
+msgstr "Wybierz swoją czcionkę:"
+
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Wybierz zapisany styl kolorów JSON Custom1 z pliku /etc/enigma2/aglare, a następnie naciśnij przycisk OK, aby go zaimportować."
+
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Wybierz zapisany styl kolorów Custom2 JSON z /etc/enigma2/aglare, a następnie naciśnij OK, aby go zaimportować."
+
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Opis kanału Kolor:"
+
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Kolor pierwszego planu kanału:"
+
+msgid "Select channel list scrollbar foreground color."
+msgstr "Wybierz kolor pierwszego planu paska przewijania listy kanałów."
+
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Wybrany kanał Opis Kolor:"
+
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Wybrany kanał Kolor pierwszego planu:"
+
+msgid "Select channel selection PIG screen style."
+msgstr "Wybierz wybór kanału w stylu ekranu PIG."
+
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Styl wyboru kanału:"
+
+msgid "Select event view screen style."
+msgstr "Wybierz styl ekranu widoku zdarzeń."
+
+#, fuzzy
+msgid "Select font style."
+msgstr "Styl wyboru kanału:"
+
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Wybierz styl paska informacyjnego. Style5 wymusza wyłączenie ECM i umożliwia jedynie wyłączenie/CD dla PosterX i Xtraevent. Style6 wymusza WYŁĄCZENIE dla ECM, PosterX i Xtraevent."
+
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Wybierz główny kolor skóry. Niestandardowe = zapisz wartość szesnastkową RGB i procent przezroczystości. Niestandardowe2 = wybierz predefiniowany kolor i przezroczystość."
+
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 plakat"
+
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Drugi styl paska informacyjnego:"
+
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Wybierz rozdzielczość skóry. Wymaga ponownego uruchomienia GUI."
+
+msgid "Select transparency for odem{}."
+msgstr "Wybierz przezroczystość dla odem{}."
+
+msgid "Select volume style."
+msgstr "Wybierz styl głośności."
+
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Wybierz, które pola ECM będą wyświetlane, gdy skórka używa krótkiego MYEMUPARA."
+
+msgid "Select xtraevent."
+msgstr "Wybierz xtraevent."
+
+msgid "Select {} color style to import"
+msgstr "Wybierz styl koloru {} do zaimportowania"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Ustaw czas - minuta na pobranie tła"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Ustaw czas - minuta na pobranie plakatu"
+
+msgid "Settings Apikey Server"
+msgstr "Ustawienia serwera Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Skonfiguruj informacje o skórze Aglare"
+
+msgid "Shadow Blue"
+msgstr "Cień Niebieski"
+
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Pokaż ikony reprezentujące gatunek każdego wydarzenia (np. akcja, komedia, dramat)"
+
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Wyświetlaj ikony wskazówek dla rodziców podczas wydarzeń, aby wskazać ocenę treści i dostosowanie do wieku."
+
+msgid "Show poster from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+msgid "Shows date on infobar."
+msgstr "Pokazuje datę na pasku informacyjnym."
+
+msgid "Shows weather on infobar."
+msgstr "Pokazuje pogodę na pasku informacyjnym."
+
+msgid "Shows weather on second infobar."
+msgstr "Pokazuje pogodę na drugim pasku informacyjnym."
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Silver Haze"
+msgstr "Srebrna Mgła"
+
+msgid "Silver Slate"
+msgstr "Srebrny Łupek"
+
+msgid "Skin Resolution:"
+msgstr "Rozdzielczość skóry:"
+
+msgid "Skin Style:"
+msgstr "Styl skóry:"
+
+msgid "Slate Carbon"
+msgstr "Łupek węglowy"
+
+msgid "Slate Dust"
+msgstr "Łupkowy pył"
+
+msgid "Slate Fog"
+msgstr "Łupkowa mgła"
+
+msgid "Slate Haze"
+msgstr "Łupkowa mgła"
+
+msgid "Slate Mist"
+msgstr "Łupkowa mgła"
+
+msgid "Slate Night"
+msgstr "Łupkowa noc"
+
+msgid "Slate Ocean"
+msgstr "Łupkowy Ocean"
+
+msgid "Smoke Slate"
+msgstr "Łupek dymny"
+
+msgid "Smoky Blue"
+msgstr "Dymny błękit"
+
+msgid "Smoky Steel"
+msgstr "Dymiąca stal"
+
+msgid "SnowWhite"
+msgstr "Śnieżka"
+
+#, fuzzy
+msgid "Soft Black"
+msgstr "Czarny"
+
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Brązowy"
+
+#, fuzzy
+msgid "Soft Green"
+msgstr "Zielony"
+
+msgid "Soft Haze"
+msgstr "Miękka mgła"
+
+msgid "Soft Indigo"
+msgstr "Miękki indygo"
+
+msgid "Soft Lavender"
+msgstr "Miękka lawenda"
+
+msgid "Soft Mustard"
+msgstr "Miękka musztarda"
+
+msgid "Soft Red"
+msgstr "Miękki czerwony"
+
+msgid "Soft Steel"
+msgstr "Miękka stal"
+
+#, fuzzy
+msgid "Soft White"
+msgstr "Śnieżka"
+
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Źródło + Caid + Czytnik + Protokół + Serwer + Port + Czas ECM"
+
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Źródło + Caid + Czytelnik + Czas ECM"
+
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Źródło + Prow. + Caid + Czas ECM"
+
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Źródło + Prov + Caid + Protokół + Serwer + Port + Czas ECM"
+
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Źródło + Prov + Caid + Serwer + Port + Czas ECM"
+
+msgid "Standard Name (Translated)"
+msgstr "Nazwa standardowa (przetłumaczona)"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Natychmiast rozpocznij pobieranie tła"
+
+msgid "Start downloading poster immediately"
+msgstr "Natychmiast rozpocznij pobieranie plakatu"
+
+msgid "Steel Fog"
+msgstr "Stalowa mgła"
+
+msgid "Steel Gray"
+msgstr "Stalowy szary"
+
+msgid "Steel Mist"
+msgstr "Stalowa mgła"
+
+msgid "SteelBlue"
+msgstr "Stalowy Niebieski"
+
+#, fuzzy
+msgid "Stone Blue"
+msgstr "Stalowy Niebieski"
+
+msgid "Stone Gray"
+msgstr "Kamienny szary"
+
+#, fuzzy
+msgid "Storm Blue"
+msgstr "Stalowy Niebieski"
+
+msgid "Storm Fog"
+msgstr "Burzowa mgła"
+
+msgid "Storm Gray"
+msgstr "Burzowa Szarość"
+
+msgid "Storm Haze"
+msgstr "Burzowa Mgła"
+
+msgid "Storm Mist"
+msgstr "Burzowa Mgła"
+
+msgid "Style2"
+msgstr "Styl2"
+
+msgid "Style3"
+msgstr "Styl 3"
+
+msgid "Style4"
+msgstr "Styl 4"
+
+#, fuzzy
+msgid "Style5 CD"
+msgstr "Styl2"
+
+#, fuzzy
+msgid "Style6"
+msgstr "Styl2"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Wsparcie skórek E2iplayer:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Wsparcie skórek E2iplayer:"
+
+msgid "System"
+msgstr ""
+
+msgid "TMDB Only"
+msgstr "Tylko TMDB"
+
+msgid "Tailwind Gray"
+msgstr "Szary wiatr tylny"
+
+msgid "Teal"
+msgstr "Cyraneczka"
+
+msgid "Teal Smoke"
+msgstr "Turkusowy dym"
+
+msgid "The file %s is empty."
+msgstr "Plik %s jest pusty."
+
+msgid "The file %s was not found."
+msgstr "Nie znaleziono pliku %s."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ta operacja umożliwia wyświetlenie gwiazdek ocen dla wydarzeń w oparciu o wybrane źródło ocen."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ta operacja usuwa wszystkie pliki PNG z urządzenia folderu (tło plakatu)"
+
+msgid "Title Preference"
+msgstr "Preferencje dotyczące tytułu"
+
+msgid "Tomato"
+msgstr "Pomidor"
+
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Procent przejrzystości dla odem{}. 0 = WYŁ., 100 = całkowicie przezroczysty."
+
+msgid "Twilight Blue"
+msgstr "Błękit Zmierzchu"
+
+msgid "Update URL not initialised – open the plugin once from the Plugins menu first."
+msgstr "Aktualizuj adres URL niezainicjowany – najpierw otwórz wtyczkę raz z menu Wtyczki."
+
+msgid "Update check failed: {}"
+msgstr "Sprawdzanie aktualizacji nie powiodło się: {}"
+
+msgid "Update package not found!"
+msgstr "Nie znaleziono pakietu aktualizacji!"
+
+msgid "Violet Night"
+msgstr "Fioletowa noc"
+
+msgid "VolumeBar Style:"
+msgstr "Styl paska głośności:"
+
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+msgid "Walnut"
+msgstr "Orzech włoski"
+
+msgid "Warm Brass"
+msgstr "Ciepły mosiądz"
+
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Brązowy"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Edytuj wpis"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Lista wpisów"
+
+msgid "White"
+msgstr "Biały"
+
+msgid "YellowGreen"
+msgstr "ŻółtyZielony"
+
+msgid "You already have the latest version ({})."
+msgstr "Masz już najnowszą wersję ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Aby móc wyszukać kod lokalizacji, należy wprowadzić prawidłową nazwę miasta."
+
+msgid "imperial system"
+msgstr "system imperialny"
+
+msgid "metric system"
+msgstr "system metryczny"
+
+msgid "odem{} color"
+msgstr "odem{} kolor"
+
+msgid "odem{} transparency"
+msgstr "odem{} przezroczystość"
+
+msgid "odem{} transparency %"
+msgstr "odem{} przezroczystość%"
+
+msgid "play/show Files"
+msgstr "odtwarzaj/pokaż pliki"
+
+msgid "volume2"
+msgstr "tom2"
+
+msgid "window title foreground."
+msgstr "tytuł okna na pierwszym planie."
+
+msgid "{} color style exported to {}"
+msgstr "{} styl kolorów wyeksportowany do {}"
+
+msgid "{} preset data was not found in this file."
+msgstr "W tym pliku nie znaleziono gotowych danych {}."

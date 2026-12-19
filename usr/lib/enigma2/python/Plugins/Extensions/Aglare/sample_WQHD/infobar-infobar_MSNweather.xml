@@ -1,0 +1,13 @@
+
+<!--  weather  -->
+  <eLabel backgroundColor="igsdt,igsd,horizontal" cornerRadius="80" position="2121,233" size="720,160" />
+  <widget render="MSNWeatherPixmap" position="2133,247" size="133,133" source="session.MSNWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="MSNWeather">weathericon,current,/usr/share/enigma2/Aglare-WQHD/weather_icons/,png</convert>
+  </widget>
+  <widget backgroundColor="background" font="Regular; 35" foregroundColor="white" halign="center" position="2276,240" render="Label" size="287,93" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="MSNWeather">temperature_text,current</convert>
+  </widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 53" foregroundColor="yellow" render="Label" position="2276,325" size="287,65" source="session.MSNWeather" transparent="1" zPosition="8" halign="center" valign="top">
+    <convert type="MSNWeather">temperature_current</convert>
+  </widget>
+</screen>

@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n==2 ? 1 : 2;\n"
+
+msgid "%s key imported!"
+msgstr "%s eochair iompórtáilte!"
+
+msgid "1 poster"
+msgstr "1 phóstaer"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Gníomhachtaigh/Díghníomhachtaigh ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Gníomhachtaigh/Díghníomhachtaigh GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Gníomhachtaigh/Díghníomhachtaigh IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Gníomhachtaigh/Díghníomhachtaigh MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Gníomhachtaigh/Díghníomhachtaigh PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Gníomhachtaigh/Díghníomhachtaigh {}"
+
+msgid "Add"
+msgstr "Cuir"
+
+msgid "All png are removed from folder!"
+msgstr "Baintear gach png den fhillteán!"
+
+msgid "Automatic"
+msgstr "Uathoibríoch"
+
+msgid "Automatic download of backdrop"
+msgstr "Íoslódáil an cúlra uathoibríoch"
+
+msgid "Automatic download of poster"
+msgstr "Íoslódáil póstaeir go huathoibríoch"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Faigh cúlra go huathoibríoch do na himeachtaí is fearr leat bunaithe ar EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Faigh póstaeir go huathoibríoch do na himeachtaí is fearr leat bunaithe ar EPG"
+
+msgid "Back"
+msgstr "Ar ais"
+
+msgid "Backdrop"
+msgstr "Cúlra"
+
+msgid "Backdrop download error: {}"
+msgstr "Earráid íoslódála sa chúlra: {}"
+
+msgid "BebasNeue"
+msgstr "Neo saor in aisce"
+
+msgid "Black"
+msgstr "Dubh"
+
+msgid "Blue"
+msgstr "Gorm"
+
+msgid "Brown"
+msgstr "Donn"
+
+msgid "Cancel"
+msgstr "Cealaigh"
+
+msgid "Channel Description Color:"
+msgstr "Dath Cur Síos Cainéal:"
+
+msgid "Channel Foreground Color:"
+msgstr "Dath Tulra Cainéal:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Dath Cur Síos Roghnaithe Cainéal:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Dath Tulra Roghnaithe Cainéal:"
+
+msgid "ChannelSelection Style:"
+msgstr "Stíl Roghnúcháin Cainéal:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Rogha Cainéal_1_Póstaer_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "Rogha Cainéal_1_Póstaer_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "Rogha Cainéal_4_Póstaeir_EX"
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "Rogha Cainéal_4_Póstaeir_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "ChannelSelection_6_Póstaeir_EX"
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "Rogha Cainéal_6_Póstaeir_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "ChannelRoghnú_BackDrop_H_PX"
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_Póstaeir"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "ChannelSelection_NO_Póstaeir_NO_Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "Rogha cainéal_mór_mini_tv"
+
+msgid "City"
+msgstr "Cathair"
+
+msgid "Color Style:"
+msgstr "Stíl Datha:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Cumraigh an t-am moille (i nóiméid) sula dtosaíonn tú ar an íoslódáil uathoibríoch póstaer"
+
+msgid "Crimson"
+msgstr "Corcrach"
+
+msgid "Customization tool for %s Skin"
+msgstr "Uirlis shaincheaptha do %s Craiceann"
+
+msgid "Dark Green"
+msgstr "Glas Dorcha"
+
+msgid "Default"
+msgstr "Réamhshocrú"
+
+msgid "Del Line"
+msgstr "Del Líne"
+
+msgid "Delete"
+msgstr "Scrios"
+
+msgid "Download error: {}"
+msgstr "Earráid íoslódála: {}"
+
+msgid "Download in progress"
+msgstr "Íosluchtaigh ag dul ar aghaidh"
+
+msgid "Download now backdrop"
+msgstr "Íosluchtaigh cúlra anois"
+
+msgid "Download now poster"
+msgstr "Íoslódáil póstaeir anois"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare á íoslódáil..."
+
+msgid "Edit"
+msgstr "Cuir in eagar"
+
+msgid "Enable Display Genre icons:"
+msgstr "Cumasaigh deilbhíní Seánra Taispeána:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Cumasaigh Imeachtaí Taispeána:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Cumasaigh Póstaer XMC Display:"
+
+msgid "Enable Parental Icons:"
+msgstr "Cumasaigh Deilbhíní Tuismitheora:"
+
+msgid "Enable Rating Star:"
+msgstr "Cumasaigh Réalta Rátála:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Cumasaigh nó díchumasaigh taisceadh le linn íoslódála imeachtaí chun cuardach a dhéanamh arís agus arís eile a bhrostú."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Cumasaigh taispeáint na faisnéise teagmhais leathnaithe, lena n-áirítear teilgthe iomlán, criú, sonraí ceapa, agus meiteashonraí eile, sa ghiuirléid faisnéise."
+
+msgid "Error downloading files!"
+msgstr "Earráid agus comhaid á n-íoslódáil!"
+
+msgid "Error loading: {}"
+msgstr "Earráid agus é á lódáil: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Earráid {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Earráid: {}"
+
+msgid "EventView Style:"
+msgstr "Stíl EventView:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Póstaeir"
+
+msgid "EventView_NO_Posters"
+msgstr "EventView_NO_Póstaeir"
+
+msgid "Exit"
+msgstr "Scoir"
+
+msgid "File Commander - Addon"
+msgstr "Ceannasaí Comhad - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Comhad {} gan aimsiú nó folamh"
+
+msgid "Green"
+msgstr "Glas"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr "Láimh GotD"
+
+msgid "Import key {0} from {1}?"
+msgstr "An bhfuil fonn ort eochair {0} a iompórtáil ó {1}?"
+
+msgid "Info..."
+msgstr "Eolas..."
+
+msgid "InfoBar Date:"
+msgstr "InfoBar Dáta:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Stíl InfoBar:"
+
+msgid "InfoBar Weather:"
+msgstr "Aimsir InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Barra Faisnéise_Dáta"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "Infobar_NO_Dáta"
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobar_NO_Aimsire"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "Líne Ins"
+
+msgid "Installing updates..."
+msgstr "Nuashonruithe á suiteáil..."
+
+msgid "Key empty"
+msgstr "Eochair folamh"
+
+msgid "Key {} successfully loaded!"
+msgstr "D'éirigh le luchtú an eochair {}!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtboldRialacha"
+
+msgid "LightGray"
+msgstr "Liath"
+
+msgid "LimeGreen"
+msgstr "Glas Aoil"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Luchtaigh ó /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Tá tógáil áitiúil ({}) níos nuaí ná tógáil freastalaí ({})."
+
+msgid "Location code"
+msgstr "Cód suímh"
+
+msgid "MSN location search result"
+msgstr "Toradh cuardaigh suímh MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr "Mageanta"
+
+msgid "Mint"
+msgstr "miontas"
+
+msgid "No active providers enabled"
+msgstr "Níl aon soláthraí gníomhach cumasaithe"
+
+msgid "OFF"
+msgstr "AS"
+
+msgid "OK"
+msgstr "ceart go leor"
+
+msgid "OMDB Only"
+msgstr "OMDB amháin"
+
+msgid "ON"
+msgstr "AR AGHAIDH"
+
+msgid "Off"
+msgstr "as"
+
+msgid "Orange"
+msgstr "Oráiste"
+
+msgid "Personal API key for {}"
+msgstr "Eochair phearsanta API le haghaidh {}"
+
+msgid "Pink"
+msgstr "Bándearg"
+
+msgid "Please enter a valid city name."
+msgstr "Cuir isteach ainm cathrach bailí."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Cuir isteach cód suímh bailí don chathair."
+
+msgid "Poster download error: {}"
+msgstr "Earráid íoslódála póstaer: {}"
+
+msgid "Purple"
+msgstr "Corcra"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "An bhfuil fonn ort an Iontráil WeatherPlugin seo a scriosadh?"
+
+msgid "Red"
+msgstr "Dearg"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Bain gach png (póstaer - cúlra) (ceart go leor)"
+
+msgid "Restart GUI now?"
+msgstr "Atosaigh GUI anois?"
+
+msgid "Save"
+msgstr "Sábháil"
+
+msgid "Search Code"
+msgstr "Cód Cuardach"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Dara Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Dara Infobar_NO_Aimsire"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Dara Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Stíl SecondInfobar:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Aimsir:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Solas Chomhéadain Segoe"
+
+msgid "Select Your Font:"
+msgstr "Roghnaigh Do Chló:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Socraigh ár n-Am - nóiméad le haghaidh Cúlra íoslódáil"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Socraigh ár n-Am - nóiméad le haghaidh Póstaer a íoslódáil"
+
+msgid "Settings Apikey Server"
+msgstr "Socruithe Freastalaí Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Socrú Aglare Skin Info"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Taispeáin deilbhíní a léiríonn seánra gach imeachta (m.sh., aicsean, greann, drámaíocht)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Taispeáin deilbhíní treorach do thuismitheoirí ar imeachtaí chun rátáil ábhair agus oiriúnacht aoise a léiriú."
+
+msgid "Show poster from movie in local folder"
+msgstr "Taispeáin póstaer ón scannán san fhillteán áitiúil"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Stíl Craicinn:"
+
+msgid "SnowWhite"
+msgstr "Sneachta Bán"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Tosaigh a íoslódáil láithreach cúlra"
+
+msgid "Start downloading poster immediately"
+msgstr "Tosaigh a íoslódáil póstaer láithreach"
+
+msgid "SteelBlue"
+msgstr "Cruachghorm"
+
+msgid "Style2"
+msgstr "Stíl2"
+
+msgid "Style3"
+msgstr "Stíl3"
+
+msgid "Style4"
+msgstr "Stíl4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Tacaigh le E2iplayer Skins:"
+
+msgid "System"
+msgstr "Córas"
+
+msgid "TMDB Only"
+msgstr "TMDB amháin"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Tá an comhad %s folamh."
+
+msgid "The file %s was not found."
+msgstr "Níor aimsíodh an comhad %s."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Cumasaíonn an oibríocht seo réaltaí rátála a thaispeáint le haghaidh imeachtaí, bunaithe ar an bhfoinse rátála roghnaithe."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Bain an oibríocht seo gach png den ghléas fillteáin (Cúl-Póstaer)"
+
+msgid "Tomato"
+msgstr "Trátaí"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Níor cuireadh tús leis an URL nuashonraithe oscail an breiseán uair amháin ón roghchlár Breiseáin ar dtús."
+
+msgid "Update check failed: {}"
+msgstr "Theip ar an tseiceáil nuashonraithe: {}"
+
+msgid "Update package not found!"
+msgstr "Pacáiste nuashonraithe gan aimsiú!"
+
+msgid "VolumeBar Style:"
+msgstr "Stíl Bharra Toirte:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Cuir Iontráil in Eagar"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Liosta Iontrálacha"
+
+msgid "White"
+msgstr "Bán"
+
+msgid "YellowGreen"
+msgstr "Glas Buí"
+
+msgid "You already have the latest version ({})."
+msgstr "Tá an leagan is déanaí ({}) agat cheana féin."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Ní mór duit ainm cathrach bailí a chur isteach sular féidir leat an cód suímh a chuardach."
+
+msgid "imperial system"
+msgstr "córas impiriúil"
+
+msgid "metric system"
+msgstr "córas méadrach"
+
+msgid "play/show Files"
+msgstr "Seinn / Taispeáin Comhaid"
+
+msgid "volume2"
+msgstr "toirt2"

@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:27+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Spanish <es@tp.org.es>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s key imported!"
+msgstr "¡%s clave importada!"
+
+msgid "1 poster"
+msgstr "1 cartel"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Activar/Desactivar ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Activar/Desactivar GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Activar/Desactivar IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Activar/Desactivar MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Activar/Desactivar PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Activar/Desactivar {}"
+
+msgid "Add"
+msgstr "Agregar"
+
+msgid "All png are removed from folder!"
+msgstr "¡Todos los png se eliminan de la carpeta!"
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Automatic download of backdrop"
+msgstr "Descarga automática de fondo"
+
+msgid "Automatic download of poster"
+msgstr "Descarga automática del cartel."
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Recupera automáticamente el telón de fondo de tus eventos favoritos según la EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Recuperar automáticamente carteles de eventos favoritos según EPG"
+
+msgid "Back"
+msgstr "Atrás"
+
+msgid "Backdrop"
+msgstr "Fondo"
+
+msgid "Backdrop download error: {}"
+msgstr "Error de descarga de fondo: {}"
+
+msgid "BebasNeue"
+msgstr "GratisNeue"
+
+msgid "Black"
+msgstr "Negro"
+
+msgid "Blue"
+msgstr "Azul"
+
+msgid "Brown"
+msgstr "Marrón"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Channel Description Color:"
+msgstr "Color de descripción del canal:"
+
+msgid "Channel Foreground Color:"
+msgstr "Color de primer plano del canal:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Canal seleccionado Descripción Color:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Color de primer plano del canal seleccionado:"
+
+msgid "ChannelSelection Style:"
+msgstr "Estilo de selección de canal:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Selección de canal_1_Poster_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "Selección de canales_big_mini_tv"
+
+msgid "City"
+msgstr "Ciudad"
+
+msgid "Color Style:"
+msgstr "Estilo de color:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Configurar el tiempo de retraso (en minutos) antes de iniciar la descarga automática del cartel"
+
+msgid "Crimson"
+msgstr "Carmesí"
+
+msgid "Customization tool for %s Skin"
+msgstr "Herramienta de personalización para %s Skin"
+
+msgid "Dark Green"
+msgstr "verde oscuro"
+
+msgid "Default"
+msgstr "Por defecto"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Borrar"
+
+msgid "Download error: {}"
+msgstr "Error de descarga: {}"
+
+msgid "Download in progress"
+msgstr "Descarga en progreso"
+
+msgid "Download now backdrop"
+msgstr "Descargar ahora telón de fondo"
+
+msgid "Download now poster"
+msgstr "Descargar ahora cartel"
+
+msgid "Downloading Aglare..."
+msgstr "Descargando Aglare..."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Enable Display Genre icons:"
+msgstr "Habilitar iconos de género de visualización:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Habilitar Mostrar eventos de información:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Habilitar Mostrar póster XMC:"
+
+msgid "Enable Parental Icons:"
+msgstr "Habilitar iconos parentales:"
+
+msgid "Enable Rating Star:"
+msgstr "Habilitar estrella de calificación:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Habilite o deshabilite el almacenamiento en caché durante la descarga de eventos para acelerar las búsquedas repetidas."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Habilite la visualización de información ampliada del evento, incluido el reparto completo, el equipo, los detalles de la trama y otros metadatos, en el widget de información."
+
+msgid "Error downloading files!"
+msgstr "¡Error al descargar archivos!"
+
+msgid "Error loading: {}"
+msgstr "Error al cargar: {}"
+
+msgid "Error {0}: {1}"
+msgstr ""
+
+msgid "Error: {}"
+msgstr ""
+
+msgid "EventView Style:"
+msgstr "Estilo de vista de eventos:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Salida"
+
+msgid "File Commander - Addon"
+msgstr "Comandante de archivos - Complemento"
+
+msgid "File {} not found or empty"
+msgstr "Archivo {} no encontrado o vacío"
+
+msgid "Green"
+msgstr "Verde"
+
+msgid "Greta"
+msgstr "greta"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "¿Importar la clave {0} de {1}?"
+
+msgid "Info..."
+msgstr "Información..."
+
+msgid "InfoBar Date:"
+msgstr "Fecha de la barra de información:"
+
+msgid "InfoBar ECM:"
+msgstr "Barra de información ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr "Póster de la barra de informaciónX:"
+
+msgid "InfoBar Style:"
+msgstr "Estilo de la barra de información:"
+
+msgid "InfoBar Weather:"
+msgstr "Tiempo en la barra de información:"
+
+msgid "InfoBar Xtraevent:"
+msgstr "Evento Xtra de la barra de información:"
+
+msgid "Infobar_Date"
+msgstr "barra de información_fecha"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNTiempo"
+
+msgid "Infobar_NO_Date"
+msgstr "Barra de información_NO_Fecha"
+
+msgid "Infobar_NO_Weather"
+msgstr "Barra de información_NO_Tiempo"
+
+msgid "Infobar_OAWeather"
+msgstr "Infobar_OATiempo"
+
+msgid "Ins Line"
+msgstr "Línea interna"
+
+msgid "Installing updates..."
+msgstr "Instalando actualizaciones..."
+
+msgid "Key empty"
+msgstr "llave vacía"
+
+msgid "Key {} successfully loaded!"
+msgstr "¡La clave {} se cargó correctamente!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Gris claro"
+
+msgid "LimeGreen"
+msgstr "verde lima"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Cargar desde /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "La compilación local ({}) es más nueva que la compilación del servidor ({})."
+
+msgid "Location code"
+msgstr "Código de ubicación"
+
+msgid "MSN location search result"
+msgstr "Resultado de búsqueda de ubicación de MSN"
+
+msgid "MV Boli"
+msgstr "MV Bolí"
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Menta"
+
+msgid "No active providers enabled"
+msgstr "No hay proveedores activos habilitados"
+
+msgid "OFF"
+msgstr "APAGADO"
+
+msgid "OK"
+msgstr "DE ACUERDO"
+
+msgid "OMDB Only"
+msgstr "Sólo OMDB"
+
+msgid "ON"
+msgstr "EN"
+
+msgid "Off"
+msgstr "Apagado"
+
+msgid "Orange"
+msgstr "Naranja"
+
+msgid "Personal API key for {}"
+msgstr "Clave API personal para {}"
+
+msgid "Pink"
+msgstr "Rosa"
+
+msgid "Please enter a valid city name."
+msgstr "Por favor ingrese un nombre de ciudad válido."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Ingrese un código de ubicación válido para la ciudad."
+
+msgid "Poster download error: {}"
+msgstr "Error de descarga del póster: {}"
+
+msgid "Purple"
+msgstr "Púrpura"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "¿Realmente eliminar esta entrada de WeatherPlugin?"
+
+msgid "Red"
+msgstr "Rojo"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Eliminar todo png (póster - fondo) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "¿Reiniciar la GUI ahora?"
+
+msgid "Save"
+msgstr "Ahorrar"
+
+msgid "Search Code"
+msgstr "Código de búsqueda"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Segunda barra de información_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Segunda barra de información_NO_Tiempo"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Segunda barra de información_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Segundo cartel de la barra de informaciónx:"
+
+msgid "SecondInfobar Style:"
+msgstr "Estilo de la segunda barra de información:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Segunda barra de información meteorológica:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Segundo evento Xtra de la barra de información:"
+
+msgid "Segoe UI light"
+msgstr "Luz de interfaz de usuario de Segoe"
+
+msgid "Select Your Font:"
+msgstr "Seleccione su fuente:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Establecer tiempo nuestro - minuto para descargar el fondo"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Establezca el tiempo nuestro - minuto para descargar el póster"
+
+msgid "Settings Apikey Server"
+msgstr "Configuración del servidor Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Configurar información de piel deslumbrante"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Mostrar íconos que representen el género de cada evento (por ejemplo, acción, comedia, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Muestre íconos de orientación para padres en eventos para indicar la clasificación del contenido y la idoneidad para la edad."
+
+msgid "Show poster from movie in local folder"
+msgstr "Mostrar póster de la película en la carpeta local"
+
+msgid "Sienna"
+msgstr "Tierra de siena"
+
+msgid "Skin Style:"
+msgstr "Estilo de piel:"
+
+msgid "SnowWhite"
+msgstr "Blanco como la nieve"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Comience a descargar el fondo de pantalla inmediatamente"
+
+msgid "Start downloading poster immediately"
+msgstr "Comience a descargar el póster inmediatamente"
+
+msgid "SteelBlue"
+msgstr "Azul acero"
+
+msgid "Style2"
+msgstr "Estilo2"
+
+msgid "Style3"
+msgstr "Estilo3"
+
+msgid "Style4"
+msgstr "Estilo4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Admite máscaras de E2iplayer:"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "TMDB Only"
+msgstr "Sólo TMDB"
+
+msgid "Teal"
+msgstr "verde azulado"
+
+msgid "The file %s is empty."
+msgstr "El archivo %s está vacío."
+
+msgid "The file %s was not found."
+msgstr "El archivo %s no fue encontrado."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Esta operación permite la visualización de estrellas de calificación para eventos, según la fuente de calificación seleccionada."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Esta operación elimina todos los png de la carpeta del dispositivo (Poster-Backdrop)"
+
+msgid "Tomato"
+msgstr "Tomate"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "La URL de actualización no está inicializada, primero abra el complemento una vez desde el menú Complementos."
+
+msgid "Update check failed: {}"
+msgstr "Error en la verificación de actualización: {}"
+
+msgid "Update package not found!"
+msgstr "¡Paquete de actualización no encontrado!"
+
+msgid "VolumeBar Style:"
+msgstr "Estilo de barra de volumen:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Editar entrada"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Lista de entradas"
+
+msgid "White"
+msgstr "Blanco"
+
+msgid "YellowGreen"
+msgstr "AmarilloVerde"
+
+msgid "You already have the latest version ({})."
+msgstr "Ya tienes la última versión ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Debe ingresar un nombre de ciudad válido antes de poder buscar el código de ubicación."
+
+msgid "imperial system"
+msgstr "sistema imperial"
+
+msgid "metric system"
+msgstr "sistema métrico"
+
+msgid "play/show Files"
+msgstr "reproducir/mostrar archivos"
+
+msgid "volume2"
+msgstr "volumen2"

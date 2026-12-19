@@ -1,0 +1,5 @@
+
+    <widget source="session.Event_Now" render="speedy_xtraPoster" position="53,573" size="320,480" cornerRadius="19" zPosition="66" borderWidth="1" borderColor="igsd" />
+    <widget source="session.Event_Now" render="xtraLogo" position="53,387" size="320,173" zPosition="1" />
+    <widget source="session.Event_Next" render="speedy_xtraPoster" position="2187,573" size="320,480" cornerRadius="19" zPosition="66" borderWidth="1" borderColor="igsd" />
+

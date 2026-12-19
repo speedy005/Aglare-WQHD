@@ -1,0 +1,17 @@
+<skin>
+  <screen name="AglarePoster2176x611" flags="wfNoBorder">
+    <widget source="session.Event_Now" render="Aglare_FHDxtraPoster" position="2176,611" size="367,509" cornerRadius="19" zPosition="2" borderWidth="1" borderColor="igsd" />
+  </screen>
+  <screen name="AglarePoster2265x160" flags="wfNoBorder">
+    <widget source="session.Event_Now" render="Aglare_FHDxtraPoster" position="2265,160" size="253,380" cornerRadius="27" zPosition="5" borderWidth="1" borderColor="igsd" />
+  </screen>
+  <screen name="AglarePoster2268x579" flags="wfNoBorder">
+    <widget source="session.Event_Next" render="Aglare_FHDxtraPoster" position="2268,579" size="253,380" cornerRadius="27" zPosition="1" borderWidth="1" borderColor="igsd" />
+  </screen>
+  <screen name="AglarePoster2245x889" flags="wfNoBorder">
+    <widget source="ServiceEvent" render="Aglare_FHDxtraPoster" position="2245,889" size="267,400" cornerRadius="27" zPosition="95" />
+  </screen>
+  <screen name="AglarePoster1600x157" flags="wfNoBorder">
+    <widget source="Event" render="Aglare_FHDxtraPoster" position="1600,157" size="245,368" zPosition="99" cornerRadius="27" />
+  </screen>
+</skin>

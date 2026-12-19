@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s lykill fluttur inn!"
+
+msgid "1 poster"
+msgstr "1 plakat"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Virkja/afvirkja ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Virkja/slökkva á GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Virkja/slökkva á IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Virkja/afvirkja MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Virkja/slökkva á PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Virkja/afvirkja {}"
+
+msgid "Add"
+msgstr "Bæta við"
+
+msgid "All png are removed from folder!"
+msgstr "Öll png eru fjarlægð úr möppunni!"
+
+msgid "Automatic"
+msgstr "Sjálfvirk"
+
+msgid "Automatic download of backdrop"
+msgstr "Sjálfvirk niðurhal á bakgrunni"
+
+msgid "Automatic download of poster"
+msgstr "Sjálfvirk niðurhal af veggspjaldi"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Sæktu bakgrunn sjálfkrafa fyrir uppáhaldsviðburði byggt á EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Sæktu sjálfkrafa veggspjöld fyrir uppáhaldsviðburði byggð á EPG"
+
+msgid "Back"
+msgstr "Til baka"
+
+msgid "Backdrop"
+msgstr "Baksvið"
+
+msgid "Backdrop download error: {}"
+msgstr "Villa við niðurhal í bakgrunni: {}"
+
+msgid "BebasNeue"
+msgstr "ÓkeypisNeue"
+
+msgid "Black"
+msgstr "Svartur"
+
+msgid "Blue"
+msgstr "Blár"
+
+msgid "Brown"
+msgstr "Brúnn"
+
+msgid "Cancel"
+msgstr "Hætta við"
+
+msgid "Channel Description Color:"
+msgstr "Rás Lýsing Litur:"
+
+msgid "Channel Foreground Color:"
+msgstr "Forgrunnslitur rásar:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Rás valin Lýsing Litur:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Rásar valinn forgrunnslitur:"
+
+msgid "ChannelSelection Style:"
+msgstr "Channel Selection Style:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "Channel Selection_1_Poster_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "Channel Selection_4_Posters_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "Channel Selection_6_Posters_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Borg"
+
+msgid "Color Style:"
+msgstr "Litur stíll:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Stilltu seinkunartímann (í mínútum) áður en sjálfvirkt niðurhal veggspjalds hefst"
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Sérstillingarverkfæri fyrir %s húð"
+
+msgid "Dark Green"
+msgstr "Dökkgrænn"
+
+msgid "Default"
+msgstr "Sjálfgefið"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Eyða"
+
+msgid "Download error: {}"
+msgstr "Niðurhalsvilla: {}"
+
+msgid "Download in progress"
+msgstr "Niðurhal í gangi"
+
+msgid "Download now backdrop"
+msgstr "Sækja bakgrunn núna"
+
+msgid "Download now poster"
+msgstr "Sækja plakat núna"
+
+msgid "Downloading Aglare..."
+msgstr "Sækir Aglare..."
+
+msgid "Edit"
+msgstr "Breyta"
+
+msgid "Enable Display Genre icons:"
+msgstr "Virkja skjátegundartákn:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Virkja Display InfoEvents:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Virkjaðu að sýna XMC plakat:"
+
+msgid "Enable Parental Icons:"
+msgstr "Virkja foreldratákn:"
+
+msgid "Enable Rating Star:"
+msgstr "Virkja einkunnastjörnu:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Virkjaðu eða slökktu á skyndiminni við niðurhal viðburða til að flýta fyrir endurtekinni leit."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Virkjaðu birtingu á víðtækum viðburðaupplýsingum, þar á meðal fullt leikaralið, mannskap, upplýsingar um söguþráð og önnur lýsigögn, í upplýsingagræjunni."
+
+msgid "Error downloading files!"
+msgstr "Villa við að hlaða niður skrám!"
+
+msgid "Error loading: {}"
+msgstr "Villa við að hlaða: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Villa {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Villa: {}"
+
+msgid "EventView Style:"
+msgstr "EventView stíll:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Hætta"
+
+msgid "File Commander - Addon"
+msgstr "Skráarforingi - viðbót"
+
+msgid "File {} not found or empty"
+msgstr "Skrá {} fannst ekki eða tóm"
+
+msgid "Green"
+msgstr "Grænn"
+
+msgid "Greta"
+msgstr "Gréta"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Flytja inn lykil {0} frá {1}?"
+
+msgid "Info..."
+msgstr "Upplýsingar..."
+
+msgid "InfoBar Date:"
+msgstr "Dagsetning upplýsingastiku:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Stíll upplýsingastiku:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar veður:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr ""
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "Upplýsingaslá_NO_Dagsetning"
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Setur upp uppfærslur..."
+
+msgid "Key empty"
+msgstr "Lykill tómur"
+
+msgid "Key {} successfully loaded!"
+msgstr "Lykill {} tókst að hlaða!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Ljósgrár"
+
+msgid "LimeGreen"
+msgstr "Lime Green"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Hlaða frá /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Staðbundin smíði ({}) er nýrri en smíði netþjóns ({})."
+
+msgid "Location code"
+msgstr "Staðsetningarkóði"
+
+msgid "MSN location search result"
+msgstr "MSN staðsetningarleitarniðurstaða"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Myntu"
+
+msgid "No active providers enabled"
+msgstr "Engar virkar veitendur virkjaðar"
+
+msgid "OFF"
+msgstr "SLÖKKT"
+
+msgid "OK"
+msgstr "Allt í lagi"
+
+msgid "OMDB Only"
+msgstr "Aðeins OMDB"
+
+msgid "ON"
+msgstr ""
+
+msgid "Off"
+msgstr "Slökkt"
+
+msgid "Orange"
+msgstr "Appelsínugult"
+
+msgid "Personal API key for {}"
+msgstr "Persónulegur API lykill fyrir {}"
+
+msgid "Pink"
+msgstr "Bleikur"
+
+msgid "Please enter a valid city name."
+msgstr "Vinsamlega sláðu inn gilt borgarnafn."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Vinsamlegast sláðu inn gildan staðsetningarkóða fyrir borgina."
+
+msgid "Poster download error: {}"
+msgstr "Villa við niðurhal á veggspjaldi: {}"
+
+msgid "Purple"
+msgstr "Fjólublátt"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Viltu virkilega eyða þessari WeatherPlugin færslu?"
+
+msgid "Red"
+msgstr "Rauður"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Fjarlægðu allt png (plakat - bakgrunn) (Í lagi)"
+
+msgid "Restart GUI now?"
+msgstr "Endurræsa GUI núna?"
+
+msgid "Save"
+msgstr "Vista"
+
+msgid "Search Code"
+msgstr "Leitarkóði"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Önnur Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Önnur Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Önnur Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "SecondInfobar stíll:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Veður:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI ljós"
+
+msgid "Select Your Font:"
+msgstr "Veldu leturgerðina þína:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Stilltu tíma okkar - mínútu fyrir niðurhal á bakgrunni"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Stilltu tíma okkar - mínútu fyrir niðurhal veggspjalda"
+
+msgid "Settings Apikey Server"
+msgstr "Stillingar Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Uppsetning Aglare Skin Info"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Sýna tákn sem tákna tegund hvers atburðar (t.d. hasar, gamanmynd, leiklist)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Sýndu leiðbeiningartákn fyrir foreldra á atburðum til að gefa til kynna efnisflokkun og aldurshæfi."
+
+msgid "Show poster from movie in local folder"
+msgstr "Sýna plakat úr kvikmynd í staðbundinni möppu"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Húðstíll:"
+
+msgid "SnowWhite"
+msgstr "Mjallhvít"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Byrjaðu að hlaða niður bakgrunni strax"
+
+msgid "Start downloading poster immediately"
+msgstr "Byrjaðu að hlaða niður plakatinu strax"
+
+msgid "SteelBlue"
+msgstr "Stálblár"
+
+msgid "Style2"
+msgstr "Stíll 2"
+
+msgid "Style3"
+msgstr "Stíll 3"
+
+msgid "Style4"
+msgstr "Stíll 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Stuðningur við E2iplayer skinn:"
+
+msgid "System"
+msgstr "Kerfi"
+
+msgid "TMDB Only"
+msgstr "Aðeins TMDB"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Skráin %s er tóm."
+
+msgid "The file %s was not found."
+msgstr "Skráin %s fannst ekki."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Þessi aðgerð gerir kleift að birta einkunnastjörnur fyrir atburði, byggt á völdum einkunnagjafa."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Þessi aðgerð fjarlægir allt png úr möpputæki (Poster-Backdrop)"
+
+msgid "Tomato"
+msgstr "Tómatar"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Uppfæra vefslóð ekki frumstillt opnaðu viðbótina einu sinni úr valmyndinni viðbætur fyrst."
+
+msgid "Update check failed: {}"
+msgstr "Uppfærsluathugun mistókst: {}"
+
+msgid "Update package not found!"
+msgstr "Uppfærslupakki fannst ekki!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar stíll:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Breyta færslu"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Listi yfir færslur"
+
+msgid "White"
+msgstr "Hvítur"
+
+msgid "YellowGreen"
+msgstr "Gulgrænn"
+
+msgid "You already have the latest version ({})."
+msgstr "Þú ert nú þegar með nýjustu útgáfuna ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Þú þarft að slá inn gilt borgarnafn áður en þú getur leitað að staðsetningarkóðanum."
+
+msgid "imperial system"
+msgstr "keisarakerfi"
+
+msgid "metric system"
+msgstr "metrakerfi"
+
+msgid "play/show Files"
+msgstr "spila/sýna skrár"
+
+msgid "volume2"
+msgstr "bindi 2"

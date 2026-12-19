@@ -1,0 +1,1602 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Aglare\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-10 18:47+0800\n"
+"PO-Revision-Date: 2025-05-13 17:22+0200\n"
+"Last-Translator: milan58 <milan58>\n"
+"Language-Team: milan58\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+msgid "%s key imported!"
+msgstr "%s ključ uvezen!"
+
+msgid "1 poster"
+msgstr "1 plakat"
+
+msgid "ALL1"
+msgstr "SVE1"
+
+msgid "ALL2"
+msgstr "SVE2"
+
+msgid "API Key Search"
+msgstr "Pretraživanje API ključa"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktivirajte/deaktivirajte ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktiviraj/deaktiviraj GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktiviraj/deaktiviraj IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktiviraj/deaktiviraj MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktiviraj/deaktiviraj PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktiviraj/deaktiviraj {}"
+
+msgid "Add"
+msgstr "Dodaj"
+
+msgid "Aero Slate"
+msgstr "Aero škriljevac"
+
+msgid "All png are removed from folder!"
+msgstr "Svi png su uklonjeni iz mape!"
+
+msgid "Anthracite Blue"
+msgstr "Antracit plava"
+
+msgid "Arctic Blue Gray"
+msgstr "Arctic Blue Grey"
+
+msgid "Ash Fog"
+msgstr "Pepeljasta magla"
+
+msgid "Asphalt Blue"
+msgstr "Plavi asfalt"
+
+msgid "Automatic"
+msgstr "Automatski"
+
+msgid "Automatic download of backdrop"
+msgstr "Automatsko preuzimanje pozadine"
+
+msgid "Automatic download of poster"
+msgstr "Automatsko preuzimanje postera"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Automatski dohvati pozadinu za omiljene događaje na temelju EPG-a"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Automatski dohvatite plakate za omiljene događaje na temelju EPG-a"
+
+msgid "Back"
+msgstr "Nazad"
+
+msgid "Backdrop"
+msgstr "Pozadina"
+
+msgid "Backdrop download error: {}"
+msgstr "Pogreška preuzimanja pozadine: {}"
+
+msgid "Backup Folder (Press OK to change)"
+msgstr "Sigurnosna kopija mape (pritisnite OK za promjenu)"
+
+msgid "BebasNeue"
+msgstr "BebasNeue"
+
+msgid "Bitrate Unit:"
+msgstr "Jedinica brzine prijenosa:"
+
+msgid "Black"
+msgstr "Crna"
+
+msgid "Blue"
+msgstr "Plava"
+
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Plava"
+
+msgid "Blue Charcoal"
+msgstr "Plavi ugljen"
+
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Plava"
+
+msgid "Blue Granite"
+msgstr "Plavi granit"
+
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Plava"
+
+msgid "Blue Gray 700"
+msgstr "Plavo siva 700"
+
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Plava"
+
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Plava"
+
+msgid "Blue Smoke"
+msgstr "Plavi dim"
+
+msgid "Brick Red"
+msgstr ""
+
+msgid "Bronze Night"
+msgstr "Brončana noć"
+
+msgid "Brown"
+msgstr "Smeđa"
+
+#, fuzzy
+msgid "Brown Night"
+msgstr "Smeđa"
+
+msgid "Burgundy Night"
+msgstr "Burgundska noć"
+
+msgid "Buttons background color."
+msgstr "Boja pozadine gumba."
+
+msgid "CD"
+msgstr "CD"
+
+#, fuzzy
+msgid "CD1"
+msgstr "CD"
+
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + protokol + poslužitelj + ECM vrijeme"
+
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr ""
+
+msgid "Cancel"
+msgstr "Odustani"
+
+msgid "Carbon Gray"
+msgstr "Ugljično siva"
+
+#, fuzzy
+msgid "Channel Description Color:"
+msgstr "Stil Odabira Kanala:"
+
+msgid "Channel Foreground Color:"
+msgstr "Boja prednjeg plana kanala:"
+
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Boja prednjeg plana kanala:"
+
+#, fuzzy
+msgid "Channel Selected Description Color:"
+msgstr "Stil Odabira Kanala:"
+
+#, fuzzy
+msgid "Channel Selected Foreground Color:"
+msgstr "Stil Odabira Kanala:"
+
+msgid "ChannelSelection Style:"
+msgstr "Stil Odabira Kanala:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Stil Odabira Kanala:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Poster_4_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Poster_6_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Odabir kanala_BEZ_Postera"
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Poster_1_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Poster_1_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "Poster_4_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Poster_4_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "Poster_6_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Poster_6_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Poster_6_Odabir_Kanala"
+
+#, fuzzy
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "Odabir_Kanala_Pozadina_H"
+
+#, fuzzy
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "Odabir_Kanala_Pozadina_H"
+
+#, fuzzy
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr "Odabir_Kanala_Pozadina_V"
+
+#, fuzzy
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "Odabir_Kanala_Pozadina_V"
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "Odabir kanala_BEZ_Postera"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "Odabir kanala_BEZ_Postera_BEZ_Pikona"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "Odabir Kanala_veliki_mini_tv"
+
+msgid "Charcoal"
+msgstr "Drveni ugljen"
+
+msgid "Chestnut"
+msgstr "Kesten"
+
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Odaberite hoće li bitrate biti prikazan u Kb/s ili Mb/s."
+
+msgid "City"
+msgstr "Grad"
+
+msgid "Classic Gray"
+msgstr "Klasična siva"
+
+msgid "Cloud Blue"
+msgstr "Plavi oblak"
+
+msgid "Cloud Navy"
+msgstr "Oblačna mornarica"
+
+msgid "Clouded Steel"
+msgstr "Oblačni čelik"
+
+msgid "Coal"
+msgstr "Ugljen"
+
+msgid "Cocoa"
+msgstr "Kakao"
+
+msgid "Coffee Brown"
+msgstr "Kava smeđa"
+
+msgid "Cold Fog"
+msgstr "Hladna magla"
+
+msgid "Cold Mist"
+msgstr "Hladna magla"
+
+msgid "Cold Steel"
+msgstr "Hladno oružje"
+
+msgid "Color Style:"
+msgstr "Stil Boje:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Konfigurirajte vrijeme odgode (u minutama) prije pokretanja automatskog preuzimanja postera"
+
+msgid "Could not create preset folder: {}"
+msgstr "Nije moguće stvoriti unaprijed postavljenu mapu: {}"
+
+msgid "Crimson"
+msgstr "Grimizna"
+
+msgid "Custom"
+msgstr "Običaj"
+
+msgid "Custom2"
+msgstr ""
+
+#, fuzzy
+msgid "Customization tool for %s Skin"
+msgstr "Podešavajući alat za Aglare-FHD Skin"
+
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Zelena"
+
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Zelena"
+
+msgid "Dark Silver Blue"
+msgstr "Tamno srebrno plava"
+
+#, fuzzy
+msgid "Dark Steel Blue"
+msgstr "Plava"
+
+msgid "Dark Teal Gray"
+msgstr "Tamno tirkizno siva"
+
+msgid "Dark Walnut"
+msgstr "Tamni orah"
+
+msgid "Deep Indigo"
+msgstr "Duboki indigo"
+
+msgid "Deep Ochre"
+msgstr "Duboki oker"
+
+msgid "Deep Olive Green"
+msgstr "Tamno maslinasto zelena"
+
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Ljubičasta"
+
+msgid "Deep Slate"
+msgstr "Duboki škriljevac"
+
+msgid "Deep Wine"
+msgstr "Duboko vino"
+
+msgid "Default"
+msgstr "Zadano"
+
+msgid "Default Search (No API)"
+msgstr "Zadano pretraživanje (bez API-ja)"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Izbriši"
+
+msgid "Dim Mist"
+msgstr "Prigušena magla"
+
+msgid "Dim Navy"
+msgstr "Prigušena mornarica"
+
+msgid "Directory creation error:"
+msgstr "Pogreška pri stvaranju imenika:"
+
+msgid "Download error: {}"
+msgstr "Pogreška preuzimanja: {}"
+
+#, fuzzy
+msgid "Download in progress…"
+msgstr "Preuzimanje u tijeku..."
+
+msgid "Download now backdrop"
+msgstr "Preuzmite sada pozadinu"
+
+#, fuzzy
+msgid "Download now poster"
+msgstr "Preuzimanje u tijeku..."
+
+msgid "Downloading Aglare..."
+msgstr "Preuzimanje Aglare..."
+
+msgid "Dusk Gray"
+msgstr ""
+
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Plava"
+
+msgid "Dust Gold"
+msgstr "Zlatna prašina"
+
+msgid "Dust Haze"
+msgstr "Prašina izmaglica"
+
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Ljubičasta"
+
+msgid "Dust Slate"
+msgstr "Prašinasti škriljevac"
+
+msgid "Dusty Red"
+msgstr ""
+
+msgid "Dusty Teal"
+msgstr ""
+
+msgid "ECM Short Format:"
+msgstr "ECM kratki format:"
+
+msgid "EMC PX"
+msgstr ""
+
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Stil Boje:"
+
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Edit Event Name"
+msgstr "Uredi naziv događaja"
+
+msgid "Edit Search Query"
+msgstr "Uredi upit za pretraživanje"
+
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Pozadina"
+
+msgid "Enable Display Genre icons:"
+msgstr "Omogući prikaz ikona žanra:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Omogući prikaz infodogađaja:"
+
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Omogući prikaz XMC plakata:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Omogući prikaz XMC plakata:"
+
+msgid "Enable Logo:"
+msgstr "Omogući logotip:"
+
+msgid "Enable Parental Icons:"
+msgstr "Omogući roditeljske ikone:"
+
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Omogući prikaz XMC plakata:"
+
+msgid "Enable Rating Star:"
+msgstr "Omogući zvjezdicu ocjenjivanja:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Omogućite ili onemogućite predmemoriju tijekom preuzimanja događaja kako biste ubrzali ponovljena pretraživanja."
+
+msgid "Enable or disable the display of backdrops."
+msgstr "Omogućite ili onemogućite prikaz pozadina."
+
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Omogućite ili onemogućite prikaz logotipa kanala/događaja."
+
+msgid "Enable or disable the display of posters."
+msgstr "Omogućite ili onemogućite prikaz plakata."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Omogućite prikaz proširenih informacija o događaju, uključujući punu glumačku postavu, ekipu, pojedinosti radnje i druge metapodatke, u info widgetu."
+
+msgid "Enter {} color style name"
+msgstr "Unesite naziv stila boje {}"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Pogreška pri obradi datoteke skina: {}"
+
+msgid "Error downloading files!"
+msgstr "Pogreška pri preuzimanju datoteka!"
+
+#, fuzzy
+msgid "Error loading: {}"
+msgstr "Pogreška pri preuzimanju datoteka!"
+
+msgid "Error {0}: {1}"
+msgstr "Pogreška {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Greška: {}"
+
+msgid "Espresso Brown"
+msgstr "Espresso smeđa"
+
+msgid "Event Name (< / >):"
+msgstr "Naziv događaja (< / >):"
+
+msgid "EventView Style:"
+msgstr "Stil Prikaza Događaja:"
+
+msgid "EventView_7_Posters"
+msgstr "Posteri_7_Prikaza_Događaja"
+
+#, fuzzy
+msgid "EventView_7_Posters_ALL1"
+msgstr "Posteri_7_Prikaza_Događaja"
+
+msgid "EventView_NO_Posters"
+msgstr "Pregled Događaja_BEZ_ Postera"
+
+msgid "Evergreen"
+msgstr "Zimzelen"
+
+msgid "Exit"
+msgstr "Izlaz"
+
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Izvezite Custom1 vrijednosti boja u /etc/enigma2/aglare kao <name>_custum1_color.json."
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Izvoz Custom1 boja (OK)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Izvezi Custom2 boje (OK)"
+
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Izvezite Custom2 imenovane odabire boja i prozirnosti u /etc/enigma2/aglare kao <name>_custum2_color.json."
+
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Provjera ažuriranja nije uspjela: {}"
+
+msgid "FHD (1920x1080)"
+msgstr ""
+
+msgid "File Commander - Addon"
+msgstr "File Commander - Dodatak"
+
+msgid "File {} not found or empty"
+msgstr "Datoteka {} nije pronađena ili je prazna"
+
+msgid "Fjord Gray"
+msgstr ""
+
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Plava"
+
+msgid "Forest Night"
+msgstr "Šumska noć"
+
+msgid "Gentle Haze"
+msgstr "Nježna izmaglica"
+
+msgid "Granite Blue"
+msgstr "Granitno plava"
+
+#, fuzzy
+msgid "Graphite"
+msgstr "Bijela"
+
+msgid "Graphite Blue"
+msgstr "Grafitno plava"
+
+msgid "Green"
+msgstr "Zelena"
+
+msgid "Green2"
+msgstr "Zelena2"
+
+msgid "Greta"
+msgstr "Greta"
+
+msgid "Gunmetal"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr "HandelGotD"
+
+msgid "Honey Bronze"
+msgstr "Medena bronca"
+
+msgid "Import Custom1 colors"
+msgstr "Uvezite Custom1 boje"
+
+msgid "Import Custom2 colors"
+msgstr "Uvezite Custom2 boje"
+
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Provjera ažuriranja nije uspjela: {}"
+
+msgid "Import key {0} from {1}?"
+msgstr "Uvesti ključ {0} iz {1}?"
+
+msgid "Imported {} color style: {}"
+msgstr "Uvezeni {} stil boja: {}"
+
+msgid "Indigo Plum"
+msgstr "Indigo šljiva"
+
+msgid "Info..."
+msgstr "Info..."
+
+msgid "InfoBar Date:"
+msgstr "Info Traka Datum:"
+
+#, fuzzy
+msgid "InfoBar ECM:"
+msgstr "Info Traka Datum:"
+
+msgid "InfoBar PosterX:"
+msgstr "Info Traka ПостерX:"
+
+msgid "InfoBar Style:"
+msgstr "Stil InfoTrake:"
+
+msgid "InfoBar Weather:"
+msgstr "Stil Info Prognoze:"
+
+msgid "InfoBar Xtraevent:"
+msgstr "Stil Info Xtraevent:"
+
+msgid "Infobar lower color."
+msgstr "Infobar donja boja."
+
+msgid "Infobar upper color."
+msgstr "Gornja boja info trake."
+
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Info Traka Datum:"
+
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Info Traka Datum:"
+
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Info Traka Datum:"
+
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Info Traka Datum:"
+
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Info Traka Datum:"
+
+#, fuzzy
+msgid "Infobar_MSNWeather"
+msgstr "Info Traka Prognoze"
+
+msgid "Infobar_NO_Date"
+msgstr "Info Traka_BEZ_Datuma"
+
+msgid "Infobar_NO_Weather"
+msgstr "Info Traka_BEZ_Prognoze"
+
+#, fuzzy
+msgid "Infobar_OAWeather"
+msgstr "Info Traka Prognoze"
+
+msgid "Ink Steel"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "Ins linija"
+
+#, fuzzy
+msgid "Installing updates..."
+msgstr "Instalacija ispravke!"
+
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Nevažeća vrijednost boje. Koristite #RRGGBB ili #AARRGGBB, na primjer ff0000 ili #80ff0000"
+
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Nevažeća vrijednost boje. Koristite točno 6 heksadecimalnih znamenki, na primjer ff0000"
+
+msgid "Invalid preset name."
+msgstr "Nevažeći unaprijed postavljeni naziv."
+
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Plava"
+
+msgid "Iron Mist"
+msgstr "Željezna magla"
+
+msgid "JSON Write Error:"
+msgstr "Pogreška pri pisanju JSON-a:"
+
+msgid "Jade Smoke"
+msgstr "Dim od žada"
+
+#, fuzzy
+msgid "Key empty"
+msgstr "OMDB ApiKey je prazan!"
+
+msgid "Key {} successfully loaded!"
+msgstr "Ključ {} uspješno učitan!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtbold Regular"
+
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+msgid "Lavender Smoke"
+msgstr "Dim od lavande"
+
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Plava"
+
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Zelena"
+
+msgid "LightGray"
+msgstr "Svijetlosiva"
+
+#, fuzzy
+msgid "LimeGreen"
+msgstr "Zelena"
+
+msgid "List background color."
+msgstr "Boja pozadine popisa."
+
+#, fuzzy
+msgid "Load from /tmp/{}key.txt"
+msgstr "Učitavanje OMDB Apikey iz /tmp/omdbkey.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Lokalna verzija ({}) je novija od verzije poslužitelja ({})."
+
+msgid "Location code"
+msgstr "Šifra lokacije"
+
+msgid "Lucida"
+msgstr ""
+
+msgid "MENU: Settings"
+msgstr "IZBORNIK: Postavke"
+
+msgid "MSN location search result"
+msgstr "Rezultat pretrage MSN lokacije"
+
+msgid "MV Boli"
+msgstr "MV Boli"
+
+msgid "Magenta"
+msgstr "Magenta"
+
+msgid "Marine Gray"
+msgstr ""
+
+msgid "Medium Gray"
+msgstr "Srednje siva"
+
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+msgid "Menu selector middle color."
+msgstr "Srednja boja birača izbornika."
+
+msgid "Menu selector upper and lower color."
+msgstr "Izbornik gornje i donje boje."
+
+msgid "Midnight Ink"
+msgstr "Ponoćna tinta"
+
+msgid "Midnight Navy"
+msgstr "Ponoćna mornarica"
+
+msgid "Mild Steel"
+msgstr "Blagi čelik"
+
+msgid "Mint"
+msgstr "Kovnica"
+
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Plava"
+
+msgid "Mix1"
+msgstr ""
+
+#, fuzzy
+msgid "Moss Green"
+msgstr "Zelena"
+
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Smeđa"
+
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Grimizna"
+
+msgid "Muted Denim"
+msgstr "Prigušeni traper"
+
+msgid "Muted Emerald"
+msgstr "Prigušeni smaragd"
+
+msgid "Muted Fog"
+msgstr "Prigušena magla"
+
+msgid "Muted Gold"
+msgstr "Prigušeno zlato"
+
+msgid "Muted Graphite"
+msgstr "Prigušeni grafit"
+
+#, fuzzy
+msgid "Muted Green"
+msgstr "Zelena"
+
+msgid "Muted Haze"
+msgstr "Prigušena izmaglica"
+
+msgid "Muted Indigo Gray"
+msgstr "Prigušena indigo siva"
+
+msgid "Muted Navy"
+msgstr "Prigušena mornarica"
+
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Ljubičasta"
+
+msgid "Muted Purple Gray"
+msgstr "Prigušeno ljubičasto siva"
+
+msgid "Muted Rose"
+msgstr "Prigušena ruža"
+
+msgid "Muted Saffron"
+msgstr "Prigušeni šafran"
+
+msgid "Muted Slate"
+msgstr "Prigušeni škriljevac"
+
+msgid "Muted Storm"
+msgstr "Prigušena oluja"
+
+msgid "Muted Violet"
+msgstr "Prigušena ljubičica"
+
+msgid "Navy Slate"
+msgstr "Mornarički škriljevac"
+
+msgid "Near Black Blue"
+msgstr "U blizini Black Blue"
+
+msgid "Neutral Gray"
+msgstr "Neutralno siva"
+
+#, fuzzy
+msgid "Night Navy"
+msgstr "Svijetlosiva"
+
+msgid "No active providers enabled"
+msgstr "Nema omogućenih aktivnih pružatelja usluga"
+
+msgid "No description available for this option."
+msgstr "Nema dostupnog opisa za ovu opciju."
+
+msgid "No saved {} color style available to import."
+msgstr "Nema spremljenih {} stilova boja dostupnih za uvoz."
+
+msgid "No saved {} color styles"
+msgstr "Nema spremljenih {} stilova boja"
+
+msgid "Nord Blue Gray"
+msgstr "Nord Blue Grey"
+
+msgid "Nord Gray"
+msgstr ""
+
+msgid "OFF"
+msgstr "Isklj"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "OMDB Only"
+msgstr "Samo OMDB"
+
+msgid "ON"
+msgstr "UKLJ"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Podrška E2iplayer Skina:"
+
+msgid "ON/OFF ECM in infobar style."
+msgstr "ON/OFF ECM u stilu infotrake."
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr "ON/OFF SubsSupport Skinovi."
+
+msgid "Obsidian Blue"
+msgstr "Opsidijan plava"
+
+msgid "Ocean Mist"
+msgstr "Oceanska magla"
+
+msgid "Ocean Steel"
+msgstr ""
+
+msgid "Off"
+msgstr "Isključeno"
+
+msgid "Old Gold"
+msgstr "Staro zlato"
+
+msgid "Orange"
+msgstr "Narančasto"
+
+msgid "Original Name (Native)"
+msgstr "Izvorni naziv (nativni)"
+
+msgid "Oxblood"
+msgstr "volovska krv"
+
+msgid "Pale Slate"
+msgstr ""
+
+msgid "Personal API key for {}"
+msgstr "Osobni API ključ za {}"
+
+#, fuzzy
+msgid "Petrol Blue"
+msgstr "Plava"
+
+msgid "Pine Night"
+msgstr "Borova noć"
+
+msgid "Pink"
+msgstr "Ružičasta"
+
+msgid "Please enter a valid city name."
+msgstr "Unesite važeće ime grada."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Unesite važeći kod lokacije za grad."
+
+msgid "Plum Smoke"
+msgstr "Dim od šljive"
+
+msgid "Poster download error: {}"
+msgstr "Pogreška preuzimanja postera: {}"
+
+msgid "Progress bar background color."
+msgstr "Boja pozadine trake napretka."
+
+msgid "Purple"
+msgstr "Ljubičasta"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Stvarno izbrisati ovaj unos WeatherPlugina?"
+
+msgid "Red"
+msgstr "Crvena"
+
+msgid "Red Night"
+msgstr "Crvena noć"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Ukloni sve png (poster - pozadina) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Ponovno pokreniti GUI sada?"
+
+msgid "Rosewood"
+msgstr "ružino drvo"
+
+msgid "Rounded icon background lower color."
+msgstr "Donja boja pozadine zaobljene ikone."
+
+msgid "Rounded icon background upper color."
+msgstr "Gornja boja pozadine zaobljene ikone."
+
+msgid "Save"
+msgstr "Spremi"
+
+msgid "Save Selected"
+msgstr "Spremi odabrano"
+
+msgid "Screen background lower color."
+msgstr "Donja boja pozadine zaslona."
+
+msgid "Screen background middle color."
+msgstr "Srednja boja pozadine zaslona."
+
+msgid "Screen background upper color."
+msgstr "Gornja boja pozadine zaslona."
+
+msgid "Screen icon background left color."
+msgstr "Lijeva boja pozadine ikone zaslona."
+
+msgid "Screen icon background right color."
+msgstr "Desna boja pozadine ikone zaslona."
+
+msgid "Sea Ash"
+msgstr "morski pepeo"
+
+msgid "Sea Slate"
+msgstr "morski škriljevac"
+
+msgid "Search Code"
+msgstr "Šifra za pretragu"
+
+#, fuzzy
+msgid "Search Method"
+msgstr "Šifra za pretragu"
+
+#, fuzzy
+msgid "Search Query:"
+msgstr "Šifra za pretragu"
+
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Šifra za pretragu"
+
+msgid "Second Infobar background color."
+msgstr "Boja pozadine druge infotrake."
+
+#, fuzzy
+msgid "Second Infobar_MSNWeather"
+msgstr "Info Traka Prognoze"
+
+#, fuzzy
+msgid "Second Infobar_NO_Weather"
+msgstr "Info Traka_BEZ_Prognoze"
+
+#, fuzzy
+msgid "Second Infobar_OAWeather"
+msgstr "Info Traka Prognoze"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Druga Info Traka Posterx:"
+
+msgid "SecondInfobar Style:"
+msgstr "Druga Info Traka Stil:"
+
+#, fuzzy
+msgid "SecondInfobar Weather:"
+msgstr "Druga Info Traka Posterx:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Druga Info Traka Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Segoe UI Light"
+
+msgid "Select Backup Folder"
+msgstr "Odaberite mapu sigurnosne kopije"
+
+msgid "Select EMC style."
+msgstr "Odaberite EMC stil."
+
+#, fuzzy
+msgid "Select Folder"
+msgstr "Odaberi Svoj Font:"
+
+msgid "Select Your Font:"
+msgstr "Odaberi Svoj Font:"
+
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Odaberite spremljeni Custom1 JSON stil boje iz /etc/enigma2/aglare, zatim pritisnite OK za uvoz."
+
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Odaberite spremljeni Custom2 JSON stil boje iz /etc/enigma2/aglare, zatim pritisnite OK za uvoz."
+
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Stil Odabira Kanala:"
+
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Boja prednjeg plana kanala:"
+
+msgid "Select channel list scrollbar foreground color."
+msgstr "Odaberite boju prednjeg plana trake za pomicanje popisa kanala."
+
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Stil Odabira Kanala:"
+
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Stil Odabira Kanala:"
+
+msgid "Select channel selection PIG screen style."
+msgstr "Odaberite odabir kanala PIG stil zaslona."
+
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Stil Odabira Kanala:"
+
+msgid "Select event view screen style."
+msgstr "Odaberite stil zaslona prikaza događaja."
+
+#, fuzzy
+msgid "Select font style."
+msgstr "Stil Odabira Kanala:"
+
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Odaberite stil infotrake. Style5 prisilno isključuje ECM i dopušta samo OFF/CD za PosterX i Xtraevent. Style6 prisilno ISKLJUČUJE za ECM, PosterX i Xtraevent."
+
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Odaberite glavnu boju kože. Prilagođeno = upišite RGB hex i postotak prozirnosti. Custom2 = odaberite unaprijed definiranu boju i prozirnost."
+
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 plakat"
+
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Druga Info Traka Stil:"
+
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Odaberite razlučivost kože. Zahtijeva ponovno pokretanje GUI-ja."
+
+msgid "Select transparency for odem{}."
+msgstr "Odaberite prozirnost za odem{}."
+
+msgid "Select volume style."
+msgstr "Odaberite stil glasnoće."
+
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Odaberite koja će ECM polja biti prikazana kada skin koristi Short MYEMUPARA."
+
+msgid "Select xtraevent."
+msgstr "Odaberite xtraevent."
+
+msgid "Select {} color style to import"
+msgstr "Odaberite {} stil boje za uvoz"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Postavite vrijeme - minuta za preuzimanje Pozadine"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Postavite vrijeme - minuta za preuzimanje postera"
+
+msgid "Settings Apikey Server"
+msgstr "Postavke Apikey Servera"
+
+#, fuzzy
+msgid "Setup Aglare Skin Info"
+msgstr "Postavke Aglare"
+
+msgid "Shadow Blue"
+msgstr "Plava sjena"
+
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Prikaži ikone koje predstavljaju žanr svakog događaja (npr. akcija, komedija, drama)"
+
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Prikažite ikone roditeljskog nadzora na događajima kako biste označili ocjenu sadržaja i dobnu dob."
+
+msgid "Show poster from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+msgid "Shows date on infobar."
+msgstr "Prikazuje datum na infotraci."
+
+msgid "Shows weather on infobar."
+msgstr "Prikazuje vremensku prognozu na infotraci."
+
+msgid "Shows weather on second infobar."
+msgstr "Prikazuje vrijeme na drugoj infotraci."
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Silver Haze"
+msgstr "Srebrna izmaglica"
+
+msgid "Silver Slate"
+msgstr "Srebrni škriljevac"
+
+msgid "Skin Resolution:"
+msgstr "Razlučivost kože:"
+
+msgid "Skin Style:"
+msgstr "Stil Skina:"
+
+msgid "Slate Carbon"
+msgstr "Ugljični škriljevac"
+
+msgid "Slate Dust"
+msgstr "Prašina škriljevca"
+
+msgid "Slate Fog"
+msgstr ""
+
+msgid "Slate Haze"
+msgstr ""
+
+msgid "Slate Mist"
+msgstr ""
+
+msgid "Slate Night"
+msgstr ""
+
+msgid "Slate Ocean"
+msgstr ""
+
+msgid "Smoke Slate"
+msgstr "Dimni škriljevac"
+
+msgid "Smoky Blue"
+msgstr ""
+
+msgid "Smoky Steel"
+msgstr "Zadimljeni čelik"
+
+msgid "SnowWhite"
+msgstr "Bijel kao snijeg"
+
+#, fuzzy
+msgid "Soft Black"
+msgstr "Crna"
+
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Smeđa"
+
+#, fuzzy
+msgid "Soft Green"
+msgstr "Zelena"
+
+msgid "Soft Haze"
+msgstr "Meka izmaglica"
+
+msgid "Soft Indigo"
+msgstr "Mekani indigo"
+
+msgid "Soft Lavender"
+msgstr "Meka lavanda"
+
+msgid "Soft Mustard"
+msgstr "Meki senf"
+
+msgid "Soft Red"
+msgstr "Nježna crvena"
+
+msgid "Soft Steel"
+msgstr "Meki čelik"
+
+#, fuzzy
+msgid "Soft White"
+msgstr "Bijel kao snijeg"
+
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Izvor + Caid + Reader + Protocol + Server + Port + ECM Time"
+
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Izvor + Caid + Reader + ECM Vrijeme"
+
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Izvor + Prov + Caid + ECM vrijeme"
+
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Izvor + Prov + Caid + Protokol + Server + Port + ECM Vrijeme"
+
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Izvor + Prov + Caid + Server + Port + ECM Vrijeme"
+
+msgid "Standard Name (Translated)"
+msgstr "Standardni naziv (preveden)"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Odmah počnite preuzimati pozadinu"
+
+msgid "Start downloading poster immediately"
+msgstr "Odmah počnite preuzimati postere"
+
+msgid "Steel Fog"
+msgstr "Čelična magla"
+
+msgid "Steel Gray"
+msgstr "Čelično siva"
+
+msgid "Steel Mist"
+msgstr "Čelična magla"
+
+#, fuzzy
+msgid "SteelBlue"
+msgstr "Plava"
+
+#, fuzzy
+msgid "Stone Blue"
+msgstr "Plava"
+
+msgid "Stone Gray"
+msgstr "Kameno siva"
+
+#, fuzzy
+msgid "Storm Blue"
+msgstr "Plava"
+
+msgid "Storm Fog"
+msgstr "Olujna magla"
+
+msgid "Storm Gray"
+msgstr "Olujno sivo"
+
+msgid "Storm Haze"
+msgstr "Olujna izmaglica"
+
+msgid "Storm Mist"
+msgstr "Olujna magla"
+
+msgid "Style2"
+msgstr "Stil 2"
+
+msgid "Style3"
+msgstr "Stil 3"
+
+msgid "Style4"
+msgstr "Stil 4"
+
+msgid "Style5 CD"
+msgstr "Stil 5 CD"
+
+#, fuzzy
+msgid "Style6"
+msgstr "Stil 2"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Podrška E2iplayer Skina:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Podrška E2iplayer Skina:"
+
+msgid "System"
+msgstr "Sustav"
+
+msgid "TMDB Only"
+msgstr "Samo TMDB"
+
+msgid "Tailwind Gray"
+msgstr "Sivi stražnji vjetar"
+
+msgid "Teal"
+msgstr ""
+
+msgid "Teal Smoke"
+msgstr ""
+
+#, fuzzy
+msgid "The file %s is empty."
+msgstr "TMDB ApiKey je prazan!"
+
+msgid "The file %s was not found."
+msgstr "Datoteka %s nije pronađena."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ova operacija omogućuje prikaz zvjezdica za događaje na temelju odabranog izvora ocjenjivanja."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ova operacija uklanja sav png iz uređaja mape (poster-pozadina)"
+
+msgid "Title Preference"
+msgstr "Postavka naslova"
+
+msgid "Tomato"
+msgstr "Rajčica"
+
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Postotak prozirnosti za odem{}. 0 = ISKLJUČENO, 100 = potpuno prozirno."
+
+msgid "Twilight Blue"
+msgstr "Plava sumraka"
+
+msgid "Update URL not initialised – open the plugin once from the Plugins menu first."
+msgstr "Ažuriranje URL-a nije inicijalizirano – prvo otvorite dodatak jednom iz izbornika Dodaci."
+
+msgid "Update check failed: {}"
+msgstr "Provjera ažuriranja nije uspjela: {}"
+
+msgid "Update package not found!"
+msgstr "Paket ažuriranja nije pronađen!"
+
+msgid "Violet Night"
+msgstr "Ljubičasta noć"
+
+msgid "VolumeBar Style:"
+msgstr "Stil Trake Tona:"
+
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+msgid "Walnut"
+msgstr "Orah"
+
+msgid "Warm Brass"
+msgstr "Topla mjed"
+
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Smeđa"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Uredi Unos"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Popis Unosa"
+
+msgid "White"
+msgstr "Bijela"
+
+#, fuzzy
+msgid "YellowGreen"
+msgstr "Zelena"
+
+#, fuzzy
+msgid "You already have the latest version ({})."
+msgstr "Imate trenutnu verziju Aglare!"
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Morate unijeti važeći naziv grada prije nego što možete tražiti kod lokacije."
+
+msgid "imperial system"
+msgstr "imperijalni sustav"
+
+msgid "metric system"
+msgstr "metrički sustav"
+
+msgid "odem{} color"
+msgstr "odem{} boja"
+
+msgid "odem{} transparency"
+msgstr "odem{} prozirnost"
+
+msgid "odem{} transparency %"
+msgstr "odem{} prozirnost %"
+
+msgid "play/show Files"
+msgstr "reprodukcija/prikaz Datoteka"
+
+msgid "volume2"
+msgstr "ton2"
+
+msgid "window title foreground."
+msgstr "naslov prozora prednji plan."
+
+msgid "{} color style exported to {}"
+msgstr "{} stil boja izvezen u {}"
+
+msgid "{} preset data was not found in this file."
+msgstr "{} unaprijed postavljeni podaci nisu pronađeni u ovoj datoteci."
+
+#~ msgid "Do you want to save the changes?"
+#~ msgstr "Da li želite da spremite izmjene?"
+
+#~ msgid "Import Api Key OMDB from /tmp/omdbkey.txt?"
+#~ msgstr "Uvoz OMDB API ključa iz /tmp/omdbkey.txt?"
+
+#~ msgid "Import Api Key TMDB from /tmp/tmdbkey.txt?"
+#~ msgstr "Uvoz TMDB API ključa iz /tmp/tmdbkey.txt?"
+
+#~ msgid "Load TMDB Apikey from /tmp/tmdbkey.txt"
+#~ msgstr "Učitavanje TMDB Apikey iz /tmp/tmdbkey.txt"
+
+#~ msgid "Missing %s !"
+#~ msgstr "Nedostaje %s !"
+
+#~ msgid "OMDB ApiKey Imported & Stored!"
+#~ msgstr "OMDB ApiKey uvezen & pohranjen!"
+
+#~ msgid "Server version:"
+#~ msgstr "Verzija poslužitelja:"
+
+#~ msgid "Settings OMDB APIKEY"
+#~ msgstr "Postavke OMDB APIKEY"
+
+#~ msgid "Settings TMDB ApiKey"
+#~ msgstr "Postavke TMDB ApiKey"
+
+#~ msgid "Setup Aglare for Aglare-FHD v.%s"
+#~ msgstr "Postavke Aglare za Aglare-FHD v.%s"
+
+#~ msgid "Signup on OMDB and input free personal ApiKey"
+#~ msgstr "Registrujte se na OMDB i unesite besplatni osobni ApiKey"
+
+#~ msgid "Signup on TMDB and input free personal ApiKey"
+#~ msgstr "Registrujte se na TMDB i unesite besplatni osobni ApiKey"
+
+#~ msgid "TMDB ApiKey Imported & Stored!"
+#~ msgstr "TMDB ApiKey uvezen & pohranjen!"
+
+#~ msgid "Version installed:"
+#~ msgstr "Instalirana verzija:"
+
+#~ msgid "You have version %s!!!"
+#~ msgstr "Imate verziju %s!!!"
+
+#~ msgid "--------------------------( SKIN GENERAL SETUP )-----------------------"
+#~ msgstr "--------------------------(OPĆA POSTAVKA SKINA )----------------------"
+
+#~ msgid "--------------------------( SKIN APIKEY SETUP )-----------------------"
+#~ msgstr "-----------------------(OPĆI APIKEY POSTAVKE)--------------------"
+
+#~ msgid "API KEY SETUP:"
+#~ msgstr "API KEY POSTAVKE:"
+
+#~ msgid "TMDB API:"
+#~ msgstr "TMDB API:"
+
+#~ msgid "--Load TMDB Apikey"
+#~ msgstr "--Učitavanje TMDB Apikey"
+
+#~ msgid "--Set TMDB Apikey"
+#~ msgstr "--Podesi TMDB Apikey"
+
+#~ msgid "OMDB API:"
+#~ msgstr "OMDB API:"
+
+#~ msgid "--Load OMDB Apikey"
+#~ msgstr "--Učitavanje OMDB Apikey"
+
+#~ msgid "--Set OMDB Apikey"
+#~ msgstr "--Podesi OMDB Apikey"

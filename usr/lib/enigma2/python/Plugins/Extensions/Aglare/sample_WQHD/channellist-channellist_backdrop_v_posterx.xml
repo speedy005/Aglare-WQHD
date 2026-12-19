@@ -1,0 +1,52 @@
+
+<screen name="ChannelSelection" position="0,0" size="2560,1440" title="Channel Selection" backgroundColor="black" flags="wfNoBorder">
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <panel name="timedate" />
+  <eLabel backgroundColor="buttonsc" cornerRadius="4" position="48,117" size="1187,4" zPosition="99" />
+  <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="4" position="43,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="4" position="456,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,yellow,buttonsc,horizontal" cornerRadius="4" position="869,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,blue,buttonsc,horizontal" cornerRadius="4" position="1283,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="2560,1440" zPosition="-99" />
+  <widget source="Title" render="Label" position="48,43" size="1187,69" font="Regular; 43" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <!--channelselectionmodification/-->
+  <widget name="list" position="48,125" size="1187,1200" serviceItemHeight="67" serviceNumberFont="Regular;40" serviceNameFont="Regular;40" serviceInfoFont="Regular;37" foregroundColor="white" colorServiceDescription="#77ca5b" colorServiceDescriptionSelected="#D3D3D3" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" colorEventProgressbarBorderSelected="white" colorEventProgressbarBorder="white" zPosition="4" transparent="1" halign="left" itemHeight="67" picServiceEventProgressbar="main/chprogressbar.png" progressbarHeight="8" progressBarWidth="133" progressbarBorderWidth="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" backgroundColorMarked="#00131a1d" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" foregroundColorSelected="#32CD32" itemCornerRadius="13" />
+  <!--channelselectionmodification/-->
+  <eLabel name="" position="41,40" size="1201,1303" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" />
+  <widget source="session.CurrentService" render="Label" position="1683,91" size="831,40" font="Regular; 36" borderWidth="1" backgroundColor="background" transparent="1" halign="left" zPosition="30" valign="center" noWrap="1">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="session.VideoPicture" render="Pig" position="1661,125" zPosition="1" size="864,485" backgroundColor="transparent" transparent="0" />
+  <widget source="ServiceEvent" render="Progress" position="1661,625" size="864,13" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" zPosition="33">
+  <convert type="EventTime">Progress</convert>
+</widget>
+  <eLabel name="" position="1639,651" size="908,627" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" />
+  <eLabel name="" position="1280,1293" size="53,53" font="icomoon; 40" text="" halign="center" zPosition="89" transparent="1" />
+  <eLabel name="" position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="OK" />
+  <eLabel name="" position="2211,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="MENU" />
+  <eLabel name="" position="2291,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EPG" />
+  <eLabel name="" position="2371,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="INFO" />
+  <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+  <widget source="ServiceEvent" render="AglareBackdropX" position="1280,165" size="320,173" zPosition="99" cornerRadius="19" />
+  <widget source="ServiceEvent" render="AglareBackdropX" nexts="1" position="1280,392" size="320,173" zPosition="99" cornerRadius="19" />
+  <widget source="ServiceEvent" render="AglareBackdropX" nexts="2" position="1280,619" size="320,173" zPosition="99" cornerRadius="19" />
+  <widget source="ServiceEvent" render="AglareBackdropX" nexts="3" position="1280,845" size="320,173" zPosition="99" cornerRadius="19" />
+  <widget source="ServiceEvent" render="AglareBackdropX" nexts="4" position="1280,1072" size="320,173" zPosition="99" cornerRadius="19" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="19" position="1277,163" size="325,179" zPosition="91" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="19" position="1277,389" size="325,179" zPosition="91" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="19" position="1277,616" size="325,179" zPosition="91" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="19" position="1277,843" size="325,179" zPosition="91" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="19" position="1277,1069" size="325,179" zPosition="91" />
+  <widget source="ServiceEvent" render="Label" position="1347,1293" zPosition="1" size="1183,53" font="Regular; 37" halign="left" backgroundColor="background" transparent="1" valign="center">
+    <convert type="AglareServName2">TransponderInfo</convert>
+  </widget>
+  <widget source="ServiceEvent" render="AglareInfoEvents" display="poster_right" position="1656,717" size="879,547" font="Regular;29" transparent="1" zPosition="5" />
+  <widget source="ServiceEvent" render="AgpStarX" position="1693,669" size="267,27" transparent="1" zPosition="22" />
+  <widget source="ServiceEvent" render="AglareParental" position="2464,656" size="60,60" zPosition="10" transparent="1" alphatest="blend" scale="1" />
+  <widget source="ServiceEvent" render="AglareNxtEvnt" nxtEvents="" snglEvent="0" font="Regular;27" position="1253,131" size="373,32" zPosition="5" backgroundColor="background" transparent="1" />
+  <widget source="ServiceEvent" render="AglareNxtEvnt" nxtEvents="" snglEvent="1" font="Regular;27" position="1253,357" size="373,32" zPosition="5" backgroundColor="background" transparent="1" />
+  <widget source="ServiceEvent" render="AglareNxtEvnt" nxtEvents="" snglEvent="2" font="Regular;27" position="1253,584" size="373,32" zPosition="5" backgroundColor="background" transparent="1" />
+  <widget source="ServiceEvent" render="AglareNxtEvnt" nxtEvents="" snglEvent="3" font="Regular;27" position="1255,811" size="373,32" zPosition="5" backgroundColor="background" transparent="1" />
+  <widget source="ServiceEvent" render="AglareNxtEvnt" nxtEvents="" snglEvent="4" font="Regular;27" position="1253,1037" size="373,32" zPosition="5" backgroundColor="background" transparent="1" />
+</screen>

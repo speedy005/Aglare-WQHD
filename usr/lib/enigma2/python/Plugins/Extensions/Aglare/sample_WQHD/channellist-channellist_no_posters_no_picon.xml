@@ -1,0 +1,52 @@
+
+<screen name="ChannelSelection" position="0,0" size="2560,1440" title="Channel Selection" backgroundColor="black" flags="wfNoBorder">
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <panel name="timedate" />
+  <eLabel backgroundColor="buttonsc" cornerRadius="4" position="48,117" size="1187,4" zPosition="99" />
+  <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="4" position="43,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="4" position="456,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,yellow,buttonsc,horizontal" cornerRadius="4" position="869,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,blue,buttonsc,horizontal" cornerRadius="4" position="1283,1419" size="400,8" zPosition="-11" />
+  <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+  <widget source="ServiceEvent" render="AglareNextEpgInfo2" position="1584,1051" size="933,173" zPosition="3" font="Regular; 35" transparent="1" backgroundColor="background" NumberOfItems="3" timeColor="yellow" />
+  <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="1584,787" size="933,4" zPosition="99" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="2560,1440" zPosition="-99" />
+  <widget source="Title" render="Label" position="48,43" size="1477,69" font="Regular; 43" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <!--channelselectionmodification/-->
+  <widget name="list" position="48,125" size="1475,1200" serviceItemHeight="67" serviceNumberFont="Regular;40" serviceNameFont="Regular;40" serviceInfoFont="Regular;37" foregroundColor="white" colorServiceDescription="#77ca5b" colorServiceDescriptionSelected="#D3D3D3" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" colorEventProgressbarBorderSelected="white" colorEventProgressbarBorder="white" zPosition="4" transparent="1" halign="left" itemHeight="67" picServiceEventProgressbar="main/chprogressbar.png" progressbarHeight="8" progressBarWidth="133" progressbarBorderWidth="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" backgroundColorMarked="#00131a1d" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" foregroundColorSelected="#32CD32" itemCornerRadius="13" />
+  <!--channelselectionmodification/-->
+  <widget source="session.CurrentService" render="Label" position="1584,117" size="933,45" font="Regular; 36" borderWidth="1" backgroundColor="background" transparent="1" halign="center" zPosition="30" valign="center" noWrap="1">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="ServiceEvent" render="Progress" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" position="1584,700" size="933,13" zPosition="8">
+  <convert type="EventTime">Progress</convert>
+</widget>
+  <widget source="ServiceEvent" render="Label" position="1584,725" size="760,53" font="Bold; 36" transparent="1" zPosition="8" valign="center" halign="left" noWrap="1">
+    <convert type="AglareEventName2">CompactTime</convert>
+  </widget>
+  <widget source="ServiceEvent" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="1584,803" size="933,200" halign="left" font="Regular; 37" transparent="1" valign="top" zPosition="99">
+    <convert type="EventName">FullDescription</convert>
+  </widget>
+  <widget source="session.VideoPicture" render="Pig" position="1584,160" zPosition="20" size="933,525" backgroundColor="transparent" transparent="0" />
+  <widget source="ServiceEvent" render="Label" position="1640,1243" zPosition="1" size="880,53" font="Regular; 37" halign="left" backgroundColor="background" transparent="1" valign="center">
+    <convert type="AglareServName2">%O %F %p %Y %f</convert>
+  </widget>
+  <eLabel name="" position="41,40" size="1493,1303" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" />
+  <eLabel backgroundColor="mcolor3,white,horizontal" cornerRadius="4" position="1584,1029" size="380,4" zPosition="99" />
+  <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="2137,1029" size="380,4" zPosition="99" />
+  <widget source="ServiceEvent" render="Label" position="2341,725" size="180,53" halign="right" font="Regular; 36" backgroundColor="background" transparent="1" valign="center" zPosition="10">
+    <convert type="EventTime">Duration</convert>
+    <convert type="ClockToText">InMinutes</convert>
+  </widget>
+  <eLabel name="" position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="OK" />
+  <eLabel name="" position="2211,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="MENU" />
+  <eLabel name="" position="2291,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EPG" />
+  <eLabel name="" position="2371,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="INFO" />
+  <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+  <eLabel name="" position="1964,1003" size="173,53" font="icomoon; 48" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+  <widget source="ServiceEvent" render="Label" position="1627,1301" size="893,45" font="Bold; 37" backgroundColor="background" transparent="1" noWrap="1" zPosition="8" valign="top">
+    <convert type="AglareEventName2">PrimeTimeWithDuration</convert>
+  </widget>
+  <eLabel name="" position="1584,1301" size="40,40" font="icomoon; 32" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+  <eLabel name="" position="1584,1243" size="53,53" font="icomoon; 40" text="" halign="center" zPosition="99" transparent="1" />
+</screen>

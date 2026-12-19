@@ -1,0 +1,119 @@
+
+<screen name="EventView" position="0,0" size="2560,1440" title="Eventview" backgroundColor="background" flags="wfNoBorder">
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <widget name="channel" position="0,0" size="0,0" font="Regular; 27" halign="center" valign="bottom" backgroundColor="background" foregroundColor="white" transparent="1" />
+  <widget name="datetime" position="0,0" size="0,0" font="Regular; 27" halign="center" backgroundColor="background" foregroundColor="white" transparent="1" />
+  <widget name="duration" position="0,0" size="0,0" font="Regular; 27" halign="center" backgroundColor="background" foregroundColor="white" transparent="1" />
+  <panel name="timedate" />
+  <eLabel name="" position="36,40" size="1668,693" zPosition="-91" cornerRadius="27" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="2560,1440" zPosition="-99" />
+  <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+  <widget source="Title" render="Label" position="120,45" size="1151,69" font="Regular; 43" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <widget source="session.VideoPicture" render="Pig" position="1835,147" zPosition="1" size="659,363" backgroundColor="transparent" transparent="0" />
+  <ePixmap pixmap="top_logo.png" position="56,52" size="53,53" alphatest="on" transparent="0" zPosition="98" />
+  <eLabel name="" position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="OK" />
+  <eLabel name="" position="2211,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="MENU" />
+  <eLabel name="" position="2291,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EPG" />
+  <eLabel name="" position="2371,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="INFO" />
+  <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+  <widget source="Event" render="Label" position="2268,613" size="229,40" font="Regular; 35" transparent="1" halign="right" valign="center" zPosition="99" backgroundColor="background">
+    <convert type="EventTime">Duration</convert>
+    <convert type="ClockToText">InMinutes</convert>
+  </widget>
+  <widget source="Event" render="Label" position="1835,613" zPosition="2" size="267,40" font="Regular;35" halign="left" backgroundColor="background" transparent="1" valign="center">
+    <convert type="EventTime">Times</convert>
+    <convert type="ClockToText">Format:%H:%M</convert>
+  </widget>
+  <widget source="Event" render="Progress" position="1835,592" size="659,13" backgroundColor="progbg" cornerRadius="7" zPosition="33" foregroundColor="green,yellow,red,horizontal">
+    <convert type="EventTime">Progress</convert>
+  </widget>
+  <widget source="session.Event_Next" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="43,792" zPosition="2" size="1668,133" font="Regular; 40" halign="left" backgroundColor="background" transparent="1" valign="top">
+    <convert type="EventName">FullDescription</convert>
+  </widget>
+  <widget source="Event" render="speedy_xtraPoster" position="48,120" size="400,600" zPosition="99" cornerRadius="19" />
+  
+  <!-- /* separate -->
+  <widget name="epg_description" position="467,120" size="1227,600" zPosition="1" font="Regular; 40" backgroundColor="background" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" valign="top" halign="center" />
+
+  <widget source="session.Event_Next" render="Label" position="43,733" size="1653,60" halign="left" font="Bold; 48" backgroundColor="background" transparent="1" valign="center" noWrap="1" foregroundColor="white2">
+    <convert type="EventName">Name</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1835,525" size="659,53" font="Regular; 40" borderWidth="1" backgroundColor="background" transparent="1" halign="center" zPosition="5" valign="center" noWrap="1" foregroundColor="white">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <eLabel name="" position="40,931" size="272,405" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel name="" position="320,931" size="272,405" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel name="" position="600,931" size="272,405" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel name="" position="880,931" size="272,405" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel name="" position="1160,931" size="272,405" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel name="" position="1440,931" size="272,405" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  
+  <widget source="Service" render="AglareNextEpgInfo2" position="1759,933" size="773,387" zPosition="3" font="Regular; 35" transparent="1" backgroundColor="background" NumberOfItems="10" timeColor="yellow" />
+  <!--##################-->
+  <widget source="session.CurrentService" render="FixedLabel" position="1835,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="FHD">
+    <convert type="ServiceInfo">VideoWidth</convert>
+    <convert type="ValueRange">1440,1920</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="1835,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="2" text="HD">
+    <convert type="ServiceInfo">VideoWidth</convert>
+    <convert type="ValueRange">1280,1439</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="1835,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="1" text="SD">
+    <convert type="ServiceInfo">VideoWidth</convert>
+    <convert type="ValueRange">0,720</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="1835,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4K">
+    <convert type="ServiceInfo">VideoWidth</convert>
+    <convert type="ValueRange">3440,4096</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="1955,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4:3">
+    <convert type="ServiceInfo">IsNotWidescreen</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="1955,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="16:9">
+    <convert type="ServiceInfo">IsWidescreen</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="2421,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="Hbb">
+    <convert type="ServiceInfo">HasHBBTV</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="2309,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" zPosition="4" font="icomoon; 45" text="">
+    <convert type="ServiceInfo">IsMultichannel</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <eLabel name="" position="2072,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="1" text="FTA" />
+  <widget source="session.CurrentService" render="FixedLabel" position="2072,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+    <convert type="AglareServiceInfoEX">IsCrypted</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <widget source="session.CurrentService" render="FixedLabel" position="2195,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+    <convert type="ServiceInfo">SubtitlesAvailable</convert>
+    <convert type="ConditionalShowHide" />
+  </widget>
+  <eLabel name="" position="2195,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+  <eLabel name="" position="2309,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+  <eLabel name="" position="2421,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+  <widget source="Event" render="speedy_xtraPoster" nexts="1" position="43,933" size="267,400" zPosition="99" cornerRadius="27" />
+  <widget source="Event" render="speedy_xtraPoster" nexts="2" position="323,933" size="267,400" zPosition="99" cornerRadius="27" />
+  <widget source="Event" render="speedy_xtraPoster" nexts="3" position="603,933" size="267,400" zPosition="99" cornerRadius="27" />
+  <widget source="Event" render="speedy_xtraPoster" nexts="4" position="883,933" size="267,400" zPosition="99" cornerRadius="27" />
+  <widget source="Event" render="speedy_xtraPoster" nexts="5" position="1163,933" size="267,400" zPosition="99" cornerRadius="27" />
+  <widget source="Event" render="speedy_xtraPoster" nexts="6" position="1443,933" size="267,400" zPosition="99" cornerRadius="27" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="40,931" size="272,405" zPosition="91" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="320,931" size="272,405" zPosition="91" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="600,931" size="272,405" zPosition="91" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="880,931" size="272,405" zPosition="91" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="1160,931" size="272,405" zPosition="91" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="1440,931" size="272,405" zPosition="91" />
+<eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="19" position="45,117" size="405,605" zPosition="91" />
+  <ePixmap position="467,120" size="1227,600" pixmap="menu/backgtr.png" alphatest="blend" zPosition="-79" cornerRadius="40" />
+  <widget source="Event" render="AglareBackdropX" position="467,120" size="1227,600" alphatest="blend" transparent="1" scale="fill" zPosition="-81" cornerRadius="40" />
+  
+  <eLabel name="" position="1835,712" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+<eLabel backgroundColor="buttonsc" cornerRadius="4" position="48,109" size="1640,4" zPosition="99" />
+</screen>

@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Macedonian <ufo@linux.net.mk>\n"
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "Увезен е клучот %s!"
+
+msgid "1 poster"
+msgstr "1 постер"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Активирајте/деактивирајте го ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Активирајте/деактивирајте го GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Активирајте/деактивирајте го IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Активирајте/деактивирајте го MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Активирајте/деактивирајте PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Активирај/деактивирај го {}"
+
+msgid "Add"
+msgstr "Додадете"
+
+msgid "All png are removed from folder!"
+msgstr "Сите png се отстранети од папката!"
+
+msgid "Automatic"
+msgstr "Автоматски"
+
+msgid "Automatic download of backdrop"
+msgstr "Автоматско преземање на заднината"
+
+msgid "Automatic download of poster"
+msgstr "Автоматско преземање на постер"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Автоматско преземање заднина за омилените настани врз основа на EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Автоматски преземајте постери за омилените настани базирани на EPG"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Backdrop"
+msgstr "Заднина"
+
+msgid "Backdrop download error: {}"
+msgstr "Грешка за преземање заднина: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Црното"
+
+msgid "Blue"
+msgstr "Сина"
+
+msgid "Brown"
+msgstr "Браун"
+
+msgid "Cancel"
+msgstr "Откажи"
+
+msgid "Channel Description Color:"
+msgstr "Опис на каналот Боја:"
+
+msgid "Channel Foreground Color:"
+msgstr "Боја на преден план на каналот:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Избран канал Опис Боја:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Избрана боја на преден план на каналот:"
+
+msgid "ChannelSelection Style:"
+msgstr "Стил на избор на канал:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "ChannelSelection_4_Постери_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "ChannelSelection_6_Постери_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_Постери"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Градот"
+
+msgid "Color Style:"
+msgstr "Стил на боја:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Конфигурирајте го времето на одложување (во минути) пред да започнете со автоматско преземање на постер"
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Алатка за приспособување за %s Skin"
+
+msgid "Dark Green"
+msgstr "Темно зелена"
+
+msgid "Default"
+msgstr "Стандардно"
+
+msgid "Del Line"
+msgstr "Дел Лајн"
+
+msgid "Delete"
+msgstr "Избриши"
+
+msgid "Download error: {}"
+msgstr "Грешка во преземањето: {}"
+
+msgid "Download in progress"
+msgstr "Преземањето е во тек"
+
+msgid "Download now backdrop"
+msgstr "Преземи сега заднина"
+
+msgid "Download now poster"
+msgstr "Преземи сега постер"
+
+msgid "Downloading Aglare..."
+msgstr "Се презема Aglare..."
+
+msgid "Edit"
+msgstr "Уреди"
+
+msgid "Enable Display Genre icons:"
+msgstr "Овозможи икони за жанрот на приказ:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Овозможи Прикажи инфо-настани:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Овозможи Display XMC постер:"
+
+msgid "Enable Parental Icons:"
+msgstr "Овозможи родителски икони:"
+
+msgid "Enable Rating Star:"
+msgstr "Овозможи Ѕвезда за оценување:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Овозможете или оневозможете кеширање за време на преземањето настани за да ги забрзате повторените пребарувања."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Овозможете прикажување на проширени информации за настанот, вклучувајќи целосна актерска екипа, екипа, детали за заплетот и други метаподатоци, во виџетот за информации."
+
+msgid "Error downloading files!"
+msgstr "Грешка при преземање датотеки!"
+
+msgid "Error loading: {}"
+msgstr "Грешка при вчитување: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Грешка {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Грешка: {}"
+
+msgid "EventView Style:"
+msgstr "Стил на EventView:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Постери"
+
+msgid "EventView_NO_Posters"
+msgstr "EventView_NO_Постери"
+
+msgid "Exit"
+msgstr "Излезете"
+
+msgid "File Commander - Addon"
+msgstr "Командант на датотеки - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Датотеката {} не е пронајдена или празна"
+
+msgid "Green"
+msgstr "Зелена"
+
+msgid "Greta"
+msgstr "Грета"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Да се ​​увезе клучот {0} од {1}?"
+
+msgid "Info..."
+msgstr "Информации..."
+
+msgid "InfoBar Date:"
+msgstr "Датум на Infobar:"
+
+msgid "InfoBar ECM:"
+msgstr "Инфобар ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Стил на лента со информации:"
+
+msgid "InfoBar Weather:"
+msgstr "Времето на InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Инфобар_Датум"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNВремето"
+
+msgid "Infobar_NO_Date"
+msgstr "Инфолента_NO_Датум"
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "Инс линија"
+
+msgid "Installing updates..."
+msgstr "Се инсталираат ажурирања..."
+
+msgid "Key empty"
+msgstr "Клучот празен"
+
+msgid "Key {} successfully loaded!"
+msgstr "Клучот {} е успешно вчитан!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Светлосива"
+
+msgid "LimeGreen"
+msgstr "Вар-зелена"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Вчитај од /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Локалната верзија ({}) е понова од верзијата на серверот ({})."
+
+msgid "Location code"
+msgstr "Код на локација"
+
+msgid "MSN location search result"
+msgstr "Резултат од пребарувањето локација на МСН"
+
+msgid "MV Boli"
+msgstr "МВ Боли"
+
+msgid "Magenta"
+msgstr "Магента"
+
+msgid "Mint"
+msgstr "Нане"
+
+msgid "No active providers enabled"
+msgstr "Нема овозможени активни провајдери"
+
+msgid "OFF"
+msgstr "ИСКЛУЧЕНО"
+
+msgid "OK"
+msgstr "Во ред"
+
+msgid "OMDB Only"
+msgstr "Само OMDB"
+
+msgid "ON"
+msgstr "ВКЛУЧЕНО"
+
+msgid "Off"
+msgstr "Исклучено"
+
+msgid "Orange"
+msgstr "Портокалова"
+
+msgid "Personal API key for {}"
+msgstr "Личен API клуч за {}"
+
+msgid "Pink"
+msgstr "Розова"
+
+msgid "Please enter a valid city name."
+msgstr "Внесете важечко име на градот."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Внесете важечки код за локација за градот."
+
+msgid "Poster download error: {}"
+msgstr "Грешка во преземањето на постер: {}"
+
+msgid "Purple"
+msgstr "Виолетова"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Навистина да се избрише овој запис за WeatherPlugin?"
+
+msgid "Red"
+msgstr "Црвено"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Отстрани ги сите png (постер - заднина) (Во ред)"
+
+msgid "Restart GUI now?"
+msgstr "Да се ​​рестартира GUI сега?"
+
+msgid "Save"
+msgstr "Зачувај"
+
+msgid "Search Code"
+msgstr "Код за пребарување"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Втора Infobar_MSNВремето"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Втора информативна лента_НЕ_Времето"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Втора Infobar_OAWWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Стил на SecondInfobar:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Времето на SecondInfobar:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Светло за кориснички интерфејс на Segoe"
+
+msgid "Select Your Font:"
+msgstr "Изберете го вашиот фонт:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Поставете го времето на нашата минута за преземање заднина"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Поставете време на нашата - минута за преземање постер"
+
+msgid "Settings Apikey Server"
+msgstr "Поставки Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Поставете информации за кожата Aglare"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Прикажи икони што го претставуваат жанрот на секој настан (на пр. акција, комедија, драма)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Прикажи ги иконите за родителско водство за настани за да укаже на оцена на содржината и соодветноста на возраста."
+
+msgid "Show poster from movie in local folder"
+msgstr "Прикажи постер од филмот во локална папка"
+
+msgid "Sienna"
+msgstr "Сиена"
+
+msgid "Skin Style:"
+msgstr "Стил на кожа:"
+
+msgid "SnowWhite"
+msgstr "Снежана"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Започнете со преземање заднина веднаш"
+
+msgid "Start downloading poster immediately"
+msgstr "Започнете со преземање на постер веднаш"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Стил 2"
+
+msgid "Style3"
+msgstr "Стил 3"
+
+msgid "Style4"
+msgstr "Стил 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Поддршка за E2iplayer Skins:"
+
+msgid "System"
+msgstr "Систем"
+
+msgid "TMDB Only"
+msgstr "Само TMDB"
+
+msgid "Teal"
+msgstr "ТЕАЛ"
+
+msgid "The file %s is empty."
+msgstr "Датотеката %s е празна."
+
+msgid "The file %s was not found."
+msgstr "Датотеката %s не беше пронајдена."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Оваа операција овозможува прикажување на ѕвезди за оценување за настани, врз основа на избраниот извор на оценување."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Оваа операција ги отстранува сите png од уредот со папка (Постер-Заднина)"
+
+msgid "Tomato"
+msgstr "Домати"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Ажурирање на URL-то што не е иницијализирано, прво отворете го приклучокот еднаш од менито Приклучоци."
+
+msgid "Update check failed: {}"
+msgstr "Проверката за ажурирање не успеа: {}"
+
+msgid "Update package not found!"
+msgstr "Пакетот за ажурирање не е пронајден!"
+
+msgid "VolumeBar Style:"
+msgstr "Стил на лента за јачина на звук:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Уреди запис"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Список на записи"
+
+msgid "White"
+msgstr "Бело"
+
+msgid "YellowGreen"
+msgstr "ЖолтоЗелена"
+
+msgid "You already have the latest version ({})."
+msgstr "Веќе ја имате најновата верзија ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Треба да внесете важечко име на градот пред да можете да го барате кодот на локацијата."
+
+msgid "imperial system"
+msgstr "царски систем"
+
+msgid "metric system"
+msgstr "метрички систем"
+
+msgid "play/show Files"
+msgstr "репродуцирај/прикажи Датотеки"
+
+msgid "volume2"
+msgstr "волумен2"

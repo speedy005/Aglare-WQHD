@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:27+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Esperanto <translation-team-eo@lists.sourceforge.net>\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s key imported!"
+msgstr "%s ŝlosilo importita!"
+
+msgid "1 poster"
+msgstr "1 afiŝo"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktivigi/Malaktivigi ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktivigi/Malaktivigi GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktivigi/Malaktivigi IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktivigi/Malaktivigi MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktivigi/Malaktivigi PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktivigi/Malaktivigi {}"
+
+msgid "Add"
+msgstr "Aldoni"
+
+msgid "All png are removed from folder!"
+msgstr "Ĉiuj png estas forigitaj el dosierujo!"
+
+msgid "Automatic"
+msgstr "Aŭtomata"
+
+msgid "Automatic download of backdrop"
+msgstr "Aŭtomata elŝuto de fono"
+
+msgid "Automatic download of poster"
+msgstr "Aŭtomata elŝuto de afiŝo"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Aŭtomate alportu fonon por plej ŝatataj eventoj bazitaj sur EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Aŭtomate alportu afiŝojn por plej ŝatataj eventoj bazitaj sur EPG"
+
+msgid "Back"
+msgstr "Reen"
+
+msgid "Backdrop"
+msgstr "Fono"
+
+msgid "Backdrop download error: {}"
+msgstr "Eraro pri elŝuto de fono: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Nigra"
+
+msgid "Blue"
+msgstr "Blua"
+
+msgid "Brown"
+msgstr "Bruna"
+
+msgid "Cancel"
+msgstr "Nuligi"
+
+msgid "Channel Description Color:"
+msgstr "Kanala Priskribo Koloro:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanala Malantaŭa Koloro:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Kanalo Elektita Priskribo Koloro:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Kanalo Elektita Malfono Koloro:"
+
+msgid "ChannelSelection Style:"
+msgstr "Stilo de Elekto de Kanalo:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "ChannelSelection_4_Afiŝoj_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "ChannelSelection_6_Afiŝoj_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_Afiŝoj"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Urbo"
+
+msgid "Color Style:"
+msgstr "Kolora Stilo:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Agordu la prokrastan tempon (en minutoj) antaŭ ol komenci la aŭtomatan elŝuton de afiŝoj"
+
+msgid "Crimson"
+msgstr "Purpura"
+
+msgid "Customization tool for %s Skin"
+msgstr "Agorda ilo por %s Haŭto"
+
+msgid "Dark Green"
+msgstr "Malhela Verdo"
+
+msgid "Default"
+msgstr "Defaŭlte"
+
+msgid "Del Line"
+msgstr "Del Linio"
+
+msgid "Delete"
+msgstr "Forigi"
+
+msgid "Download error: {}"
+msgstr "Elŝuta eraro: {}"
+
+msgid "Download in progress"
+msgstr "Elŝuto en progreso"
+
+msgid "Download now backdrop"
+msgstr "Elŝutu nun fonon"
+
+msgid "Download now poster"
+msgstr "Elŝutu nun afiŝon"
+
+msgid "Downloading Aglare..."
+msgstr "Elŝutante Glare..."
+
+msgid "Edit"
+msgstr "Redakti"
+
+msgid "Enable Display Genre icons:"
+msgstr "Ebligu Montraj Ĝenraj ikonoj:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Ebligu Vidigajn InfoEventojn:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Ebligu Display XMC-Afiŝon:"
+
+msgid "Enable Parental Icons:"
+msgstr "Ebligu Gepatrajn Ikonojn:"
+
+msgid "Enable Rating Star:"
+msgstr "Ebligi Taksan Stelon:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Ebligu aŭ malŝaltu kaŝmemoron dum evento-elŝuto por akceli ripetajn serĉojn."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Ebligu la montradon de plilongigitaj evento-informoj, inkluzive de plena rolantaro, skipo, intrigo-detaloj kaj aliaj metadatenoj, en la informa fenestraĵo."
+
+msgid "Error downloading files!"
+msgstr "Eraro dum elŝuto de dosieroj!"
+
+msgid "Error loading: {}"
+msgstr "Eraro dum ŝarĝo: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Eraro {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Eraro: {}"
+
+msgid "EventView Style:"
+msgstr "EventView Stilo:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Afiŝoj"
+
+msgid "EventView_NO_Posters"
+msgstr "EventView_NO_Afiŝoj"
+
+msgid "Exit"
+msgstr "Eliro"
+
+msgid "File Commander - Addon"
+msgstr "Dosiera Komandanto - Aldono"
+
+msgid "File {} not found or empty"
+msgstr "Dosiero {} ne trovita aŭ malplena"
+
+msgid "Green"
+msgstr "Verda"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Ĉu importi ŝlosilon {0} el {1}?"
+
+msgid "Info..."
+msgstr "Informoj..."
+
+msgid "InfoBar Date:"
+msgstr "InfoBar Dato:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "InfoBar Stilo:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Vetero:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Infobaro_Dato"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNMtetero"
+
+msgid "Infobar_NO_Date"
+msgstr "Infobar_NO_Dato"
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobar_NE_Vetero"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "Ins Linio"
+
+msgid "Installing updates..."
+msgstr "Instalante ĝisdatigojn..."
+
+msgid "Key empty"
+msgstr "Ŝlosilo malplena"
+
+msgid "Key {} successfully loaded!"
+msgstr "Ŝlosilo {} sukcese ŝargita!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Helgriza"
+
+msgid "LimeGreen"
+msgstr "Kalkverda"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Ŝarĝu el /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Loka konstruo ({}) estas pli nova ol servila konstruo ({})."
+
+msgid "Location code"
+msgstr "Lokkodo"
+
+msgid "MSN location search result"
+msgstr "MSN-loka serĉrezulto"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Mento"
+
+msgid "No active providers enabled"
+msgstr "Neniuj aktivaj provizantoj ebligitaj"
+
+msgid "OFF"
+msgstr ""
+
+msgid "OK"
+msgstr "Bone"
+
+msgid "OMDB Only"
+msgstr "Nur OMDB"
+
+msgid "ON"
+msgstr ""
+
+msgid "Off"
+msgstr "Malŝaltita"
+
+msgid "Orange"
+msgstr "Oranĝo"
+
+msgid "Personal API key for {}"
+msgstr "Persona API-ŝlosilo por {}"
+
+msgid "Pink"
+msgstr "Rozkolora"
+
+msgid "Please enter a valid city name."
+msgstr "Bonvolu enigi validan urbonomon."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Bonvolu enigi validan lokkodon por la urbo."
+
+msgid "Poster download error: {}"
+msgstr "Eraro elŝuta afiŝo: {}"
+
+msgid "Purple"
+msgstr "Purpuro"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Ĉu vere forigi ĉi tiun eniron de WeatherPlugin?"
+
+msgid "Red"
+msgstr "Ruĝa"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Forigi ĉion png (afiŝo - fono) (Bone)"
+
+msgid "Restart GUI now?"
+msgstr "Rekomenci GUI nun?"
+
+msgid "Save"
+msgstr "Konservu"
+
+msgid "Search Code"
+msgstr "Serĉu Kodon"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Dua Infobar_MSNMeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Dua Infobar_NE_Vetero"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Dua Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Dua Infobar Stilo:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Vetero:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "Dua Infobar Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Segoe UI lumo"
+
+msgid "Select Your Font:"
+msgstr "Elektu Vian Tiparon:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Agordu Tempon nian - minuton por elŝuto de Fono"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Agordu Tempon nian - minuton por elŝuto de Afiŝo"
+
+msgid "Settings Apikey Server"
+msgstr "Agordoj Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Agordu Aglare Haŭtajn Informojn"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Montru ikonojn reprezentantajn la ĝenron de ĉiu okazaĵo (ekz., ago, komedio, dramo)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Montru gepatran gvidikonojn pri eventoj por indiki enhavan takson kaj aĝtaŭgecon."
+
+msgid "Show poster from movie in local folder"
+msgstr "Montru afiŝon de filmo en loka dosierujo"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Haŭta Stilo:"
+
+msgid "SnowWhite"
+msgstr "Neĝulino"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Komencu elŝuti fonon tuj"
+
+msgid "Start downloading poster immediately"
+msgstr "Komencu elŝuti afiŝon tuj"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Stilo 2"
+
+msgid "Style3"
+msgstr "Stilo3"
+
+msgid "Style4"
+msgstr "Stilo4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Subteno E2iplayer Haŭtoj:"
+
+msgid "System"
+msgstr "Sistemo"
+
+msgid "TMDB Only"
+msgstr "TMDB Nur"
+
+msgid "Teal"
+msgstr "Kreko"
+
+msgid "The file %s is empty."
+msgstr "La dosiero %s estas malplena."
+
+msgid "The file %s was not found."
+msgstr "La dosiero %s ne estis trovita."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ĉi tiu operacio ebligas la montradon de taksaj steloj por eventoj, surbaze de la elektita taksa fonto."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ĉi tiu operacio forigas ĉiujn png de dosierujo (Afiŝo-Fono)"
+
+msgid "Tomato"
+msgstr ""
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Ĝisdatigi URL ne pravigita unue malfermu la kromprogramon unufoje el la menuo Kromaĵoj."
+
+msgid "Update check failed: {}"
+msgstr "Ĝisdatiga kontrolo malsukcesis: {}"
+
+msgid "Update package not found!"
+msgstr "Ĝisdatigpakaĵo ne trovita!"
+
+msgid "VolumeBar Style:"
+msgstr "Stilo de VolumeBaro:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Redaktu Eniron"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Listo de Enskriboj"
+
+msgid "White"
+msgstr "Blanka"
+
+msgid "YellowGreen"
+msgstr "Flavverda"
+
+msgid "You already have the latest version ({})."
+msgstr "Vi jam havas la lastan version ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Vi devas enigi validan urbonomon antaŭ ol vi povas serĉi la lokkodon."
+
+msgid "imperial system"
+msgstr "imperia sistemo"
+
+msgid "metric system"
+msgstr "metrika sistemo"
+
+msgid "play/show Files"
+msgstr "ludi/montri dosierojn"
+
+msgid "volume2"
+msgstr "volumo 2"

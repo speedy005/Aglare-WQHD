@@ -1,0 +1,88 @@
+  
+<!--###weather###-->
+  <widget render="MSNWeatherPixmap" position="589,53" size="80,80" source="session.MSNWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+  <convert type="MSNWeather">weathericon,day1,/usr/share/enigma2/Aglare-WQHD/weather_icons/,png</convert>
+</widget>
+  <widget backgroundColor="background" font="Regular; 35" render="Label" noWrap="1" position="29,53" size="260,80" source="session.MSNWeather" zPosition="2" halign="center" valign="center" transparent="1" foregroundColor="white">
+  <convert type="MSNWeather">city</convert>
+</widget>
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="667,53" render="Label" size="240,37" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">temperature_text,day1</convert>
+</widget>
+  <widget render="MSNWeatherPixmap" position="989,53" size="80,80" source="session.MSNWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+  <convert type="MSNWeather">weathericon,day2,/usr/share/enigma2/Aglare-WQHD/weather_icons/,png</convert>
+</widget>
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="1067,53" render="Label" size="240,37" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">temperature_text,day2</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1057,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_high,day2</convert>
+</widget>
+  <widget render="MSNWeatherPixmap" position="1389,53" size="80,80" source="session.MSNWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+  <convert type="MSNWeather">weathericon,day3,/usr/share/enigma2/Aglare-WQHD/weather_icons/,png</convert>
+</widget>
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="1467,53" render="Label" size="240,37" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">temperature_text,day3</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1457,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_high,day3</convert>
+</widget>
+  <widget render="MSNWeatherPixmap" position="1789,53" size="80,80" source="session.MSNWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+  <convert type="MSNWeather">weathericon,day4,/usr/share/enigma2/Aglare-WQHD/weather_icons/,png</convert>
+</widget>
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="1867,53" render="Label" size="240,37" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">temperature_text,day4</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1857,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_high,day4</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="507,79" size="80,32" source="session.MSNWeather" zPosition="9" halign="center" transparent="1">
+  <convert type="MSNWeather">weekshortday,day1</convert>
+</widget>
+  <eLabel name="" position="507,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+  <eLabel name="" position="907,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+  <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="907,79" size="80,32" source="session.MSNWeather" zPosition="9" halign="center" transparent="1">
+  <convert type="MSNWeather">weekshortday,day2</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="1307,79" size="80,32" source="session.MSNWeather" zPosition="9" halign="center" transparent="1">
+  <convert type="MSNWeather">weekshortday,day3</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="1707,79" size="80,32" source="session.MSNWeather" zPosition="9" halign="center" transparent="1">
+  <convert type="MSNWeather">weekshortday,day4</convert>
+</widget>
+  <eLabel name="" position="1307,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+  <eLabel name="" position="1707,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1177,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_low,day2</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1577,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_low,day3</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1977,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_low,day4</convert>
+</widget>
+  <eLabel name="" position="1161,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+  <eLabel name="" position="1561,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+  <eLabel name="" position="1961,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+  <eLabel name="" position="371,96" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="400,96" render="Label" size="59,32" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">humidity</convert>
+</widget>
+  <eLabel name="" position="443,96" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="472,96" render="Label" size="32,32" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">winddisplay</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="657,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_high,day1</convert>
+</widget>
+  <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="777,96" size="120,37" source="session.MSNWeather" transparent="1" zPosition="8" halign="center">
+  <convert type="MSNWeather">temperature_low,day1</convert>
+</widget>
+  <eLabel name="" position="761,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+  <panel name="AglareWeathersecondinfobar_secondinfobar_MSNweather" />
+  <widget render="MSNWeatherPixmap" position="293,52" size="80,80" source="session.MSNWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+  <convert type="MSNWeather">weathericon,current,/usr/share/enigma2/Aglare-WQHD/weather_icons/,png</convert>
+</widget>
+  <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="373,53" render="Label" size="80,37" source="session.MSNWeather" transparent="1" valign="center" zPosition="3">
+  <convert type="MSNWeather">temperature_current</convert>
+</widget>

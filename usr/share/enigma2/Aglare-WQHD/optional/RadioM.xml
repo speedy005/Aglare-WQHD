@@ -1,0 +1,6 @@
+<skin>
+  <screen name="AglareOptionalRadioM" flags="wfNoBorder">
+    <ePixmap position="0,907" size="2560,533" scale="1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/80bar.png" alphatest="off" zPosition="-1" />
+    <widget conditional="back" name="back" position="0,0" size="2560,1440" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/foreg.jpg" scale="1" zPosition="-2" />
+  </screen>
+</skin>

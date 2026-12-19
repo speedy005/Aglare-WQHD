@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Turkish <gnome-turk@gnome.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s key imported!"
+msgstr "%s anahtarı içe aktarıldı!"
+
+msgid "1 poster"
+msgstr ""
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA'yı Etkinleştir/Devre Dışı Bırak"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE'ı Etkinleştir/Devre Dışı Bırak"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB'yi Etkinleştir/Devre Dışı Bırak"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOV'u Etkinleştirme/Devre Dışı Bırakma"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMETV'yi Etkinleştir/Devre Dışı Bırak"
+
+msgid "Activate/Deactivate {}"
+msgstr "{} Etkinleştir/Devre Dışı Bırak"
+
+msgid "Add"
+msgstr "Eklemek"
+
+msgid "All png are removed from folder!"
+msgstr "Tüm png klasörden kaldırıldı!"
+
+msgid "Automatic"
+msgstr "Otomatik"
+
+msgid "Automatic download of backdrop"
+msgstr "Arka planın otomatik indirilmesi"
+
+msgid "Automatic download of poster"
+msgstr "Posterin otomatik indirilmesi"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "EPG'ye dayalı favori etkinlikler için arka planı otomatik olarak getir"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "EPG'ye dayalı olarak favori etkinliklere ait posterleri otomatik olarak getir"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Backdrop"
+msgstr "Arka plan"
+
+msgid "Backdrop download error: {}"
+msgstr "Arka plan indirme hatası: {}"
+
+msgid "BebasNeue"
+msgstr "ÜcretsizNeue"
+
+msgid "Black"
+msgstr "Siyah"
+
+msgid "Blue"
+msgstr "Mavi"
+
+msgid "Brown"
+msgstr "Kahverengi"
+
+msgid "Cancel"
+msgstr "İptal etmek"
+
+msgid "Channel Description Color:"
+msgstr "Kanal Açıklaması Renk:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanal Ön Plan Rengi:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Seçilen Kanal Açıklama Renk:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Seçilen Kanal Ön Plan Rengi:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanal Seçim Stili:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Şehir"
+
+msgid "Color Style:"
+msgstr "Renk Stili:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Otomatik poster indirmeye başlamadan önce gecikme süresini (dakika cinsinden) yapılandırın"
+
+msgid "Crimson"
+msgstr "Kızıl"
+
+msgid "Customization tool for %s Skin"
+msgstr "%s Görünümü için özelleştirme aracı"
+
+msgid "Dark Green"
+msgstr "Koyu Yeşil"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Del Line"
+msgstr "Del Hattı"
+
+msgid "Delete"
+msgstr "Silmek"
+
+msgid "Download error: {}"
+msgstr "İndirme hatası: {}"
+
+msgid "Download in progress"
+msgstr "İndirme işlemi devam ediyor"
+
+msgid "Download now backdrop"
+msgstr "Şimdi arka planı indirin"
+
+msgid "Download now poster"
+msgstr "Şimdi posteri indir"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare indiriliyor..."
+
+msgid "Edit"
+msgstr "Düzenlemek"
+
+msgid "Enable Display Genre icons:"
+msgstr "Görüntüleme Türü simgelerini etkinleştirin:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "InfoEvents'i Görüntülemeyi Etkinleştir:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "XMC Posterini Görüntülemeyi Etkinleştir:"
+
+msgid "Enable Parental Icons:"
+msgstr "Ebeveyn Simgelerini Etkinleştir:"
+
+msgid "Enable Rating Star:"
+msgstr "Derecelendirme Yıldızını Etkinleştir:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Tekrarlanan aramaları hızlandırmak için etkinlik indirme sırasında önbelleğe almayı etkinleştirin veya devre dışı bırakın."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Bilgi widget'ında tüm oyuncular, ekip, olay örgüsü ayrıntıları ve diğer meta veriler dahil olmak üzere genişletilmiş etkinlik bilgilerinin görüntülenmesini etkinleştirin."
+
+msgid "Error downloading files!"
+msgstr "Dosyalar indirilirken hata oluştu!"
+
+msgid "Error loading: {}"
+msgstr "Yükleme hatası: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Hata {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Hata: {}"
+
+msgid "EventView Style:"
+msgstr "Olay Görünümü Stili:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Çıkış"
+
+msgid "File Commander - Addon"
+msgstr "Dosya Komutanı - Eklenti"
+
+msgid "File {} not found or empty"
+msgstr "{} dosyası bulunamadı veya boş"
+
+msgid "Green"
+msgstr "Yeşil"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "{0} anahtarı {1} cihazından içe aktarılsın mı?"
+
+msgid "Info..."
+msgstr "Bilgi..."
+
+msgid "InfoBar Date:"
+msgstr "Bilgi Çubuğu Tarihi:"
+
+msgid "InfoBar ECM:"
+msgstr "Bilgi Çubuğu ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr "Bilgi Çubuğu PosteriX:"
+
+msgid "InfoBar Style:"
+msgstr "Bilgi Çubuğu Stili:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Hava Durumu:"
+
+msgid "InfoBar Xtraevent:"
+msgstr "InfoBar Xtra etkinliği:"
+
+msgid "Infobar_Date"
+msgstr "Bilgi Çubuğu_Tarihi"
+
+msgid "Infobar_MSNWeather"
+msgstr "Bilgi Çubuğu_MSNHava Durumu"
+
+msgid "Infobar_NO_Date"
+msgstr "Bilgi Çubuğu_NO_Date"
+
+msgid "Infobar_NO_Weather"
+msgstr "Bilgi Çubuğu_NO_Hava Durumu"
+
+msgid "Infobar_OAWeather"
+msgstr "Bilgi Çubuğu_OAHava Durumu"
+
+msgid "Ins Line"
+msgstr "Ins Hattı"
+
+msgid "Installing updates..."
+msgstr "Güncelleştirmeler yükleniyor..."
+
+msgid "Key empty"
+msgstr "Anahtar boş"
+
+msgid "Key {} successfully loaded!"
+msgstr "Anahtar {} başarıyla yüklendi!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtboldNormal"
+
+msgid "LightGray"
+msgstr "AçıkGri"
+
+msgid "LimeGreen"
+msgstr "limon yeşili"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "/tmp/{}key.txt dosyasından yükle"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Yerel yapı ({}), sunucu yapısından ({}) daha yenidir."
+
+msgid "Location code"
+msgstr "Konum kodu"
+
+msgid "MSN location search result"
+msgstr "MSN konum arama sonucu"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr "Macenta"
+
+msgid "Mint"
+msgstr "Nane"
+
+msgid "No active providers enabled"
+msgstr "Etkin sağlayıcı yok"
+
+msgid "OFF"
+msgstr "KAPALI"
+
+msgid "OK"
+msgstr "TAMAM"
+
+msgid "OMDB Only"
+msgstr "Yalnızca OMDB"
+
+msgid "ON"
+msgstr "AÇIK"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Orange"
+msgstr "Turuncu"
+
+msgid "Personal API key for {}"
+msgstr "{} için kişisel API anahtarı"
+
+msgid "Pink"
+msgstr "Pembe"
+
+msgid "Please enter a valid city name."
+msgstr "Lütfen geçerli bir şehir adı girin."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Lütfen şehir için geçerli bir konum kodu girin."
+
+msgid "Poster download error: {}"
+msgstr "Poster indirme hatası: {}"
+
+msgid "Purple"
+msgstr "Mor"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Bu WeatherPlugin Girişi gerçekten silinsin mi?"
+
+msgid "Red"
+msgstr "Kırmızı"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Tüm png'leri (poster - arka plan) kaldır (Tamam)"
+
+msgid "Restart GUI now?"
+msgstr "GUI şimdi yeniden başlatılsın mı?"
+
+msgid "Save"
+msgstr "Kaydetmek"
+
+msgid "Search Code"
+msgstr "Arama Kodu"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "İkinci Bilgi Çubuğu_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "İkinci Bilgi Çubuğu_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "İkinci Bilgi Çubuğu_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr "İkinci Bilgi Çubuğu Posterix:"
+
+msgid "SecondInfobar Style:"
+msgstr "İkinci Bilgi Çubuğu Stili:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Hava Durumu:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe kullanıcı arayüzü ışığı"
+
+msgid "Select Your Font:"
+msgstr "Yazı Tipinizi Seçin:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Arka Plan indirme için Saatimizi - dakikamızı ayarlayın"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Poster indirmek için Saatimizi - dakikamızı ayarlayın"
+
+msgid "Settings Apikey Server"
+msgstr "Ayarlar Apikey Sunucusu"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Aglare Cilt Bilgilerini Kur"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Her etkinliğin türünü temsil eden simgeleri gösterin (ör. aksiyon, komedi, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "İçerik derecelendirmesini ve yaşa uygunluğunu belirtmek için etkinliklerde ebeveyn rehberliği simgelerini gösterin."
+
+msgid "Show poster from movie in local folder"
+msgstr "Yerel klasördeki film posterini göster"
+
+msgid "Sienna"
+msgstr "Siena"
+
+msgid "Skin Style:"
+msgstr "Cilt Stili:"
+
+msgid "SnowWhite"
+msgstr "Karbeyaz"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Arka planı hemen indirmeye başlayın"
+
+msgid "Start downloading poster immediately"
+msgstr "Posteri hemen indirmeye başlayın"
+
+msgid "SteelBlue"
+msgstr "ÇelikMavi"
+
+msgid "Style2"
+msgstr "Stil2"
+
+msgid "Style3"
+msgstr "Stil3"
+
+msgid "Style4"
+msgstr "Stil4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "E2iplayer Kaplamalarını Destekleyin:"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "TMDB Only"
+msgstr "Yalnızca TMDB"
+
+msgid "Teal"
+msgstr "turkuaz"
+
+msgid "The file %s is empty."
+msgstr "%s dosyası boş."
+
+msgid "The file %s was not found."
+msgstr "%s dosyası bulunamadı."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Bu işlem, seçilen derecelendirme kaynağına göre etkinlikler için derecelendirme yıldızlarının görüntülenmesini sağlar."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Bu işlem, klasör aygıtındaki tüm png'leri kaldırır (Poster-Arka Plan)"
+
+msgid "Tomato"
+msgstr "Domates"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Güncelleme URL'si başlatılmadı, önce Eklentiler menüsünden eklentiyi bir kez açın."
+
+msgid "Update check failed: {}"
+msgstr "Güncelleme kontrolü başarısız oldu: {}"
+
+msgid "Update package not found!"
+msgstr "Güncelleme paketi bulunamadı!"
+
+msgid "VolumeBar Style:"
+msgstr "Hacim Çubuğu Stili:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "Hava Durumu Eklentisi: Girişi Düzenle"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Giriş Listesi"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "YellowGreen"
+msgstr "SarıYeşil"
+
+msgid "You already have the latest version ({})."
+msgstr "Zaten en son sürüme ({}) sahipsiniz."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Konum kodunu arayabilmeniz için önce geçerli bir şehir adı girmeniz gerekir."
+
+msgid "imperial system"
+msgstr "imparatorluk sistemi"
+
+msgid "metric system"
+msgstr "metrik sistem"
+
+msgid "play/show Files"
+msgstr "Dosyaları oynat/göster"
+
+msgid "volume2"
+msgstr "cilt2"

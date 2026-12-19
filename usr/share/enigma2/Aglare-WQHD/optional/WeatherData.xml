@@ -1,0 +1,303 @@
+<skin>
+  <screen name="AglareWeatherSkinSecondInfoBar" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="376,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,day1</convert>
+    </widget>
+    <widget backgroundColor="background" font="Bold; 35" render="Label" noWrap="1" position="29,53" size="260,80" source="session.OAWeather" zPosition="2" halign="center" valign="center" transparent="1" foregroundColor="yellow">
+    <convert type="OAWeather">city</convert>
+    </widget>
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="greenfont" halign="center" position="453,41" render="Label" size="240,67" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day1</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="989,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,day2</convert>
+    </widget>
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="greenfont" halign="center" position="1067,41" render="Label" size="240,67" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day2</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="1057,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="blue">
+    <convert type="OAWeather">temperature_high,day2</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="1389,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,day3</convert>
+    </widget>
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="greenfont" halign="center" position="1467,41" render="Label" size="240,67" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day3</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="1457,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="blue">
+    <convert type="OAWeather">temperature_high,day3</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="1789,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,day4</convert>
+    </widget>
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="greenfont" halign="center" position="1867,43" render="Label" size="240,67" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day4</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="1857,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="blue">
+    <convert type="OAWeather">temperature_high,day4</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" render="Label" position="293,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1" foregroundColor="red">
+    <convert type="OAWeather">weekshortday,day1</convert>
+    </widget>
+    <eLabel name="" position="293,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <eLabel name="" position="907,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" render="Label" position="907,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1" foregroundColor="red">
+    <convert type="OAWeather">weekshortday,day2</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" render="Label" position="1307,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1" foregroundColor="red">
+    <convert type="OAWeather">weekshortday,day3</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" render="Label" position="1707,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1" foregroundColor="red">
+    <convert type="OAWeather">weekshortday,day4</convert>
+    </widget>
+    <eLabel name="" position="1307,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <eLabel name="" position="1707,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="1177,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="red">
+    <convert type="OAWeather">temperature_low,day2</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="1577,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="red">
+    <convert type="OAWeather">temperature_low,day3</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="1977,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="red">
+    <convert type="OAWeather">temperature_low,day4</convert>
+    </widget>
+    <eLabel name="" position="1161,107" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <eLabel name="" position="1561,107" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <eLabel name="" position="1961,107" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <eLabel name="" position="696,56" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="yellow" halign="left" position="728,56" render="Label" size="67,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">humidity</convert>
+    </widget>
+    <eLabel name="" position="800,56" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="greenfont" halign="left" position="835,56" render="Label" size="67,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">precipitation,day1</convert>
+    </widget>
+    <eLabel name="" position="696,107" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="blue" halign="left" position="731,107" render="Label" size="109,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">windspeed,winddirsign</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="444,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="blue">
+    <convert type="OAWeather">temperature_high,day1</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 35" render="Label" position="564,107" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center" foregroundColor="red">
+    <convert type="OAWeather">temperature_low,day1</convert>
+    </widget>
+    <eLabel name="" position="548,107" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Bold; 32" foregroundColor="red" halign="center" position="835,107" render="Label" size="68,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3" text="SW">
+    <convert type="OAWeather">winddirshort</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeatherEmu" flags="wfNoBorder">
+    <widget position="2255,433" size="293,80" backgroundColor="black" foregroundColor="blue" render="Label" font="Bold; 24" source="session.OAWeather" zPosition="5" halign="left" transparent="1" valign="top">
+    <convert type="Aglare_FHD_OAWeather">raintext</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="blue" render="Label" position="1708,460" size="107,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">sunset</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="bpSide" render="Label" position="1709,424" size="107,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">sunrise</convert>
+    </widget>
+    <ePixmap pixmap="Aglare-WQHD/moonphases/sunrise.png" position="1672,425" size="33,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <ePixmap pixmap="Aglare-WQHD/moonphases/sunset.png" position="1671,464" size="33,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <ePixmap pixmap="Aglare-WQHD/moonphases/moonlight.png" position="1883,424" size="33,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <ePixmap pixmap="Aglare-WQHD/moonphases/binoculars.png" position="1956,544" size="33,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="red" render="Label" position="1991,540" size="107,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">visibility</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="red" render="Label" position="1988,499" size="147,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">pressure_current</convert>
+    </widget>
+    <ePixmap pixmap="Aglare-WQHD/moonphases/moondist.png" position="1819,460" size="96,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <ePixmap pixmap="Aglare-WQHD/moonphases/moonset.png" position="1819,545" size="33,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <ePixmap pixmap="Aglare-WQHD/moonphases/moonrise.png" position="1819,507" size="33,33" scale="1" zPosition="5" alphatest="blend" transparent="1" />
+    <widget source="session.OAWeather" render="AglareWQHDMoon" scale="1" position="1727,503" size="80,80" zPosition="3" transparent="1" alphatest="blend">
+    <convert type="Aglare_FHD_OAWeather">moonphaseicon</convert>
+    </widget>
+    <eLabel text="Mondphase:" position="1717,348" size="213,40" font="Bold; 29" backgroundColor="black" transparent="1" zPosition="1" halign="left" noWrap="1" foregroundColor="greenfont" />
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="blue" render="Label" position="1847,540" size="107,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">moonset</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="yellow" render="Label" position="1848,499" size="107,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">moonrise</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="yellow" render="Label" position="1680,385" size="355,40" source="session.OAWeather" transparent="1" zPosition="8" halign="left" valign="center">
+    <convert type="Aglare_FHD_OAWeather">moonphase</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" foregroundColor="red" render="Label" position="1921,455" size="173,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">moondistance</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 29" render="Label" position="1921,421" size="107,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center" foregroundColor="greenfont">
+    <convert type="Aglare_FHD_OAWeather">moonillumination</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 40" foregroundColor="bpSide" render="Label" position="2248,392" size="287,65" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="top">
+    <convert type="Aglare_FHD_OAWeather">temperature_high_low,day1</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 35" foregroundColor="red" render="Label" position="2000,391" size="280,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">date,day1</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 35" foregroundColor="blue" render="Label" position="2017,348" size="227,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">weekday,day1</convert>
+    </widget>
+    <widget backgroundColor="black" font="Bold; 32" foregroundColor="red" halign="center" position="2247,496" render="Label" size="293,93" source="session.OAWeather" transparent="1" valign="top" zPosition="3">
+    <convert type="Aglare_FHD_OAWeather">temperature_text,day1</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 35" foregroundColor="yellow" render="Label" position="2211,349" size="287,40" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="center">
+    <convert type="Aglare_FHD_OAWeather">city</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="2127,451" size="133,133" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="Aglare_FHD_OAWeather">weathericon,day1</convert>
+    </widget>
+    <eLabel cornerRadius="80" borderWidth="1" borderColor="blue" position="1665,345" size="881,243" foregroundColor="black" backgroundColor="black,black,horizontal" />
+  </screen>
+  <screen name="AglareWeatherSkininfobartemp2" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="1488,1073" size="93,93" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,current</convert>
+    </widget>
+    <widget backgroundColor="black" font="Bold; 32" foregroundColor="greenfont" halign="center" position="1472,1171" render="Label" size="267,80" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,current</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 40" foregroundColor="red" render="Label" position="1588,1085" size="123,67" source="session.OAWeather" transparent="1" zPosition="8" halign="left" valign="center">
+    <convert type="OAWeather">temperature_current</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeatherSkininfobartemp3" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="1515,1163" size="67,67" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,current</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 53" render="Label" position="1585,1163" size="123,67" source="session.OAWeather" transparent="1" zPosition="8" halign="left" valign="center" foregroundColor="blue">
+    <convert type="OAWeather">temperature_current</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeatherSampleinfobartemp2" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="1488,1073" size="93,93" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,current</convert>
+    </widget>
+    <widget backgroundColor="black" font="Bold; 32" foregroundColor="greenfont" halign="center" position="1472,1171" render="Label" size="267,80" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,current</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Bold; 40" foregroundColor="red" render="Label" position="1588,1085" size="123,67" source="session.OAWeather" transparent="1" zPosition="8" halign="left" valign="center">
+    <convert type="OAWeather">temperature_current</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeatherSampleinfobartemp3" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="1515,1163" size="67,67" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1">
+    <convert type="OAWeather">weathericon,current</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Bold; 53" render="Label" position="1585,1163" size="123,67" source="session.OAWeather" transparent="1" zPosition="8" halign="left" valign="center" foregroundColor="blue">
+    <convert type="OAWeather">temperature_current</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeatherSampleinfobartemp7" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="1389,1345" size="51,51" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8">
+    <convert type="OAWeather">weathericon,current</convert>
+    </widget>
+    <widget noWrap="1" foregroundColor="#cfe2f3" backgroundColor="background" font="Regular; 24" render="Label" position="1369,1357" size="240,53" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_current</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeatherinfobar_infobar_OAweather" flags="wfNoBorder">
+    <eLabel backgroundColor="igsdt,igsd,horizontal" cornerRadius="80" position="2121,233" size="720,160" />
+    <widget render="OAWeatherPixmap" position="2133,247" size="133,133" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1" >
+    <convert type="OAWeather">weathericon,current</convert>
+    </widget>
+    <widget backgroundColor="background" font="Regular; 35" foregroundColor="white" halign="center" position="2276,240" render="Label" size="287,93" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,current</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 53" foregroundColor="yellow" render="Label" position="2276,325" size="287,65" source="session.OAWeather" transparent="1" zPosition="8" halign="center" valign="top">
+    <convert type="OAWeather">temperature_current</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeathersecondinfobar_secondinfobar_OAweather" flags="wfNoBorder">
+    <widget render="OAWeatherPixmap" position="376,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1" >
+    <convert type="OAWeather">weathericon,day1</convert>
+    </widget>
+    <widget backgroundColor="background" font="Regular; 35" render="Label" noWrap="1" position="29,53" size="260,80" source="session.OAWeather" zPosition="2" halign="center" valign="center" transparent="1" foregroundColor="white">
+    <convert type="OAWeather">city</convert>
+    </widget>
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="453,53" render="Label" size="240,37" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day1</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="989,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1" >
+    <convert type="OAWeather">weathericon,day2</convert>
+    </widget>
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="1067,53" render="Label" size="240,37" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day2</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1057,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_high,day2</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="1389,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1" >
+    <convert type="OAWeather">weathericon,day3</convert>
+    </widget>
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="1467,53" render="Label" size="240,37" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day3</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1457,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_high,day3</convert>
+    </widget>
+    <widget render="OAWeatherPixmap" position="1789,53" size="80,80" source="session.OAWeather" alphatest="blend" transparent="1" zPosition="8" scale="1" >
+    <convert type="OAWeather">weathericon,day4</convert>
+    </widget>
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="1867,53" render="Label" size="240,37" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">temperature_text,day4</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1857,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_high,day4</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="293,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1">
+    <convert type="OAWeather">weekshortday,day1</convert>
+    </widget>
+    <eLabel name="" position="293,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <eLabel name="" position="907,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="907,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1">
+    <convert type="OAWeather">weekshortday,day2</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="1307,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1">
+    <convert type="OAWeather">weekshortday,day3</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="black" font="Regular; 29" render="Label" position="1707,79" size="80,32" source="session.OAWeather" zPosition="9" halign="center" transparent="1">
+    <convert type="OAWeather">weekshortday,day4</convert>
+    </widget>
+    <eLabel name="" position="1307,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <eLabel name="" position="1707,53" size="80,80" backgroundColor="wdcolor" transparent="0" cornerRadius="35" zPosition="1" />
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1177,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_low,day2</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1577,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_low,day3</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="1977,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_low,day4</convert>
+    </widget>
+    <eLabel name="" position="1161,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <eLabel name="" position="1561,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <eLabel name="" position="1961,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <eLabel name="" position="696,56" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="728,56" render="Label" size="67,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">humidity</convert>
+    </widget>
+    <eLabel name="" position="800,56" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="835,56" render="Label" size="67,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">precipitation,day1</convert>
+    </widget>
+    <eLabel name="" position="696,99" size="32,32" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="731,99" render="Label" size="109,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3">
+    <convert type="OAWeather">windspeed,winddirsign</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="444,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_high,day1</convert>
+    </widget>
+    <widget noWrap="1" backgroundColor="background" font="Regular; 35" render="Label" position="564,96" size="120,37" source="session.OAWeather" transparent="1" zPosition="8" halign="center">
+    <convert type="OAWeather">temperature_low,day1</convert>
+    </widget>
+    <eLabel name="" position="548,93" size="32,40" backgroundColor="background" halign="center" valign="center" transparent="1" font="icomoon; 29" text="" zPosition="88" />
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="center" position="835,99" render="Label" size="68,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3" text="SW">
+    <convert type="OAWeather">winddirshort</convert>
+    </widget>
+  </screen>
+  <screen name="AglareWeathersecondinfobar_secondinfobar_MSNweather" flags="wfNoBorder">
+    <widget backgroundColor="background" font="Regular; 32" foregroundColor="white" halign="left" position="460,53" render="Label" size="68,32" source="session.OAWeather" transparent="1" valign="center" zPosition="3" text="SW">
+    <convert type="OAWeather">winddirshort</convert>
+    </widget>
+  </screen>
+</skin>

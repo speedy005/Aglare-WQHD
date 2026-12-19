@@ -1,0 +1,32 @@
+<skin>
+  <screen name="AglareWeatherSkinSecondInfoBar" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherEmu" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherSkininfobartemp2" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherSkininfobartemp3" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherSampleinfobartemp2" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherSampleinfobartemp3" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherSampleinfobartemp7" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeatherinfobar_infobar_OAweather" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeathersecondinfobar_secondinfobar_OAweather" flags="wfNoBorder">
+
+  </screen>
+  <screen name="AglareWeathersecondinfobar_secondinfobar_MSNweather" flags="wfNoBorder">
+
+  </screen>
+</skin>

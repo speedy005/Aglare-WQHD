@@ -1,0 +1,1502 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aglare\n"
+"POT-Creation-Date: 2025-05-24 16:09+0200\n"
+"PO-Revision-Date: 2025-05-24 16:09+0200\n"
+"Last-Translator: Warder <ciksa@seznam.cz>\n"
+"Language-Team: lululla\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SourceCharset: iso-8859-1\n"
+"X-Poedit-SearchPath-0: .\n"
+
+msgid "%s key imported!"
+msgstr "%s kľúč importovaný!"
+
+msgid "1 poster"
+msgstr "1 plagát"
+
+msgid "ALL1"
+msgstr ""
+
+msgid "ALL2"
+msgstr ""
+
+msgid "API Key Search"
+msgstr ""
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktivovať/deaktivovať ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktivovať/deaktivovať GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktivovať/deaktivovať IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktivovať/deaktivovať MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktivácia/deaktivácia PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktivovať/deaktivovať {}"
+
+msgid "Add"
+msgstr "Pridať"
+
+msgid "Aero Slate"
+msgstr ""
+
+msgid "All png are removed from folder!"
+msgstr "Všetky png sú odstránené z priečinka!"
+
+msgid "Anthracite Blue"
+msgstr ""
+
+msgid "Arctic Blue Gray"
+msgstr ""
+
+msgid "Ash Fog"
+msgstr ""
+
+msgid "Asphalt Blue"
+msgstr ""
+
+msgid "Automatic"
+msgstr "Automaticky"
+
+msgid "Automatic download of backdrop"
+msgstr "Automatické sťahovanie pozadia"
+
+msgid "Automatic download of poster"
+msgstr "Automatické stiahnutie plagátu"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Automaticky získajte pozadie pre obľúbené udalosti na základe EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Automaticky načítajte plagáty k obľúbeným udalostiam na základe EPG"
+
+msgid "Back"
+msgstr "Späť"
+
+msgid "Backdrop"
+msgstr "Pozadie"
+
+msgid "Backdrop download error: {}"
+msgstr "Chyba sťahovania kulisy: {}"
+
+msgid "Backup Folder (Press OK to change)"
+msgstr ""
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Bitrate Unit:"
+msgstr ""
+
+msgid "Black"
+msgstr "Čierna"
+
+msgid "Blue"
+msgstr "Modrá"
+
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Modrá"
+
+msgid "Blue Charcoal"
+msgstr ""
+
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Modrá"
+
+msgid "Blue Granite"
+msgstr ""
+
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Modrá"
+
+msgid "Blue Gray 700"
+msgstr ""
+
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Modrá"
+
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Modrá"
+
+msgid "Blue Smoke"
+msgstr ""
+
+msgid "Brick Red"
+msgstr ""
+
+msgid "Bronze Night"
+msgstr ""
+
+msgid "Brown"
+msgstr "Hnedá"
+
+#, fuzzy
+msgid "Brown Night"
+msgstr "Hnedá"
+
+msgid "Burgundy Night"
+msgstr ""
+
+msgid "Buttons background color."
+msgstr ""
+
+msgid "CD"
+msgstr ""
+
+msgid "CD1"
+msgstr ""
+
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr ""
+
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr ""
+
+msgid "Cancel"
+msgstr "Zrušiť"
+
+msgid "Carbon Gray"
+msgstr ""
+
+msgid "Channel Description Color:"
+msgstr "Farba popisu kanála:"
+
+msgid "Channel Foreground Color:"
+msgstr "Farba popredia kanála:"
+
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Farba popredia kanála:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Farba popisu vybraného kanála:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Farba popredia vybratého kanála:"
+
+msgid "ChannelSelection Style:"
+msgstr "Štýl výberu kanála:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Štýl výberu kanála:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Štýl výberu kanála:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Štýl výberu kanála:"
+
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Štýl výberu kanála:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Štýl výberu kanála:"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Štýl výberu kanála:"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Štýl výberu kanála:"
+
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Štýl výberu kanála:"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "Charcoal"
+msgstr ""
+
+msgid "Chestnut"
+msgstr ""
+
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr ""
+
+msgid "City"
+msgstr "Mesto"
+
+msgid "Classic Gray"
+msgstr ""
+
+msgid "Cloud Blue"
+msgstr ""
+
+msgid "Cloud Navy"
+msgstr ""
+
+msgid "Clouded Steel"
+msgstr ""
+
+msgid "Coal"
+msgstr ""
+
+msgid "Cocoa"
+msgstr ""
+
+msgid "Coffee Brown"
+msgstr ""
+
+msgid "Cold Fog"
+msgstr ""
+
+msgid "Cold Mist"
+msgstr ""
+
+msgid "Cold Steel"
+msgstr ""
+
+msgid "Color Style:"
+msgstr "Farebný štýl:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Pred spustením automatického sťahovania plagátu nakonfigurujte čas oneskorenia (v minútach)."
+
+msgid "Could not create preset folder: {}"
+msgstr ""
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Custom2"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Nástroj na prispôsobenie pre vzhľad %s"
+
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Tmavo zelená"
+
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Tmavo zelená"
+
+msgid "Dark Silver Blue"
+msgstr ""
+
+msgid "Dark Steel Blue"
+msgstr ""
+
+msgid "Dark Teal Gray"
+msgstr ""
+
+msgid "Dark Walnut"
+msgstr ""
+
+msgid "Deep Indigo"
+msgstr ""
+
+msgid "Deep Ochre"
+msgstr ""
+
+msgid "Deep Olive Green"
+msgstr ""
+
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Fialová"
+
+msgid "Deep Slate"
+msgstr ""
+
+msgid "Deep Wine"
+msgstr ""
+
+msgid "Default"
+msgstr "Predvolené"
+
+msgid "Default Search (No API)"
+msgstr ""
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Odstrániť"
+
+msgid "Dim Mist"
+msgstr ""
+
+msgid "Dim Navy"
+msgstr ""
+
+msgid "Directory creation error:"
+msgstr ""
+
+msgid "Download error: {}"
+msgstr "Chyba sťahovania: {}"
+
+msgid "Download in progress…"
+msgstr "Prebieha sťahovanie…"
+
+msgid "Download now backdrop"
+msgstr "Stiahnite si teraz pozadie"
+
+msgid "Download now poster"
+msgstr "Stiahnite si teraz plagát"
+
+msgid "Downloading Aglare..."
+msgstr "Sťahuje sa Aglare..."
+
+msgid "Dusk Gray"
+msgstr ""
+
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Modrá"
+
+msgid "Dust Gold"
+msgstr ""
+
+msgid "Dust Haze"
+msgstr ""
+
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Fialová"
+
+msgid "Dust Slate"
+msgstr ""
+
+msgid "Dusty Red"
+msgstr ""
+
+msgid "Dusty Teal"
+msgstr ""
+
+msgid "ECM Short Format:"
+msgstr ""
+
+msgid "EMC PX"
+msgstr ""
+
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Farebný štýl:"
+
+msgid "Edit"
+msgstr "Upraviť"
+
+msgid "Edit Event Name"
+msgstr ""
+
+msgid "Edit Search Query"
+msgstr ""
+
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Pozadie"
+
+msgid "Enable Display Genre icons:"
+msgstr "Povoliť ikony žánru zobrazenia:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Povoliť zobrazovanie informačných udalostí:"
+
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+msgid "Enable Logo:"
+msgstr ""
+
+msgid "Enable Parental Icons:"
+msgstr "Povoliť ikony rodičov:"
+
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Povoliť zobrazenie XMC plagátu:"
+
+msgid "Enable Rating Star:"
+msgstr "Povoliť hviezdičku hodnotenia:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Povoľte alebo zakážte ukladanie do vyrovnávacej pamäte počas sťahovania udalosti, aby ste urýchlili opakované vyhľadávanie."
+
+msgid "Enable or disable the display of backdrops."
+msgstr ""
+
+msgid "Enable or disable the display of channel/event logos."
+msgstr ""
+
+msgid "Enable or disable the display of posters."
+msgstr ""
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Povoľte zobrazenie rozšírených informácií o udalosti vrátane celého obsadenia, štábu, podrobností o sprisahaní a iných metadát v informačnom widgete."
+
+msgid "Enter {} color style name"
+msgstr ""
+
+msgid "Error by processing the skin file: {}"
+msgstr ""
+
+msgid "Error downloading files!"
+msgstr "Chyba pri sťahovaní súborov!"
+
+msgid "Error loading: {}"
+msgstr "Chyba pri načítavaní: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Chyba {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Chyba: {}"
+
+msgid "Espresso Brown"
+msgstr ""
+
+msgid "Event Name (< / >):"
+msgstr ""
+
+msgid "EventView Style:"
+msgstr "Štýl zobrazenia udalosti:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_7_Posters_ALL1"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Evergreen"
+msgstr ""
+
+msgid "Exit"
+msgstr "VÝCHOD"
+
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr ""
+
+msgid "Export Custom1 colors (OK)"
+msgstr ""
+
+msgid "Export Custom2 colors (OK)"
+msgstr ""
+
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr ""
+
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Kontrola aktualizácie zlyhala: {}"
+
+msgid "FHD (1920x1080)"
+msgstr ""
+
+msgid "File Commander - Addon"
+msgstr ""
+
+msgid "File {} not found or empty"
+msgstr "Súbor {} sa nenašiel alebo je prázdny"
+
+msgid "Fjord Gray"
+msgstr ""
+
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Modrá"
+
+msgid "Forest Night"
+msgstr ""
+
+msgid "Gentle Haze"
+msgstr ""
+
+msgid "Granite Blue"
+msgstr ""
+
+#, fuzzy
+msgid "Graphite"
+msgstr "Biela"
+
+msgid "Graphite Blue"
+msgstr ""
+
+msgid "Green"
+msgstr "Zelená"
+
+#, fuzzy
+msgid "Green2"
+msgstr "Zelená"
+
+msgid "Greta"
+msgstr ""
+
+msgid "Gunmetal"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Honey Bronze"
+msgstr ""
+
+msgid "Import Custom1 colors"
+msgstr ""
+
+msgid "Import Custom2 colors"
+msgstr ""
+
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Kontrola aktualizácie zlyhala: {}"
+
+msgid "Import key {0} from {1}?"
+msgstr "Importovať kľúč {0} z {1}?"
+
+msgid "Imported {} color style: {}"
+msgstr ""
+
+msgid "Indigo Plum"
+msgstr ""
+
+msgid "Info..."
+msgstr ""
+
+msgid "InfoBar Date:"
+msgstr "Dátum informačného panela:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Štýl informačného panela:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar počasie:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar lower color."
+msgstr ""
+
+msgid "Infobar upper color."
+msgstr ""
+
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Informácie"
+
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Informácie"
+
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Informácie"
+
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Informácie"
+
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Informácie"
+
+#, fuzzy
+msgid "Infobar_MSNWeather"
+msgstr "Informácie"
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+#, fuzzy
+msgid "Infobar_OAWeather"
+msgstr "Informácie"
+
+msgid "Ink Steel"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Inštalujú sa aktualizácie..."
+
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr ""
+
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr ""
+
+msgid "Invalid preset name."
+msgstr ""
+
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Modrá"
+
+msgid "Iron Mist"
+msgstr ""
+
+msgid "JSON Write Error:"
+msgstr ""
+
+msgid "Jade Smoke"
+msgstr ""
+
+msgid "Key empty"
+msgstr "Kľúč prázdny"
+
+msgid "Key {} successfully loaded!"
+msgstr "Kľúč {} bol úspešne načítaný!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+msgid "Lavender Smoke"
+msgstr ""
+
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Modrá"
+
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Tmavo zelená"
+
+msgid "LightGray"
+msgstr ""
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "List background color."
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Načítať z /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Lokálna zostava ({}) je novšia ako zostava servera ({})."
+
+msgid "Location code"
+msgstr "Kód miesta"
+
+msgid "Lucida"
+msgstr ""
+
+msgid "MENU: Settings"
+msgstr ""
+
+msgid "MSN location search result"
+msgstr "Výsledok vyhľadávania polohy MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr "purpurová"
+
+msgid "Marine Gray"
+msgstr ""
+
+msgid "Medium Gray"
+msgstr ""
+
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+msgid "Menu selector middle color."
+msgstr ""
+
+msgid "Menu selector upper and lower color."
+msgstr ""
+
+msgid "Midnight Ink"
+msgstr ""
+
+msgid "Midnight Navy"
+msgstr ""
+
+msgid "Mild Steel"
+msgstr ""
+
+msgid "Mint"
+msgstr "Mincovňa"
+
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Modrá"
+
+msgid "Mix1"
+msgstr ""
+
+#, fuzzy
+msgid "Moss Green"
+msgstr "Zelená"
+
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Hnedá"
+
+msgid "Muted Crimson"
+msgstr ""
+
+msgid "Muted Denim"
+msgstr ""
+
+msgid "Muted Emerald"
+msgstr ""
+
+msgid "Muted Fog"
+msgstr ""
+
+msgid "Muted Gold"
+msgstr ""
+
+msgid "Muted Graphite"
+msgstr ""
+
+#, fuzzy
+msgid "Muted Green"
+msgstr "Zelená"
+
+msgid "Muted Haze"
+msgstr ""
+
+msgid "Muted Indigo Gray"
+msgstr ""
+
+msgid "Muted Navy"
+msgstr ""
+
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Fialová"
+
+msgid "Muted Purple Gray"
+msgstr ""
+
+msgid "Muted Rose"
+msgstr ""
+
+msgid "Muted Saffron"
+msgstr ""
+
+msgid "Muted Slate"
+msgstr ""
+
+msgid "Muted Storm"
+msgstr ""
+
+msgid "Muted Violet"
+msgstr ""
+
+msgid "Navy Slate"
+msgstr ""
+
+msgid "Near Black Blue"
+msgstr ""
+
+msgid "Neutral Gray"
+msgstr ""
+
+msgid "Night Navy"
+msgstr ""
+
+msgid "No active providers enabled"
+msgstr "Nie sú aktivovaní žiadni aktívni poskytovatelia"
+
+msgid "No description available for this option."
+msgstr ""
+
+msgid "No saved {} color style available to import."
+msgstr ""
+
+msgid "No saved {} color styles"
+msgstr ""
+
+msgid "Nord Blue Gray"
+msgstr ""
+
+msgid "Nord Gray"
+msgstr ""
+
+msgid "OFF"
+msgstr "VYPNUTÉ"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Iba OMDB"
+
+#, fuzzy
+msgid "ON"
+msgstr "LEV"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Podpora vzhľadov E2iplayer:"
+
+msgid "ON/OFF ECM in infobar style."
+msgstr ""
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr ""
+
+msgid "Obsidian Blue"
+msgstr ""
+
+msgid "Ocean Mist"
+msgstr ""
+
+msgid "Ocean Steel"
+msgstr ""
+
+msgid "Off"
+msgstr "Vypnuté"
+
+msgid "Old Gold"
+msgstr ""
+
+msgid "Orange"
+msgstr "Oranžová"
+
+msgid "Original Name (Native)"
+msgstr ""
+
+msgid "Oxblood"
+msgstr ""
+
+msgid "Pale Slate"
+msgstr ""
+
+msgid "Personal API key for {}"
+msgstr "Osobný kľúč API pre {}"
+
+msgid "Petrol Blue"
+msgstr ""
+
+msgid "Pine Night"
+msgstr ""
+
+msgid "Pink"
+msgstr "Ružová"
+
+msgid "Please enter a valid city name."
+msgstr "Zadajte platný názov mesta."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Zadajte platný kód miesta pre mesto."
+
+msgid "Plum Smoke"
+msgstr ""
+
+msgid "Poster download error: {}"
+msgstr "Chyba sťahovania plagátu: {}"
+
+msgid "Progress bar background color."
+msgstr ""
+
+msgid "Purple"
+msgstr "Fialová"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Naozaj odstrániť túto položku WeatherPlugin?"
+
+msgid "Red"
+msgstr "Červená"
+
+msgid "Red Night"
+msgstr ""
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Odstrániť všetky png (plagát - pozadie) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Reštartovať GUI teraz?"
+
+msgid "Rosewood"
+msgstr ""
+
+msgid "Rounded icon background lower color."
+msgstr ""
+
+msgid "Rounded icon background upper color."
+msgstr ""
+
+msgid "Save"
+msgstr "Uložiť"
+
+msgid "Save Selected"
+msgstr ""
+
+msgid "Screen background lower color."
+msgstr ""
+
+msgid "Screen background middle color."
+msgstr ""
+
+msgid "Screen background upper color."
+msgstr ""
+
+msgid "Screen icon background left color."
+msgstr ""
+
+msgid "Screen icon background right color."
+msgstr ""
+
+msgid "Sea Ash"
+msgstr ""
+
+msgid "Sea Slate"
+msgstr ""
+
+msgid "Search Code"
+msgstr "Vyhľadávací kód"
+
+#, fuzzy
+msgid "Search Method"
+msgstr "Vyhľadávací kód"
+
+#, fuzzy
+msgid "Search Query:"
+msgstr "Vyhľadávací kód"
+
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Vyhľadávací kód"
+
+msgid "Second Infobar background color."
+msgstr ""
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Druhý informačný panel_MSNPočasie"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Druhý informačný panel_NO_Weather"
+
+#, fuzzy
+msgid "Second Infobar_OAWeather"
+msgstr "Informácie"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Štýl druhého informačného panela:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Počasie na druhom informačnom paneli:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI svetlo"
+
+msgid "Select Backup Folder"
+msgstr ""
+
+msgid "Select EMC style."
+msgstr ""
+
+#, fuzzy
+msgid "Select Folder"
+msgstr "Vyberte si svoje písmo:"
+
+msgid "Select Your Font:"
+msgstr "Vyberte si svoje písmo:"
+
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr ""
+
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr ""
+
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Farba popisu kanála:"
+
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Farba popredia kanála:"
+
+msgid "Select channel list scrollbar foreground color."
+msgstr ""
+
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Farba popisu vybraného kanála:"
+
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Farba popredia vybratého kanála:"
+
+msgid "Select channel selection PIG screen style."
+msgstr ""
+
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Štýl výberu kanála:"
+
+msgid "Select event view screen style."
+msgstr ""
+
+#, fuzzy
+msgid "Select font style."
+msgstr "Štýl výberu kanála:"
+
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr ""
+
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr ""
+
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 plagát"
+
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Štýl druhého informačného panela:"
+
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr ""
+
+msgid "Select transparency for odem{}."
+msgstr ""
+
+msgid "Select volume style."
+msgstr ""
+
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr ""
+
+msgid "Select xtraevent."
+msgstr ""
+
+msgid "Select {} color style to import"
+msgstr ""
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Nastavte čas našej minúty na stiahnutie kulisy"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Nastavte čas našej minúty na stiahnutie plagátu"
+
+msgid "Settings Apikey Server"
+msgstr "Nastavenia Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Nastavte Aglare Skin Info"
+
+msgid "Shadow Blue"
+msgstr ""
+
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Zobraziť ikony predstavujúce žáner každej udalosti (napr. akcia, komédia, dráma)"
+
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Zobrazte ikony rodičovského dozoru pri udalostiach, aby ste označili hodnotenie obsahu a vhodnosť podľa veku."
+
+msgid "Show poster from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Zobraziť plagát z filmu v lokálnom priečinku"
+
+msgid "Shows date on infobar."
+msgstr ""
+
+msgid "Shows weather on infobar."
+msgstr ""
+
+msgid "Shows weather on second infobar."
+msgstr ""
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Silver Haze"
+msgstr ""
+
+msgid "Silver Slate"
+msgstr ""
+
+msgid "Skin Resolution:"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Štýl pleti:"
+
+msgid "Slate Carbon"
+msgstr ""
+
+msgid "Slate Dust"
+msgstr ""
+
+msgid "Slate Fog"
+msgstr ""
+
+msgid "Slate Haze"
+msgstr ""
+
+msgid "Slate Mist"
+msgstr ""
+
+msgid "Slate Night"
+msgstr ""
+
+msgid "Slate Ocean"
+msgstr ""
+
+msgid "Smoke Slate"
+msgstr ""
+
+msgid "Smoky Blue"
+msgstr ""
+
+msgid "Smoky Steel"
+msgstr ""
+
+msgid "SnowWhite"
+msgstr ""
+
+#, fuzzy
+msgid "Soft Black"
+msgstr "Čierna"
+
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Hnedá"
+
+#, fuzzy
+msgid "Soft Green"
+msgstr "Zelená"
+
+msgid "Soft Haze"
+msgstr ""
+
+msgid "Soft Indigo"
+msgstr ""
+
+msgid "Soft Lavender"
+msgstr ""
+
+msgid "Soft Mustard"
+msgstr ""
+
+msgid "Soft Red"
+msgstr ""
+
+msgid "Soft Steel"
+msgstr ""
+
+#, fuzzy
+msgid "Soft White"
+msgstr "Biela"
+
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr ""
+
+msgid "Source + Caid + Reader + ECM Time"
+msgstr ""
+
+msgid "Source + Prov + Caid + ECM Time"
+msgstr ""
+
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr ""
+
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr ""
+
+msgid "Standard Name (Translated)"
+msgstr ""
+
+msgid "Start downloading backdrop immediately"
+msgstr "Okamžite začnite sťahovať kulisu"
+
+msgid "Start downloading poster immediately"
+msgstr "Okamžite začnite sťahovať plagát"
+
+msgid "Steel Fog"
+msgstr ""
+
+msgid "Steel Gray"
+msgstr ""
+
+msgid "Steel Mist"
+msgstr ""
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Stone Blue"
+msgstr ""
+
+msgid "Stone Gray"
+msgstr ""
+
+msgid "Storm Blue"
+msgstr ""
+
+msgid "Storm Fog"
+msgstr ""
+
+msgid "Storm Gray"
+msgstr ""
+
+msgid "Storm Haze"
+msgstr ""
+
+msgid "Storm Mist"
+msgstr ""
+
+msgid "Style2"
+msgstr "Štýl2"
+
+msgid "Style3"
+msgstr "Štýl3"
+
+msgid "Style4"
+msgstr "Štýl4"
+
+#, fuzzy
+msgid "Style5 CD"
+msgstr "Štýl2"
+
+#, fuzzy
+msgid "Style6"
+msgstr "Štýl2"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Podpora vzhľadov E2iplayer:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Podpora vzhľadov E2iplayer:"
+
+msgid "System"
+msgstr "Systém"
+
+msgid "TMDB Only"
+msgstr "Iba TMDB"
+
+msgid "Tailwind Gray"
+msgstr ""
+
+msgid "Teal"
+msgstr ""
+
+msgid "Teal Smoke"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Súbor %s je prázdny."
+
+msgid "The file %s was not found."
+msgstr "Súbor %s sa nenašiel."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Táto operácia umožňuje zobrazenie hviezdičkami hodnotenia udalostí na základe zvoleného zdroja hodnotenia."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Táto operácia odstráni všetky png zo zariadenia s priečinkami (plagát-pozadie)"
+
+msgid "Title Preference"
+msgstr ""
+
+msgid "Tomato"
+msgstr "Paradajka"
+
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr ""
+
+msgid "Twilight Blue"
+msgstr ""
+
+msgid "Update URL not initialised – open the plugin once from the Plugins menu first."
+msgstr "Aktualizácia URL nie je inicializovaná – najprv raz otvorte plugin z ponuky Pluginy."
+
+msgid "Update check failed: {}"
+msgstr "Kontrola aktualizácie zlyhala: {}"
+
+msgid "Update package not found!"
+msgstr "Aktualizačný balík sa nenašiel!"
+
+msgid "Violet Night"
+msgstr ""
+
+msgid "VolumeBar Style:"
+msgstr "Štýl panela hlasitosti:"
+
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+msgid "Walnut"
+msgstr ""
+
+msgid "Warm Brass"
+msgstr ""
+
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Hnedá"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Upravte položku"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Zoznam záznamov"
+
+msgid "White"
+msgstr "Biela"
+
+msgid "YellowGreen"
+msgstr "Žltozelená"
+
+msgid "You already have the latest version ({})."
+msgstr "Už máte najnovšiu verziu ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Pred vyhľadávaním kódu lokality musíte zadať platný názov mesta."
+
+msgid "imperial system"
+msgstr "imperiálny systém"
+
+msgid "metric system"
+msgstr "metrický systém"
+
+msgid "odem{} color"
+msgstr ""
+
+msgid "odem{} transparency"
+msgstr ""
+
+msgid "odem{} transparency %"
+msgstr ""
+
+msgid "play/show Files"
+msgstr "prehrať/zobraziť súbory"
+
+msgid "volume2"
+msgstr "zväzok2"
+
+msgid "window title foreground."
+msgstr ""
+
+msgid "{} color style exported to {}"
+msgstr ""
+
+msgid "{} preset data was not found in this file."
+msgstr ""

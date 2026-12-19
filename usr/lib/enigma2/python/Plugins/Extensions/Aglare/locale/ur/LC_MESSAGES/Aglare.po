@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Urdu <jessbody@gmail.com>\n"
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s کلید درآمد کی گئی!"
+
+msgid "1 poster"
+msgstr "1 پوسٹر"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA کو فعال/غیر فعال کریں۔"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE کو فعال/غیر فعال کریں۔"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB کو فعال/غیر فعال کریں۔"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOV کو فعال/غیر فعال کریں۔"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMMETV کو فعال/غیر فعال کریں۔"
+
+msgid "Activate/Deactivate {}"
+msgstr "فعال/غیر فعال کریں {}"
+
+msgid "Add"
+msgstr "شامل کریں۔"
+
+msgid "All png are removed from folder!"
+msgstr "تمام png فولڈر سے ہٹا دیے گئے ہیں!"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Automatic download of backdrop"
+msgstr "بیک ڈراپ کا خودکار ڈاؤن لوڈ"
+
+msgid "Automatic download of poster"
+msgstr "پوسٹر کا خودکار ڈاؤن لوڈ"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "ای پی جی پر مبنی پسندیدہ ایونٹس کے لیے خودکار طور پر بیک ڈراپ حاصل کریں۔"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "ای پی جی پر مبنی پسندیدہ ایونٹس کے پوسٹرز خود بخود حاصل کریں۔"
+
+msgid "Back"
+msgstr "پیچھے"
+
+msgid "Backdrop"
+msgstr "پس منظر"
+
+msgid "Backdrop download error: {}"
+msgstr "بیک ڈراپ ڈاؤن لوڈ کی خرابی: {}"
+
+msgid "BebasNeue"
+msgstr "فری نیو"
+
+msgid "Black"
+msgstr "سیاہ"
+
+msgid "Blue"
+msgstr "نیلا"
+
+msgid "Brown"
+msgstr "براؤن"
+
+msgid "Cancel"
+msgstr "منسوخ کریں۔"
+
+msgid "Channel Description Color:"
+msgstr "چینل کی تفصیل کا رنگ:"
+
+msgid "Channel Foreground Color:"
+msgstr "چینل کے پیش منظر کا رنگ:"
+
+msgid "Channel Selected Description Color:"
+msgstr "چینل منتخب کردہ تفصیل کا رنگ:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "چینل کا منتخب پیش منظر کا رنگ:"
+
+msgid "ChannelSelection Style:"
+msgstr "چینل سلیکشن اسٹائل:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "چینل سلیکشن_1_پوسٹر_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "چینل سلیکشن_1_پوسٹر_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "چینل سلیکشن_4_پوسٹر_EX"
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "چینل سلیکشن_4_پوسٹر_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "چینل سلیکشن_6_پوسٹر_EX"
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "چینل سلیکشن_6_پوسٹر_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "چینل سلیکشن_بیک ڈراپ_H_EX"
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "چینل سلیکشن_بیک ڈراپ_H_PX"
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr "چینل سلیکشن_بیک ڈراپ_وی_EX"
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "چینل سلیکشن_بیک ڈراپ_V_PX"
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "چینل سلیکشن_نو_پوسٹرز"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "چینل کا انتخاب_NO_Posters_NO_Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "چینل سلیکشن_بڑی_منی_ٹی وی"
+
+msgid "City"
+msgstr "شہر"
+
+msgid "Color Style:"
+msgstr "رنگ انداز:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "خودکار پوسٹر ڈاؤن لوڈ شروع کرنے سے پہلے تاخیر کا وقت (منٹ میں) ترتیب دیں۔"
+
+msgid "Crimson"
+msgstr "کرمسن"
+
+msgid "Customization tool for %s Skin"
+msgstr "%s جلد کے لیے حسب ضرورت ٹول"
+
+msgid "Dark Green"
+msgstr "گہرا سبز"
+
+msgid "Default"
+msgstr "طے شدہ"
+
+msgid "Del Line"
+msgstr "ڈیل لائن"
+
+msgid "Delete"
+msgstr "حذف کریں۔"
+
+msgid "Download error: {}"
+msgstr "ڈاؤن لوڈ کی خرابی: {}"
+
+msgid "Download in progress"
+msgstr "ڈاؤن لوڈ جاری ہے۔"
+
+msgid "Download now backdrop"
+msgstr "اب بیک ڈراپ ڈاؤن لوڈ کریں۔"
+
+msgid "Download now poster"
+msgstr "ابھی پوسٹر ڈاؤن لوڈ کریں۔"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare ڈاؤن لوڈ ہو رہا ہے..."
+
+msgid "Edit"
+msgstr "ترمیم کریں۔"
+
+msgid "Enable Display Genre icons:"
+msgstr "ڈسپلے نوع کی شبیہیں فعال کریں:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "ڈسپلے انفارمیشن ایونٹس کو فعال کریں:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "ڈسپلے XMC پوسٹر کو فعال کریں:"
+
+msgid "Enable Parental Icons:"
+msgstr "والدین کی شبیہیں فعال کریں:"
+
+msgid "Enable Rating Star:"
+msgstr "ریٹنگ اسٹار کو فعال کریں:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "بار بار کی تلاش کو تیز کرنے کے لیے ایونٹ ڈاؤن لوڈ کے دوران کیشنگ کو فعال یا غیر فعال کریں۔"
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "معلوماتی ویجیٹ میں ایونٹ کی توسیعی معلومات، بشمول مکمل کاسٹ، عملہ، پلاٹ کی تفصیلات اور دیگر میٹا ڈیٹا کے ڈسپلے کو فعال کریں۔"
+
+msgid "Error downloading files!"
+msgstr "فائلیں ڈاؤن لوڈ کرنے میں خرابی!"
+
+msgid "Error loading: {}"
+msgstr "لوڈ کرنے میں خرابی: {}"
+
+msgid "Error {0}: {1}"
+msgstr "خرابی {0}: {1}"
+
+msgid "Error: {}"
+msgstr "خرابی: {}"
+
+msgid "EventView Style:"
+msgstr "ایونٹ ویو اسٹائل:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_پوسٹرز"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "باہر نکلیں۔"
+
+msgid "File Commander - Addon"
+msgstr "فائل کمانڈر - ایڈون"
+
+msgid "File {} not found or empty"
+msgstr "فائل {} نہیں ملی یا خالی"
+
+msgid "Green"
+msgstr "سبز"
+
+msgid "Greta"
+msgstr "گریٹا"
+
+msgid "HandelGotD"
+msgstr "ہینڈل گوٹ ڈی"
+
+msgid "Import key {0} from {1}?"
+msgstr "{1} سے کلید {0} درآمد کریں؟"
+
+msgid "Info..."
+msgstr "معلومات..."
+
+msgid "InfoBar Date:"
+msgstr "انفارمیشن بار کی تاریخ:"
+
+msgid "InfoBar ECM:"
+msgstr "انفارمیشن بار ای سی ایم:"
+
+msgid "InfoBar PosterX:"
+msgstr "انفارمیشن بار پوسٹر ایکس:"
+
+msgid "InfoBar Style:"
+msgstr "انفارمیشن بار اسٹائل:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar موسم:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "معلومات بار_تاریخ"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr "انس لائن"
+
+msgid "Installing updates..."
+msgstr "اپ ڈیٹس انسٹال کر رہا ہے..."
+
+msgid "Key empty"
+msgstr "چابی خالی"
+
+msgid "Key {} successfully loaded!"
+msgstr "کلید {} کامیابی کے ساتھ لوڈ ہو گئی!"
+
+msgid "KhalidArtboldRegular"
+msgstr "خالدآرٹبولڈ ریگولر"
+
+msgid "LightGray"
+msgstr "ہلکا گرے"
+
+msgid "LimeGreen"
+msgstr "لائم گرین"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "/tmp/{}key.txt سے لوڈ کریں۔"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "لوکل بلڈ ({}) سرور بلڈ ({}) سے نیا ہے۔"
+
+msgid "Location code"
+msgstr "مقام کا کوڈ"
+
+msgid "MSN location search result"
+msgstr "MSN مقام کی تلاش کا نتیجہ"
+
+msgid "MV Boli"
+msgstr "ایم وی بولی۔"
+
+msgid "Magenta"
+msgstr "میجنٹا"
+
+msgid "Mint"
+msgstr "پودینہ"
+
+msgid "No active providers enabled"
+msgstr "کوئی فعال فراہم کنندہ فعال نہیں ہے۔"
+
+msgid "OFF"
+msgstr "آف"
+
+msgid "OK"
+msgstr "ٹھیک ہے"
+
+msgid "OMDB Only"
+msgstr "صرف OMDB"
+
+msgid "ON"
+msgstr "آن"
+
+msgid "Off"
+msgstr "آف"
+
+msgid "Orange"
+msgstr "کینو"
+
+msgid "Personal API key for {}"
+msgstr "{} کے لیے ذاتی API کلید"
+
+msgid "Pink"
+msgstr "گلابی"
+
+msgid "Please enter a valid city name."
+msgstr "براہ کرم شہر کا ایک درست نام درج کریں۔"
+
+msgid "Please enter a valid location code for the city."
+msgstr "براہ کرم شہر کے لیے ایک درست مقام کا کوڈ درج کریں۔"
+
+msgid "Poster download error: {}"
+msgstr "پوسٹر ڈاؤن لوڈ کی خرابی: {}"
+
+msgid "Purple"
+msgstr "جامنی"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "واقعی اس WeatherPlugin اندراج کو حذف کریں؟"
+
+msgid "Red"
+msgstr "سرخ"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "تمام png کو ہٹا دیں (پوسٹر - بیک ڈراپ) (ٹھیک ہے)"
+
+msgid "Restart GUI now?"
+msgstr "GUI کو ابھی دوبارہ شروع کریں؟"
+
+msgid "Save"
+msgstr "محفوظ کریں۔"
+
+msgid "Search Code"
+msgstr "تلاش کوڈ"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "دوسرا Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "دوسرا Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "دوسرا Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr "سیکنڈ انفوبار پوسٹر ایکس:"
+
+msgid "SecondInfobar Style:"
+msgstr "سیکنڈ انفوبار اسٹائل:"
+
+msgid "SecondInfobar Weather:"
+msgstr "سیکنڈ انفوبار موسم:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI لائٹ"
+
+msgid "Select Your Font:"
+msgstr "اپنا فونٹ منتخب کریں:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "بیک ڈراپ ڈاؤن لوڈ کے لیے ہمارا منٹ مقرر کریں۔"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "پوسٹر ڈاؤن لوڈ کے لیے ہمارا منٹ مقرر کریں۔"
+
+msgid "Settings Apikey Server"
+msgstr "اپیکی سرور کی ترتیبات"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Aglare جلد کی معلومات سیٹ اپ کریں۔"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "ہر ایونٹ کی صنف کی نمائندگی کرنے والے شبیہیں دکھائیں (جیسے، ایکشن، کامیڈی، ڈرامہ)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "مواد کی درجہ بندی اور عمر کی مناسبت کی نشاندہی کرنے کے لیے واقعات پر والدین کی رہنمائی کے آئیکن دکھائیں۔"
+
+msgid "Show poster from movie in local folder"
+msgstr "مقامی فولڈر میں فلم سے پوسٹر دکھائیں۔"
+
+msgid "Sienna"
+msgstr "سینا"
+
+msgid "Skin Style:"
+msgstr "جلد کا انداز:"
+
+msgid "SnowWhite"
+msgstr "سنو وائٹ"
+
+msgid "Start downloading backdrop immediately"
+msgstr "بیک ڈراپ فوری طور پر ڈاؤن لوڈ کرنا شروع کریں۔"
+
+msgid "Start downloading poster immediately"
+msgstr "فوری طور پر پوسٹر ڈاؤن لوڈ کرنا شروع کریں۔"
+
+msgid "SteelBlue"
+msgstr "اسٹیل بلیو"
+
+msgid "Style2"
+msgstr "انداز 2"
+
+msgid "Style3"
+msgstr "انداز3"
+
+msgid "Style4"
+msgstr "انداز4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "سپورٹ E2iplayer کھالوں:"
+
+msgid "System"
+msgstr "سسٹم"
+
+msgid "TMDB Only"
+msgstr "صرف TMDB"
+
+msgid "Teal"
+msgstr "ٹیل"
+
+msgid "The file %s is empty."
+msgstr "فائل %s خالی ہے۔"
+
+msgid "The file %s was not found."
+msgstr "فائل %s نہیں ملی۔"
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "یہ آپریشن منتخب کردہ درجہ بندی کے ماخذ کی بنیاد پر ایونٹس کے لیے درجہ بندی کے ستاروں کے ڈسپلے کو فعال کرتا ہے۔"
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "یہ آپریشن فولڈر ڈیوائس سے تمام png کو ہٹا دیتا ہے (پوسٹر بیک ڈراپ)"
+
+msgid "Tomato"
+msgstr "ٹماٹر"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "اپ ڈیٹ URL شروع نہیں کیا گیا پلگ ان کو پہلے پلگ ان مینو سے ایک بار کھولیں۔"
+
+msgid "Update check failed: {}"
+msgstr "اپ ڈیٹ چیک ناکام ہو گیا: {}"
+
+msgid "Update package not found!"
+msgstr "اپ ڈیٹ پیکج نہیں ملا!"
+
+msgid "VolumeBar Style:"
+msgstr "والیوم بار اسٹائل:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "ویدر پلگ ان: اندراج میں ترمیم کریں۔"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "ویدر پلگ ان: اندراجات کی فہرست"
+
+msgid "White"
+msgstr "سفید"
+
+msgid "YellowGreen"
+msgstr "پیلا سبز"
+
+msgid "You already have the latest version ({})."
+msgstr "آپ کے پاس پہلے سے ہی تازہ ترین ورژن ({}) ہے۔"
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "اس سے پہلے کہ آپ مقام کا کوڈ تلاش کر سکیں آپ کو شہر کا ایک درست نام درج کرنا ہوگا۔"
+
+msgid "imperial system"
+msgstr "سامراجی نظام"
+
+msgid "metric system"
+msgstr "میٹرک نظام"
+
+msgid "play/show Files"
+msgstr "فائلیں چلائیں / دکھائیں۔"
+
+msgid "volume2"
+msgstr "حجم 2"

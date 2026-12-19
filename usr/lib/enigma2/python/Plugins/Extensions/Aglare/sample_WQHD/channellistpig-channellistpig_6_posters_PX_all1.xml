@@ -1,0 +1,74 @@
+
+<screen name="ChannelSelectionPIG" label="With Live TV" base="ChannelSelection" position="0,0" size="2560,1440" title="Channel Selection" flags="wfNoBorder" backgroundColor="transparent">
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="2560,1440" zPosition="-98" />
+  <panel name="newchannellist" />
+  <widget source="Title" render="Label" position="48,43" size="1040,69" font="Regular;43" noWrap="1" transparent="1" valign="center" halign="left" zPosition="1" />
+  <widget source="ServiceEvent" render="Picon" position="1136,43" size="307,176" transparent="1" alphatest="blend" zPosition="22">
+    <convert type="ServiceName">Reference</convert>
+  </widget>
+  <eLabel position="41,40" size="1055,1303" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" />
+  <!--channelselectionmodification/-->
+  <widget name="list" position="48,125" size="1040,1200" zPosition="4" transparent="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" backgroundColorMarked="#00131a1d" foregroundColor="white" foregroundColorSelected="yellow" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="13" itemCornerRadiusSelected="13" serviceNumberFont="Regular;40" serviceNameFont="Regular;40" serviceInfoFont="Regular;37" colorServiceDescription="mint" colorServiceDescriptionSelected="white" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" progressbarBorderWidth="1" />
+  <!--channelselectionmodification/-->
+  <eLabel name="" position="1459,48" size="69,37" text="SNR" font="Regular; 29" transparent="1" zPosition="5" backgroundColor="background" />
+  <widget render="Progress" size="133,8" source="session.FrontendStatus" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="4" position="1536,63" zPosition="7">
+    <convert type="FrontendInfo">SNR</convert>
+  </widget>
+  <widget source="session.FrontendStatus" render="Label" position="1680,48" size="123,37" font="Regular; 29" backgroundColor="background" transparent="1" zPosition="23" valign="center" halign="left">
+    <convert type="FrontendInfo">SNR</convert>
+  </widget>
+  <eLabel name="" position="1459,93" size="69,37" text="AGC" font="Regular; 29" transparent="1" zPosition="5" backgroundColor="background" />
+  <widget render="Progress" size="133,8" source="session.FrontendStatus" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="4" position="1536,108" zPosition="7">
+    <convert type="FrontendInfo">AGC</convert>
+  </widget>
+  <widget source="session.FrontendStatus" render="Label" position="1680,93" size="85,37" font="Regular; 29" backgroundColor="background" transparent="1" zPosition="23" valign="center" halign="left">
+    <convert type="FrontendInfo">AGC</convert>
+  </widget>
+  <widget source="ServiceEvent" render="Label" position="1448,157" zPosition="1" size="387,43" font="Regular; 32" halign="center" backgroundColor="background" transparent="1" valign="center" noWrap="1">
+    <convert type="AglareServName2">Provider</convert>
+  </widget>
+  <eLabel name="" position="1136,227" size="53,53" font="icomoon; 40" text="" halign="center" zPosition="99" transparent="1" />
+  <widget source="ServiceEvent" render="Label" position="1196,227" zPosition="1" size="640,53" font="Regular; 37" halign="left" backgroundColor="background" transparent="1" valign="center">
+    <convert type="AglareServName2">%O %F %p %Y %f</convert>
+  </widget>
+  <widget source="ServiceEvent" render="Label" position="1136,283" zPosition="1" size="701,59" font="Regular; 37" noWrap="1" halign="left" backgroundColor="background" transparent="1" valign="center">
+    <convert type="AglareServName2">Reference</convert>
+  </widget>
+  <widget source="ServiceEvent" render="AgpInfoEvents" position="1107,592" size="733,368" font="Regular;24" transparent="1" zPosition="5" />
+  <widget source="ServiceEvent" render="AglareEventListDisplay" position="1847,653" size="667,267" backgroundColor="buttonsc" column0="10,100,yellow,Regular,30,0,0" column1="110,370,white,Regular,30,1,1" primetimeoffset="0" rowHeight="53" transparent="1" zPosition="50">
+    <convert type="AglareEventList">beginOnly=yes,primetime=yes,eventcount=5</convert>
+  </widget>
+  <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="1848,624" size="667,4" zPosition="99" />
+  <widget source="session.CurrentService" render="Label" position="1848,120" size="667,43" font="Regular;36" borderWidth="1" backgroundColor="background" transparent="1" halign="center" foregroundColor="white" zPosition="30" valign="center" noWrap="1">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="ServiceEvent" render="Progress" backgroundColor="progbg" cornerRadius="7" position="1848,547" size="667,13" zPosition="8" foregroundColor="green,yellow,red,horizontal">
+    <convert type="EventTime">Progress</convert>
+  </widget>
+  <widget source="ServiceEvent" render="Label" position="1848,560" size="667,53" font="Bold; 36" transparent="1" zPosition="8" valign="center" halign="left" noWrap="1">
+    <convert type="EventName">Name</convert>
+  </widget>
+  <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="4" position="1848,624" size="667,4" zPosition="99" />
+  <eLabel name="" position="1107,1301" size="40,40" font="icomoon; 32" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+  <widget source="ServiceEvent" render="Label" position="1160,1301" size="1365,45" font="Bold; 37" backgroundColor="background" transparent="1" noWrap="1" zPosition="8" valign="top">
+    <convert type="AglareEventName2">PrimeTimeWithDuration</convert>
+  </widget>
+  <widget source="session.VideoPicture" render="Pig" position="1848,160" zPosition="20" size="667,376" backgroundColor="transparent" transparent="0" />
+  <eLabel name="" position="1101,960" size="1429,347" zPosition="-90" cornerRadius="24" backgroundColor="mcolor2" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="1104,971" size="219,325" zPosition="91" />
+  <widget source="ServiceEvent" render="speedy_xtraPoster" position="1107,973" size="213,320" cornerRadius="27" zPosition="95" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="1344,971" size="219,325" zPosition="91" />
+  <widget source="ServiceEvent" render="speedy_xtraPoster" nexts="1" position="1347,973" size="213,320" cornerRadius="27" zPosition="95" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="1584,971" size="219,325" zPosition="91" />
+  <widget source="ServiceEvent" render="speedy_xtraPoster" nexts="2" position="1587,973" size="213,320" cornerRadius="27" zPosition="95" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="1824,971" size="219,325" zPosition="91" />
+  <widget source="ServiceEvent" render="speedy_xtraPoster" nexts="3" position="1827,973" size="213,320" cornerRadius="27" zPosition="95" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="2064,971" size="219,325" zPosition="91" />
+  <widget source="ServiceEvent" render="speedy_xtraPoster" nexts="4" position="2067,973" size="213,320" cornerRadius="27" zPosition="95" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="2304,971" size="219,325" zPosition="91" />
+  <widget source="ServiceEvent" render="speedy_xtraPoster" nexts="5" position="2307,973" size="213,320" cornerRadius="27" zPosition="95" />
+  <widget source="ServiceEvent" render="AglareBackdropX" position="1120,400" size="320,173" cornerRadius="19" zPosition="95" />
+  <widget source="ServiceEvent" render="AglareLogoX" position="1488,400" size="320,173" zPosition="1" />
+  <widget source="ServiceEvent" render="AgpStarX" position="1145,365" size="267,27" transparent="1" zPosition="22" />
+  <widget source="ServiceEvent" render="AglareParental" position="1431,348" size="67,67" zPosition="99" transparent="1" alphatest="blend" />
+</screen>

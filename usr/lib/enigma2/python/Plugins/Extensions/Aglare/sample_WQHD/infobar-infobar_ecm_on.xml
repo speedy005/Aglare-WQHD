@@ -1,0 +1,8 @@
+
+    <!--ecm-->
+  <widget source="session.CurrentService" render="AglareECMInfoRenderer" position="27,653" size="507,400" font="Regular;32" transparent="1" />
+  <eLabel backgroundColor="igsdt,igsdt,igsd,vertical" cornerRadius="40" position="13,640" size="533,427" zPosition="-99" />
+  <eLabel name="" position="13,571" size="533,69" foregroundColor="white" backgroundColor="white" cornerRadius="11" zPosition="-1" />
+  <eLabel name="" position="15,571" size="531,67" backgroundColor="igsd,igsd,igsd,vertical" cornerRadius="11" />
+  <eLabel name="" position="27,579" size="507,61" zPosition="1" transparent="1" text="ECM information" font="Regular; 40" halign="left" />
+  

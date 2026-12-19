@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:27+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s key imported!"
+msgstr "%s nøgle importeret!"
+
+msgid "1 poster"
+msgstr "1 plakat"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktiver/deaktiver ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktiver/deaktiver GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktiver/deaktiver IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktiver/deaktiver MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktiver/deaktiver PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktiver/deaktiver {}"
+
+msgid "Add"
+msgstr "Tilføje"
+
+msgid "All png are removed from folder!"
+msgstr "Al png er fjernet fra mappen!"
+
+msgid "Automatic"
+msgstr "Automatisk"
+
+msgid "Automatic download of backdrop"
+msgstr "Automatisk download af baggrund"
+
+msgid "Automatic download of poster"
+msgstr "Automatisk download af plakat"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Hent automatisk baggrund for yndlingsbegivenheder baseret på EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Hent automatisk plakater til yndlingsbegivenheder baseret på EPG"
+
+msgid "Back"
+msgstr "Tilbage"
+
+msgid "Backdrop"
+msgstr "Bagtæppe"
+
+msgid "Backdrop download error: {}"
+msgstr "Fejl ved download af baggrundsskærm: {}"
+
+msgid "BebasNeue"
+msgstr "GratisNeue"
+
+msgid "Black"
+msgstr "Sort"
+
+msgid "Blue"
+msgstr "Blå"
+
+msgid "Brown"
+msgstr "Brun"
+
+msgid "Cancel"
+msgstr "Ophæve"
+
+msgid "Channel Description Color:"
+msgstr "Kanalbeskrivelse Farve:"
+
+msgid "Channel Foreground Color:"
+msgstr "Kanalens forgrundsfarve:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Kanal valgt Beskrivelse Farve:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Kanalvalgt forgrundsfarve:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanalvalgsstil:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "By"
+
+msgid "Color Style:"
+msgstr "Farvestil:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Konfigurer forsinkelsestiden (i minutter), før du starter den automatiske plakatdownload"
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Tilpasningsværktøj til %s hud"
+
+msgid "Dark Green"
+msgstr "Mørkegrøn"
+
+msgid "Default"
+msgstr "Misligholdelse"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Slet"
+
+msgid "Download error: {}"
+msgstr "Downloadfejl: {}"
+
+msgid "Download in progress"
+msgstr "Download i gang"
+
+msgid "Download now backdrop"
+msgstr "Download nu baggrund"
+
+msgid "Download now poster"
+msgstr "Download plakat nu"
+
+msgid "Downloading Aglare..."
+msgstr "Downloader Aglare..."
+
+msgid "Edit"
+msgstr "Redigere"
+
+msgid "Enable Display Genre icons:"
+msgstr "Aktiver Display Genre-ikoner:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Aktiver Display InfoEvents:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Aktiver Display XMC-plakat:"
+
+msgid "Enable Parental Icons:"
+msgstr "Aktiver forældreikoner:"
+
+msgid "Enable Rating Star:"
+msgstr "Aktiver Rating Star:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Aktiver eller deaktiver caching under download af hændelser for at fremskynde gentagne søgninger."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Aktiver visning af udvidede begivenhedsoplysninger, herunder fuld rollebesætning, besætning, plotdetaljer og andre metadata, i info-widgetten."
+
+msgid "Error downloading files!"
+msgstr "Fejl ved download af filer!"
+
+msgid "Error loading: {}"
+msgstr "Fejl ved indlæsning: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Fejl {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Fejl: {}"
+
+msgid "EventView Style:"
+msgstr "EventView-stil:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Plakater"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Udgang"
+
+msgid "File Commander - Addon"
+msgstr ""
+
+msgid "File {} not found or empty"
+msgstr "Filen {} ikke fundet eller tom"
+
+msgid "Green"
+msgstr "Grøn"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Vil du importere nøglen {0} fra {1}?"
+
+msgid "Info..."
+msgstr ""
+
+msgid "InfoBar Date:"
+msgstr "InfoBar Dato:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "InfoBar stil:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Vejret:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Infobar_Dato"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr "Infobar_OAVejr"
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Installerer opdateringer..."
+
+msgid "Key empty"
+msgstr "Nøglen er tom"
+
+msgid "Key {} successfully loaded!"
+msgstr "Nøglen {} blev indlæst!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Lysegrå"
+
+msgid "LimeGreen"
+msgstr "Limegrøn"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Indlæs fra /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Lokal build ({}) er nyere end serverbuild ({})."
+
+msgid "Location code"
+msgstr "Lokationskode"
+
+msgid "MSN location search result"
+msgstr "MSN placering søgeresultat"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Mynte"
+
+msgid "No active providers enabled"
+msgstr "Ingen aktive udbydere aktiveret"
+
+msgid "OFF"
+msgstr "SLUKKET"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Kun OMDB"
+
+msgid "ON"
+msgstr "PÅ"
+
+msgid "Off"
+msgstr "Slukket"
+
+msgid "Orange"
+msgstr ""
+
+msgid "Personal API key for {}"
+msgstr "Personlig API-nøgle for {}"
+
+msgid "Pink"
+msgstr "Lyserød"
+
+msgid "Please enter a valid city name."
+msgstr "Indtast venligst et gyldigt bynavn."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Indtast venligst en gyldig lokationskode for byen."
+
+msgid "Poster download error: {}"
+msgstr "Fejl ved download af plakat: {}"
+
+msgid "Purple"
+msgstr "Lilla"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Vil du virkelig slette denne WeatherPlugin-indgang?"
+
+msgid "Red"
+msgstr "Rød"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Fjern al png (plakat - baggrund) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Genstart GUI nu?"
+
+msgid "Save"
+msgstr "Spare"
+
+msgid "Search Code"
+msgstr "Søg kode"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Anden Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Anden Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Anden Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr ""
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Vejr:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI lys"
+
+msgid "Select Your Font:"
+msgstr "Vælg din skrifttype:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Indstil tid vores - minut for download af baggrund"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Indstil tid vores - minut for plakat download"
+
+msgid "Settings Apikey Server"
+msgstr "Indstillinger Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Opsætning af Aglare Skin Info"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Vis ikoner, der repræsenterer genren for hver begivenhed (f.eks. action, komedie, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Vis forældrevejledningsikoner på begivenheder for at angive indholdsklassificering og aldersegnethed."
+
+msgid "Show poster from movie in local folder"
+msgstr "Vis plakat fra film i lokal mappe"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Hudstil:"
+
+msgid "SnowWhite"
+msgstr "Snehvide"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Begynd at downloade baggrund med det samme"
+
+msgid "Start downloading poster immediately"
+msgstr "Begynd at downloade plakaten med det samme"
+
+msgid "SteelBlue"
+msgstr "Stålblå"
+
+msgid "Style2"
+msgstr "Stil2"
+
+msgid "Style3"
+msgstr "Stil3"
+
+msgid "Style4"
+msgstr "Stil4"
+
+msgid "Support E2iplayer Skins:"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "TMDB Only"
+msgstr "Kun TMDB"
+
+msgid "Teal"
+msgstr "Blågrøn"
+
+msgid "The file %s is empty."
+msgstr "Filen %s er tom."
+
+msgid "The file %s was not found."
+msgstr "Filen %s blev ikke fundet."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Denne handling aktiverer visning af klassificeringsstjerner for begivenheder baseret på den valgte vurderingskilde."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Denne handling fjerner al png fra mappeenhed (Poster-Backdrop)"
+
+msgid "Tomato"
+msgstr "Tomat"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Opdater URL ikke initialiseret, åbn plugin'et én gang fra Plugins-menuen først."
+
+msgid "Update check failed: {}"
+msgstr "Opdateringstjek mislykkedes: {}"
+
+msgid "Update package not found!"
+msgstr "Opdateringspakken blev ikke fundet!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar stil:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Rediger indtastning"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Liste over poster"
+
+msgid "White"
+msgstr "Hvid"
+
+msgid "YellowGreen"
+msgstr "Gulgrøn"
+
+msgid "You already have the latest version ({})."
+msgstr "Du har allerede den seneste version ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Du skal indtaste et gyldigt bynavn, før du kan søge efter lokationskoden."
+
+msgid "imperial system"
+msgstr "imperialistisk system"
+
+msgid "metric system"
+msgstr "metrisk system"
+
+msgid "play/show Files"
+msgstr "afspil/vis filer"
+
+msgid "volume2"
+msgstr "bind 2"

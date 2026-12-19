@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Slovenian <translation-team-sl@lists.sourceforge.net>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+msgid "%s key imported!"
+msgstr "%s ključ uvožen!"
+
+msgid "1 poster"
+msgstr "1 plakat"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktiviraj/deaktiviraj ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktiviraj/deaktiviraj GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktiviraj/deaktiviraj IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktiviraj/deaktiviraj MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktiviraj/deaktiviraj PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktiviraj/deaktiviraj {}"
+
+msgid "Add"
+msgstr "Dodaj"
+
+msgid "All png are removed from folder!"
+msgstr "Vsi png so odstranjeni iz mape!"
+
+msgid "Automatic"
+msgstr "Samodejno"
+
+msgid "Automatic download of backdrop"
+msgstr "Samodejni prenos ozadja"
+
+msgid "Automatic download of poster"
+msgstr "Samodejni prenos plakata"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Samodejno pridobi ozadje za priljubljene dogodke na podlagi EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Samodejno pridobite plakate za priljubljene dogodke na podlagi EPG"
+
+msgid "Back"
+msgstr "Nazaj"
+
+msgid "Backdrop"
+msgstr "Ozadje"
+
+msgid "Backdrop download error: {}"
+msgstr "Napaka pri prenosu kulise: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Črna"
+
+msgid "Blue"
+msgstr "Modra"
+
+msgid "Brown"
+msgstr "Rjava"
+
+msgid "Cancel"
+msgstr "Prekliči"
+
+msgid "Channel Description Color:"
+msgstr "Barva opisa kanala:"
+
+msgid "Channel Foreground Color:"
+msgstr "Barva ospredja kanala:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Barva opisa izbranega kanala:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Barva ospredja izbranega kanala:"
+
+msgid "ChannelSelection Style:"
+msgstr "Slog izbire kanala:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Mesto"
+
+msgid "Color Style:"
+msgstr "Barvni slog:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Konfigurirajte čas zakasnitve (v minutah) pred začetkom samodejnega prenosa plakata"
+
+msgid "Crimson"
+msgstr "Škrlatno"
+
+msgid "Customization tool for %s Skin"
+msgstr "Orodje za prilagajanje preobleke %s"
+
+msgid "Dark Green"
+msgstr "Temno zelena"
+
+msgid "Default"
+msgstr "Privzeto"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Izbriši"
+
+msgid "Download error: {}"
+msgstr "Napaka pri prenosu: {}"
+
+msgid "Download in progress"
+msgstr "Prenos v teku"
+
+msgid "Download now backdrop"
+msgstr "Prenesite zdaj ozadje"
+
+msgid "Download now poster"
+msgstr "Prenesite zdaj plakat"
+
+msgid "Downloading Aglare..."
+msgstr "Prenašanje Aglare ..."
+
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Enable Display Genre icons:"
+msgstr "Omogoči ikone zvrsti prikaza:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Omogoči prikaz informacij o dogodkih:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Omogoči plakat Display XMC:"
+
+msgid "Enable Parental Icons:"
+msgstr "Omogoči starševske ikone:"
+
+msgid "Enable Rating Star:"
+msgstr "Omogoči oceno z zvezdico:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Omogočite ali onemogočite predpomnjenje med prenosom dogodkov, da pospešite ponavljajoča se iskanja."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Omogočite prikaz razširjenih informacij o dogodku, vključno s celotno igralsko zasedbo, posadko, podrobnostmi zapleta in drugimi metapodatki, v informacijskem gradniku."
+
+msgid "Error downloading files!"
+msgstr "Napaka pri prenosu datotek!"
+
+msgid "Error loading: {}"
+msgstr "Napaka pri nalaganju: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Napaka {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Napaka: {}"
+
+msgid "EventView Style:"
+msgstr "Slog pogleda dogodka:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Plakati"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Izhod"
+
+msgid "File Commander - Addon"
+msgstr ""
+
+msgid "File {} not found or empty"
+msgstr "Datoteke {} ni mogoče najti ali je prazna"
+
+msgid "Green"
+msgstr "zelena"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Uvoziti ključ {0} iz {1}?"
+
+msgid "Info..."
+msgstr "Informacije ..."
+
+msgid "InfoBar Date:"
+msgstr "Datum informacijske vrstice:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Slog vrstice z informacijami:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Vreme:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Infobar_Datum"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "Infobar_NO_Datum"
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobar_NI_Vreme"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Namestitev posodobitev ..."
+
+msgid "Key empty"
+msgstr "Ključ prazen"
+
+msgid "Key {} successfully loaded!"
+msgstr "Ključ {} je uspešno naložen!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr "Svetlo siva"
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Naloži iz /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Lokalna zgradba ({}) je novejša od zgradbe strežnika ({})."
+
+msgid "Location code"
+msgstr "Koda lokacije"
+
+msgid "MSN location search result"
+msgstr "Rezultat iskanja lokacije MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Kovnica"
+
+msgid "No active providers enabled"
+msgstr "Ni omogočenih aktivnih ponudnikov"
+
+msgid "OFF"
+msgstr "IZKLOP"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Samo OMDB"
+
+msgid "ON"
+msgstr "VKLOP"
+
+msgid "Off"
+msgstr "Izključeno"
+
+msgid "Orange"
+msgstr "Oranžna"
+
+msgid "Personal API key for {}"
+msgstr "Osebni ključ API za {}"
+
+msgid "Pink"
+msgstr "Roza"
+
+msgid "Please enter a valid city name."
+msgstr "Vnesite veljavno ime mesta."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Vnesite veljavno kodo lokacije za mesto."
+
+msgid "Poster download error: {}"
+msgstr "Napaka pri prenosu plakata: {}"
+
+msgid "Purple"
+msgstr "Vijolična"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Ali res želite izbrisati ta vnos WeatherPlugin?"
+
+msgid "Red"
+msgstr "Rdeča"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Odstrani vse png (plakat - ozadje) (V redu)"
+
+msgid "Restart GUI now?"
+msgstr "Naj znova zažene GUI?"
+
+msgid "Save"
+msgstr "Shrani"
+
+msgid "Search Code"
+msgstr "Iskalna koda"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Druga vrstica z informacijami_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Druga Infobar_NO_Vreme"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Druga Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Slog druge informacijske vrstice:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Vreme:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Luč uporabniškega vmesnika Segoe"
+
+msgid "Select Your Font:"
+msgstr "Izberite svojo pisavo:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Nastavite čas - minuto za prenos ozadja"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Nastavite čas - minuto za prenos plakata"
+
+msgid "Settings Apikey Server"
+msgstr "Nastavitve strežnika Apikey"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Nastavitev informacij o preobleki Aglare"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Pokaži ikone, ki predstavljajo žanr vsakega dogodka (npr. akcija, komedija, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Prikažite ikone za starševski nadzor na dogodkih, ki označujejo oceno vsebine in starostno primernost."
+
+msgid "Show poster from movie in local folder"
+msgstr "Prikaži plakat iz filma v lokalni mapi"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Slog kože:"
+
+msgid "SnowWhite"
+msgstr "Sneguljčica"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Takoj začnite prenašati ozadje"
+
+msgid "Start downloading poster immediately"
+msgstr "Takoj začnite prenašati plakat"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Slog2"
+
+msgid "Style3"
+msgstr "Slog3"
+
+msgid "Style4"
+msgstr "Slog4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Podpira preobleke E2iplayer:"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "TMDB Only"
+msgstr "Samo TMDB"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Datoteka %s je prazna."
+
+msgid "The file %s was not found."
+msgstr "Datoteke %s ni bilo mogoče najti."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ta operacija omogoča prikaz ocen z zvezdicami za dogodke na podlagi izbranega vira ocen."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ta operacija odstrani ves png iz mapne naprave (poster-ozadje)"
+
+msgid "Tomato"
+msgstr "Paradižnik"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Posodobitev URL-ja ni inicializirana, najprej enkrat odprite vtičnik v meniju Vtičniki."
+
+msgid "Update check failed: {}"
+msgstr "Preverjanje posodobitve ni uspelo: {}"
+
+msgid "Update package not found!"
+msgstr "Paket posodobitev ni bil najden!"
+
+msgid "VolumeBar Style:"
+msgstr "Slog vrstice glasnosti:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Uredi vnos"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: seznam vnosov"
+
+msgid "White"
+msgstr "Bela"
+
+msgid "YellowGreen"
+msgstr "rumenozelena"
+
+msgid "You already have the latest version ({})."
+msgstr "Najnovejšo različico ({}) že imate."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Preden lahko iščete kodo lokacije, morate vnesti veljavno ime mesta."
+
+msgid "imperial system"
+msgstr "imperialni sistem"
+
+msgid "metric system"
+msgstr "metrični sistem"
+
+msgid "play/show Files"
+msgstr "predvajaj/prikaži datoteke"
+
+msgid "volume2"
+msgstr "obseg2"

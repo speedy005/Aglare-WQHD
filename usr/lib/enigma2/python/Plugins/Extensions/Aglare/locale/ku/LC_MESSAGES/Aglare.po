@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Kurdish <translation-team-ku (at) ferheng.org>\n"
+"Language: ku\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "Mifteya %s hat importkirin!"
+
+msgid "1 poster"
+msgstr ""
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA çalak bike/çalak bike"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE çalak/çalak bike"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB aktîf bike/çalak bike"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOV çalak/çalak bike"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Bername TV çalak/çalak bike"
+
+msgid "Activate/Deactivate {}"
+msgstr "Çalak/çalak bike {}"
+
+msgid "Add"
+msgstr "Lêzêdekirin"
+
+msgid "All png are removed from folder!"
+msgstr "Hemû png ji peldankê têne rakirin!"
+
+msgid "Automatic"
+msgstr "Otomatîkî"
+
+msgid "Automatic download of backdrop"
+msgstr "Daxistina otomatîkî ya paşnavê"
+
+msgid "Automatic download of poster"
+msgstr "Daxistina otomatîk a posterê"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Ji bo bûyerên bijare yên li ser bingeha EPG-ê bixweber paşnavê bistînin"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Ji bo bûyerên bijare yên li ser bingeha EPG-ê bixweber posteran bistînin"
+
+msgid "Back"
+msgstr "Paş"
+
+msgid "Backdrop"
+msgstr ""
+
+msgid "Backdrop download error: {}"
+msgstr "Çewtiya dakêşana paşxanê: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Reş"
+
+msgid "Blue"
+msgstr "Şîn"
+
+msgid "Brown"
+msgstr "Qehweyî"
+
+msgid "Cancel"
+msgstr "Bişûndekirin"
+
+msgid "Channel Description Color:"
+msgstr "Rengê Danasîna Kanalê:"
+
+msgid "Channel Foreground Color:"
+msgstr "Rengê Pêşiya Kanalê:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Rengê Danasîna Hilbijartî ya Kanal:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Rengê Pêşiyê Hilbijartî Kanal:"
+
+msgid "ChannelSelection Style:"
+msgstr "Şêweya Hilbijartina Kanalê:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Bajar"
+
+msgid "Color Style:"
+msgstr "Şêweya Rengê:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Berî destpêkirina dakêşana posterê otomatîkî dema derengmayînê (bi hûrdeman) mîheng bikin"
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Customization tool for %s Skin"
+msgstr "Amûra kesanekirinê ji bo %s Çermê"
+
+msgid "Dark Green"
+msgstr "Keskê tarî"
+
+msgid "Default"
+msgstr "Destçûnî"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Jêbirin"
+
+msgid "Download error: {}"
+msgstr "Çewtiya dakêşanê: {}"
+
+msgid "Download in progress"
+msgstr "Daxistin di pêşveçûnê de ye"
+
+msgid "Download now backdrop"
+msgstr "Daxistin niha paşperdeya"
+
+msgid "Download now poster"
+msgstr "Niha posterê dakêşin"
+
+msgid "Downloading Aglare..."
+msgstr "Daxistina Aglare..."
+
+msgid "Edit"
+msgstr "Weşandin"
+
+msgid "Enable Display Genre icons:"
+msgstr "Îkonên Genre Display Çalak bike:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Vebijêrkên Agahdariya Nîşandanê çalak bikin:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Display XMC Poster çalak bike:"
+
+msgid "Enable Parental Icons:"
+msgstr "Îkonên dêûbav çalak bikin:"
+
+msgid "Enable Rating Star:"
+msgstr "Stêrka Nirxandinê Çalak bike:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Di dema dakêşana bûyerê de cachkirinê çalak bikin an neçalak bikin da ku lêgerînên dubare bilezînin."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Nîşandana agahdariya bûyera dirêjkirî, tevî kastê tevahî, ekîb, hûrguliyên komployê, û metadaneyên din, di widgeta agahdariyê de çalak bikin."
+
+msgid "Error downloading files!"
+msgstr "Di daxistina pelan de çewtî!"
+
+msgid "Error loading: {}"
+msgstr "Çewtiya barkirinê: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Çewtiya {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Çewtî: {}"
+
+msgid "EventView Style:"
+msgstr "Şêweya EventView:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Derî"
+
+msgid "File Commander - Addon"
+msgstr "Fermandarê Pelê - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Pela {} nehat dîtin an vala"
+
+msgid "Green"
+msgstr "Kesk"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Mifteya {0} ji {1} tê îmhakirin?"
+
+msgid "Info..."
+msgstr "Agahî..."
+
+msgid "InfoBar Date:"
+msgstr "Dîroka InfoBar:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Şêweya Bara Agahdariyê:"
+
+msgid "InfoBar Weather:"
+msgstr "Rewşa InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr ""
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Sazkirina nûvekirinan..."
+
+msgid "Key empty"
+msgstr "Key vala"
+
+msgid "Key {} successfully loaded!"
+msgstr "Mifteya {} bi serkeftî hat barkirin!"
+
+msgid "KhalidArtboldRegular"
+msgstr ""
+
+msgid "LightGray"
+msgstr ""
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Ji /tmp/{}key.txt bar bike"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Avakirina herêmî ({}) ji avakirina serverê ({}) nûtir e."
+
+msgid "Location code"
+msgstr "Koda cihan"
+
+msgid "MSN location search result"
+msgstr "Encama lêgerîna cîhê MSN"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr ""
+
+msgid "No active providers enabled"
+msgstr "No pêşkêşkerên çalak aktîfkirin"
+
+msgid "OFF"
+msgstr "JI"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Tenê OMDB"
+
+msgid "ON"
+msgstr "LI"
+
+msgid "Off"
+msgstr "Ji"
+
+msgid "Orange"
+msgstr "Porteqalî"
+
+msgid "Personal API key for {}"
+msgstr "Bişkojka API-ya kesane ji bo {}"
+
+msgid "Pink"
+msgstr "Pembe"
+
+msgid "Please enter a valid city name."
+msgstr "Ji kerema xwe navekî bajarekî derbasdar binivîse."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Ji kerema xwe kodek cîhê derbasdar ji bo bajêr binivîse."
+
+msgid "Poster download error: {}"
+msgstr "Çewtiya dakêşana posterê: {}"
+
+msgid "Purple"
+msgstr "Mor"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Bi rastî vê Têketina WeatherPlugin jêbirin?"
+
+msgid "Red"
+msgstr "Sor"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Hemî png (poster - paşperdeya) rake (OK)"
+
+msgid "Restart GUI now?"
+msgstr "Niha GUI ji nû ve bidin destpêkirin?"
+
+msgid "Save"
+msgstr "Rizgarkirin"
+
+msgid "Search Code"
+msgstr "Code Search"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Duyemîn Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Duyemîn Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Duyemîn Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "Stîla SecondInfobar:"
+
+msgid "SecondInfobar Weather:"
+msgstr ""
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Ronahiya UI ya Segoe"
+
+msgid "Select Your Font:"
+msgstr "Curenivîsa xwe Hilbijêre:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Ji bo dakêşana Backdrop-ê Demjimêra me - hûrdem destnîşan bikin"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Ji bo dakêşana Posterê Demjimêra me - Deqê Bikin"
+
+msgid "Settings Apikey Server"
+msgstr "Mîhengên Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Agahdariya Çermê Aglare saz bikin"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Îkonên ku celebê her bûyerê temsîl dikin nîşan bidin (mînak, çalakî, komedî, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Li ser bûyeran îkonên rêberiya dêûbav nîşan bidin da ku rêjeya naverokê û guncaniya temen destnîşan bikin."
+
+msgid "Show poster from movie in local folder"
+msgstr "Posterê ji fîlimê di peldanka herêmî de nîşan bide"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Şêweya Çermê:"
+
+msgid "SnowWhite"
+msgstr ""
+
+msgid "Start downloading backdrop immediately"
+msgstr "Tavilê dest bi daxistina paşxanê bikin"
+
+msgid "Start downloading poster immediately"
+msgstr "Tavilê dest bi daxistina posterê bikin"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Şêwe2"
+
+msgid "Style3"
+msgstr "Şêwe3"
+
+msgid "Style4"
+msgstr "Şêwe4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Piştgiriya çermên E2iplayer:"
+
+msgid "System"
+msgstr "Sîstem"
+
+msgid "TMDB Only"
+msgstr "Tenê TMDB"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Pela %s vala ye."
+
+msgid "The file %s was not found."
+msgstr "Pela %s nehat dîtin."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ev operasyon li ser bingeha çavkaniya nirxandinê ya hilbijartî, ji bo bûyeran nîşana stêrkên nirxandinê çalak dike."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Vê operasyonê hemî png ji cîhaza peldankê (Poster-Backdrop) jê dike"
+
+msgid "Tomato"
+msgstr "Bacanê sor"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Nûvekirina URL-ya ku nehatiye destpêkirin yekem car pêvekê ji menuya Pêvekan veke."
+
+msgid "Update check failed: {}"
+msgstr "Kontrolkirina nûvekirinê têk çû: {}"
+
+msgid "Update package not found!"
+msgstr "Pakêta nûvekirinê nehat dîtin!"
+
+msgid "VolumeBar Style:"
+msgstr "Şêweya VolumeBar:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Têketinê biguherîne"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Lîsteya navnîşan"
+
+msgid "White"
+msgstr "Spî"
+
+msgid "YellowGreen"
+msgstr ""
+
+msgid "You already have the latest version ({})."
+msgstr "Berê te guhertoya herî dawî ({}) heye."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Berî ku hûn li koda cîhê bigerin divê hûn navek bajarekî derbasdar binivîsin."
+
+msgid "imperial system"
+msgstr "sîstema emperyal"
+
+msgid "metric system"
+msgstr "sîstema metrîk"
+
+msgid "play/show Files"
+msgstr "lîstin / Pelan nîşan bide"
+
+msgid "volume2"
+msgstr "cild2"

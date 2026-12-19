@@ -1,0 +1,283 @@
+<screen name="SubsMenu" position="0,0" size="2560,1440" title="Choose Subtitles" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <widget name="title_label" position="48,131" size="1187,60" font="Regular; 40" transparent="1" backgroundColor="background" zPosition="2" halign="left" valign="center" foregroundColor="white" />
+    <widget name="subfile_label" position="48,203" size="1187,60" font="Regular; 40" transparent="1" backgroundColor="background" zPosition="2" halign="left" valign="center" foregroundColor="white" />
+    <widget name="menu_list" position="48,285" size="1187,533" zPosition="2" scrollbarMode="showOnDemand" itemHeight="67" transparent="1" font="Regular; 43" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" valign="center" />
+    <widget name="subfile_list" position="1357,797" size="1119,67" transparent="1" zPosition="10" scrollbarMode="showNever" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget name="copyright" position="61,1311" size="960,27" valign="center" halign="left" font="Regular;29" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+  </screen>
+  
+<screen name="SubsSetupMainMisc" position="0,0" size="2560,1440" title="Subtitles Search" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="config" position="48,131" size="1187,1200" zPosition="2" enableWrapAround="1" transparent="1" font="Regular; 40" itemHeight="67" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" valign="center" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+  </screen>
+  
+<screen name="SubsSearchSettings" position="0,0" size="2560,1440" title="Subtitles search settings" flags="wfNoBorder" backgroundColor="black">
+    <panel name="timedate" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget source="session.VideoPicture" render="Pig" position="1707,160" zPosition="20" size="829,467" backgroundColor="transparent" transparent="0" cornerRadius="19" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="4" position="48,120" size="1619,4" zPosition="99" />
+    <widget source="Title" render="Label" position="120,45" size="1556,69" font="Regular; 43" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="27" position="0,0" size="2560,1440" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+    <eLabel name="" position="27,40" size="1659,1303" zPosition="-90" cornerRadius="40" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget source="ScreenPath" render="Label" position="48,13" size="1840,29" backgroundColor="background" transparent="1" zPosition="1" font="Regular; 25" valign="center" halign="left" />
+    <widget name="config" position="48,165" size="1627,360" font="Regular;37" itemHeight="60" halign="left" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" transparent="1" itemCornerRadius="11" />
+    <widget source="header_name" render="Label" position="55,584" size="393,60" font="Regular; 40" halign="left" zPosition="1" backgroundColor="background" transparent="1" foregroundColor="gold" valign="center" />
+    <widget source="header_lang" render="Label" position="461,584" size="1000,60" font="Regular; 40" halign="left" zPosition="1" backgroundColor="background" transparent="1" foregroundColor="gold" valign="center" />
+    <widget source="header_state" render="Label" position="1493,584" size="160,60" font="Regular; 40" halign="left" zPosition="1" backgroundColor="background" transparent="1" foregroundColor="gold" valign="center" />
+    <widget source="providers" render="Listbox" position="48,653" size="1627,660" itemHeight="60" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11">
+      <convert type="TemplatedMultiContent">
+            {"templates":
+                {"default": (67, [
+MultiContentEntryText(pos = (7,0),   size = (400,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 0), # name,
+MultiContentEntryText(pos = (413,0),  size = (1000,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 1), # lang,
+MultiContentEntryText(pos = (1440,0), size = (160,60), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 2, color=0xFF000003) # enabled,
+                  ], True, "showOnDemand"),
+                "notselected": (67, [
+MultiContentEntryText(pos = (7,0),   size = (400,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 0), # name,
+MultiContentEntryText(pos = (413,0),  size = (1000,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 1), # lang,
+MultiContentEntryText(pos = (1440,0), size = (160,60), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 2, color=0xFF000003) # enabled,
+                  ], False, "showOnDemand")
+                  },
+                "fonts": [gFont("Regular", 37)],
+                "itemHeight": 60
+            }
+      </convert>
+    </widget>
+    <widget name="HelpWindow" position="249,843" size="1011,227" zPosition="1" transparent="1" alphatest="blend" />
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="4" position="53,555" size="693,4" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="4" position="973,555" size="693,4" zPosition="99" />
+    <eLabel name="" position="773,533" size="176,53" font="icomoon; 48" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    <ePixmap pixmap="top_logo.png" position="53,53" size="53,53" alphatest="on" transparent="0" zPosition="98" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+  </screen>
+  
+<screen name="SubsChooser" position="0,0" size="2560,1440" title="Choose Subtitles" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <widget name="file_list" position="48,131" size="1187,939" halign="left" itemHeight="59" enableWrapAround="1" transparent="1" font="Regular; 40" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" padding="27,32" textPadding="27,32" />
+    <widget name="menu_list" position="48,1133" size="1187,160" itemHeight="40" valign="center" halign="left" enableWrapAround="1" transparent="1" font="Regular; 40" scrollbarMode="showNever" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+  </screen>
+  
+<screen name="SubsSearchParamsMenu" position="0,0" size="2560,1440" title="Update Search params" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <widget source="sourceTitleInfo" render="Label" position="48,131" size="1187,67" font="Regular;40" halign="left" valign="center" backgroundColor="background" transparent="1" />
+    <widget source="sourceTitle" render="Label" position="48,205" size="1187,67" font="Regular;40" halign="left" valign="center" backgroundColor="background" transparent="1" />
+    <widget name="config" position="48,293" size="1187,660" itemHeight="60" enableWrapAround="1" transparent="1" font="Regular; 40" itemCornerRadius="11" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" />
+    <eLabel name="" position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="OK" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+  </screen>
+  
+<screen name="SubsSearch" position="fill" title="Subtitles search" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="timedate" />
+    <panel name="menutemp3" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <eLabel name="" position="2211,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="MENU" />
+    <widget source="session.VideoPicture" render="Pig" position="1724,160" zPosition="1" size="787,373" backgroundColor="transparent" transparent="0" />
+    <widget source="search_info" render="Listbox" position="45,171" size="1267,360" itemHeight="60" enableWrapAround="1" transparent="1" font="Regular; 37" scrollbarMode="showOnDemand">
+      <convert type="TemplatedMultiContent">
+            {"templates":
+                {"default": (60, [
+                  MultiContentEntryText(pos = (13,0),   size = (467,60),  font = 0, color = 0x21a2fb, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 0), # langname,
+                  MultiContentEntryText(pos = (493,0),   size = (1133,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 1)
+                ], False, "showNever"),
+                },
+                "fonts": [gFont("Regular", 40)],
+                "itemHeight":60,
+            }
+      </convert>
+    </widget>
+    <widget source="header_country" render="Label" position="59,579" size="333,60" font="Regular; 40" halign="left" backgroundColor="background" foregroundColor="yellow" transparent="1" />
+    <widget source="header_release" render="Label" position="384,579" size="1523,60" font="Regular; 40" halign="left" backgroundColor="background" foregroundColor="yellow" transparent="1" />
+    <widget source="header_provider" render="Label" position="1960,579" size="267,60" font="Regular; 40" halign="left" backgroundColor="background" foregroundColor="yellow" transparent="1" />
+    <widget source="header_sync" render="Label" position="2333,579" size="93,60" font="Regular; 40" halign="left" backgroundColor="background" foregroundColor="yellow" transparent="1" />
+    <widget name="loadmessage" position="45,656" size="2448,660" font="Regular;43" valign="center" halign="center" backgroundColor="background90" />
+    <widget name="errormessage" position="45,656" size="2448,660" font="Regular;43" valign="center" halign="center" foregroundColor="red" zPosition="1" backgroundColor="background90" />
+    <widget source="subtitles" render="Listbox" position="45,656" size="2448,660" zPosition="-1" itemHeight="60" enableWrapAround="1" transparent="1" font="Regular; 37" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11">
+      <convert type="TemplatedMultiContent">
+            {"templates":
+                {"default": (60, [
+MultiContentEntryPixmapAlphaBlend(pos = (3,11),   size = (53,53), png=0), # key,
+MultiContentEntryText(pos = (60,0),   size = (267,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 1), # language,
+MultiContentEntryText(pos = (333,0),  size = (1533,60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 2), # filename,
+MultiContentEntryText(pos = (1912,0), size = (400,60), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,  text = 3), # size,
+MultiContentEntryPixmapAlphaBlend(pos = (2280,5),   size = (48,48), png=4), # syncPng,
+                  ], True, "showOnDemand"),
+                  },
+                "fonts": [gFont("Regular", 37), gFont("Regular", 27)],
+                "itemHeight": 60
+            }
+      </convert>
+    </widget>
+    <eLabel name="" position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="OK" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="32,560" size="2453,80" zPosition="-80" />
+    <widget name="poster" position="1380,144" size="267,400" zPosition="2" scale="1" />
+  </screen>
+  
+<screen name="SubsDownloadedSelection" position="0,0" size="2560,1440" title="Downloaded Subtitles" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="menutemp3" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="36,147" size="2453,80" zPosition="-80" />
+    <eLabel name="" position="2371,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="INFO" />
+    <widget source="header_name" render="Label" position="160,165" size="1600,67" font="Regular; 40" halign="left" foregroundColor="yellow" transparent="1" />
+    <widget source="header_provider" render="Label" position="1760,165" size="400,67" font="Regular; 40" halign="left" foregroundColor="yellow" transparent="1" />
+    <widget source="header_date" render="Label" position="2107,165" size="345,67" font="Regular; 40" halign="left" foregroundColor="yellow" backgroundColor="background" transparent="1" />
+    <widget source="subtitles" render="Listbox" position="53,253" size="2440,1080" itemHeight="60" enableWrapAround="1" transparent="1" font="Regular; 37" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11">
+      <convert type="TemplatedMultiContent">
+            {"templates":
+                {"default": (67, [
+ MultiContentEntryPixmapAlphaBlend(pos = (13, 13),   size = (53, 53), png=0), # key,
+ MultiContentEntryText(pos=(7,92), size=(13, 1), border_width=1, border_color=0x282828 ), # border
+ MultiContentEntryText(pos = (120, 0),   size = (1587, 60),  font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=1, color=0xFF000004), # name,
+ MultiContentEntryText(pos = (1587, 0),  size = (400, 60),  font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER,  text = 2, color=0xFF000004), # provider,
+ MultiContentEntryText(pos = (2013, 0), size = (293, 60), font = 0, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER,  text = 3, color=0xFF000004), # date,
+                  ], True, "showOnDemand"),
+                  },
+                "fonts": [gFont("Regular", 37)],
+                "itemHeight": 60
+            }
+      </convert>
+    </widget>
+    <widget source="entries_sum" render="Label" position="1697,1360" size="667,67" font="Regular;40" halign="left" backgroundColor="background" transparent="1" foregroundColor="green" />
+  </screen>
+  
+<screen name="SubsDownloadedSubtitlesMenu" position="0,0" size="2560,1440" title="Downloaded Subtitles - Settings" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="configlist45" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+  </screen>
+  
+<screen name="SubsSupportSettings" position="0,0" size="2560,1440" title="" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <widget source="menuList" render="Listbox" position="48,131" size="1187,533" scrollbarMode="showNever" itemHeight="67" transparent="1" padding="27,0" textPadding="27,0" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11">
+      <convert type="TemplatedMultiContent">
+      {"templates":
+      {"default": (67, [
+      MultiContentEntryText(pos=(7, 0), size=(1133, 67), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=0,)
+                  ], True, "showOnDemand"),
+                  },
+                "fonts": [gFont("Regular", 40)],
+                "itemHeight": 67
+            }
+      </convert>
+    </widget>
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+  </screen>
+  
+<screen name="SubsSetupGeneral" position="0,0" size="2560,1440" title="General settings" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget name="config" position="48,131" size="1187,1200" font="Regular; 40" halign="left" valign="center" itemHeight="67" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" transparent="1" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+  </screen>
+  
+<screen name="SubsSetupExternal" position="0,0" size="2560,1440" title="External Subtitles settings" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget name="HelpWindow" position="1304,784" size="1011,227" zPosition="1" transparent="1" alphatest="blend" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="config" position="48,131" size="1187,1200" font="Regular; 40" halign="left" valign="center" itemHeight="67" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" transparent="1" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+  </screen>
+  
+<screen name="SubsSetupDVBPlayer" position="0,0" size="2560,1440" title="DVB player settings" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget name="HelpWindow" position="1304,784" size="1011,227" zPosition="1" transparent="1" alphatest="blend" />
+    <widget name="config" position="48,131" size="1187,1200" font="Regular; 40" itemHeight="67" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" valign="center" scrollbarMode="showOnDemand" transparent="1" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+  </screen>
+  
+<screen name="SubsSearchProviderMenu" position="0,0" size="2560,1440" title="ConfigListScreen" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget alphatest="blend" name="HelpWindow" position="37,973" size="1011,227" transparent="1" zPosition="99" />
+    <widget name="config" position="48,131" size="1187,667" font="Regular;35" itemHeight="67" scrollbarMode="showOnDemand" transparent="1" zPosition="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="11" />
+    <ePixmap name="" position="2213,1051" size="240,240" pixmap="main/ico/subssupport.png" alphatest="on" zPosition="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
+  </screen>
+  
+<screen name="HistoryListScreen" position="333,944" zPosition="10" size="800,293" flags="wfNoBorder" backgroundColor="grdd" transparent="0">
+    <widget source="suggestionstitle" render="Label" position="0,0" size="800,47" foregroundColor="red" font="Regular; 37" halign="center" valign="center" backgroundColor="background" transparent="1" />
+    <widget source="suggestionslist" render="Listbox" position="0,61" size="800,233" enableWrapAround="1" scrollbarMode="showOnDemand" transparent="1" backgroundColor="background" itemHeight="47">
+      <convert type="TemplatedMultiContent">
+{"templates":
+{"default": (47, [
+MultiContentEntryText(pos = (0, 0),   size = (907, 47),  font = 0, flags = RT_HALIGN_LEFT,  text = 0), # title,
+], True, "showNever"),
+"notselected": (47, [
+MultiContentEntryText(pos = (0, 0),   size = (907, 47),  font = 0, flags = RT_HALIGN_LEFT,  text = 0), # title,
+], False, "showNever")
+},
+"fonts": [gFont("Regular", 35), gFont("Regular", 29)],
+"itemHeight": 47
+}
+</convert>
+    </widget>
+  </screen>
+  
+<screen name="SuggestionsListScreen" position="1405,944" zPosition="10" size="813,293" flags="wfNoBorder" backgroundColor="grdd" transparent="0">
+    <widget source="suggestionstitle" render="Label" position="0,0" size="813,47" foregroundColor="green" font="Regular;37" halign="center" valign="center" backgroundColor="background" transparent="1" />
+    <widget source="suggestionslist" render="Listbox" position="0,57" size="813,233" enableWrapAround="1" scrollbarMode="showOnDemand" transparent="1" backgroundColor="background" itemHeight="47">
+      <convert type="TemplatedMultiContent">
+{"templates":
+{"default": (47, [
+MultiContentEntryText(pos = (0, 0),   size = (907, 47),  font = 0, flags = RT_HALIGN_LEFT,  text = 0), # title,
+], True, "showNever"),
+"notselected": (47, [
+MultiContentEntryText(pos = (0, 0),   size = (907, 47),  font = 0, flags = RT_HALIGN_LEFT,  text = 0), # title,
+], False, "showNever")
+},
+"fonts": [gFont("Regular", 35), gFont("Regular", 29)],
+"itemHeight": 47
+}
+</convert>
+    </widget>
+  </screen>
+  

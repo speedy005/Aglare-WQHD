@@ -1,0 +1,24 @@
+  <fonts>
+    <font filename="lcd.ttf" name="LCD" scale="100" />
+    <font filename="tuxtxt.ttf" name="Console" scale="100" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/Greta.ttf" name="Regular" scale="96" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/DroidSans.ttf" name="Regularn" scale="100" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/DroidSans-Bold.ttf" name="Bold" scale="100" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/arial.ttf" name="Replacement" scale="100" replacement="1" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/icomoon.ttf" name="icomoon" scale="100" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/OpenSans-Regular.ttf" name="OpenSans" scale="100" />
+    <font filename="/usr/share/enigma2/Aglare-WQHD/fonts/TickingTimebombBB.ttf" name="digiclock" scale="100" />
+    <alias name="PluginBrowser0" font="Regular" size="37" height="80" />
+    <alias name="PluginBrowser1" font="Regular" size="32" />
+    <alias name="ChoiceList" font="Regular" size="40" height="64" />
+    <alias name="VirtualKeyBoard" font="Regular" size="56" height="91" />
+    <alias name="FileList" font="Regular" size="37" height="64" />
+    <alias name="PlayList" font="Regular" size="37" height="64" />
+    <alias name="ServiceInfo" font="Regular" size="40" height="56" />
+    <alias name="SelectionList" font="Regular" size="40" height="56" />
+    <alias name="FileListMulti" font="Regular" size="40" height="56" />
+    <alias name="HelpMenuListExt0" font="Regular" size="43" height="100" />
+    <alias name="HelpMenuListExt1" font="Regular" size="37" />
+    <alias name="HelpMenuList" font="OpenSans" size="27" height="67" />
+    <alias name="Dreamexplorer" font="Regular" size="37" height="48" />
+  </fonts>

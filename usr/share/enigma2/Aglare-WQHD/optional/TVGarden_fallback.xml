@@ -1,0 +1,5 @@
+<skin>
+  <screen name="AglareOptionalTVGarden" flags="wfNoBorder">
+    <eLabel position="0,0" size="2560,1440" backgroundColor="wpuc,wpmc,wplc,vertical" zPosition="-10" />
+  </screen>
+</skin>

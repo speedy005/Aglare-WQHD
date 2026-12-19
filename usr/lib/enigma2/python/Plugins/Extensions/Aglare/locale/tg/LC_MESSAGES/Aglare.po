@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Tajik <rkovacs@khujand.org>\n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "%s калид ворид карда шуд!"
+
+msgid "1 poster"
+msgstr "1 плакат"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA-ро фаъол / ғайрифаъол кунед"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE-ро фаъол / ғайрифаъол кунед"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB-ро фаъол / ғайрифаъол кунед"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "МОЛОТОВ-ро фаъол/фаъол кунед"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMMETV-ро фаъол / ғайрифаъол кунед"
+
+msgid "Activate/Deactivate {}"
+msgstr "Фаъол/хомӯш кардани {}"
+
+msgid "Add"
+msgstr "Илова"
+
+msgid "All png are removed from folder!"
+msgstr "Ҳама png аз ҷузвдон хориҷ карда шудаанд!"
+
+msgid "Automatic"
+msgstr "Автоматӣ"
+
+msgid "Automatic download of backdrop"
+msgstr "Зеркашии худкори замина"
+
+msgid "Automatic download of poster"
+msgstr "Зеркашии автоматии плакат"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Ба таври худкор замина барои рӯйдодҳои дӯстдошта дар асоси EPG гиред"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Ба таври худкор плакатҳоро барои рӯйдодҳои дӯстдошта дар асоси EPG гиред"
+
+msgid "Back"
+msgstr "Бозгашт"
+
+msgid "Backdrop"
+msgstr "Замина"
+
+msgid "Backdrop download error: {}"
+msgstr "Хатогии зеркашии замина: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Сиёҳ"
+
+msgid "Blue"
+msgstr "Кабуд"
+
+msgid "Brown"
+msgstr "Браун"
+
+msgid "Cancel"
+msgstr "Бекор кардан"
+
+msgid "Channel Description Color:"
+msgstr "Тавсифи канал Ранги:"
+
+msgid "Channel Foreground Color:"
+msgstr "Ранги пешинаи канал:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Тавсифи канали интихобшуда Ранги:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Ранги пешакии канал интихобшуда:"
+
+msgid "ChannelSelection Style:"
+msgstr "Услуби интихоби канал:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Интихоби канал_1_Постер_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "Интихоби канал_1_Постер_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "Интихоби канал_4_Постерҳо_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "Интихоби канал_6_Постерҳо_EX"
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "Интихоби канал_6_Постерҳо_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "Интихоби Channel_NO_Плакатҳо"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "Интихоби Channel_NO_Picon_NO_Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Шаҳр"
+
+msgid "Color Style:"
+msgstr "Услуби ранг:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Пеш аз оғози зеркашии автоматии плакат вақти таъхирро (бо дақиқаҳо) танзим кунед"
+
+msgid "Crimson"
+msgstr "Арғувон"
+
+msgid "Customization tool for %s Skin"
+msgstr "Асбоби мутобиқсозӣ барои %s Skin"
+
+msgid "Dark Green"
+msgstr "Сабзи сиёҳ"
+
+msgid "Default"
+msgstr "Пешфарз"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Нобуд кунед"
+
+msgid "Download error: {}"
+msgstr "Хатои боргирӣ: {}"
+
+msgid "Download in progress"
+msgstr "Зеркашӣ идома дорад"
+
+msgid "Download now backdrop"
+msgstr "Ҳоло замина зеркашӣ кунед"
+
+msgid "Download now poster"
+msgstr "Ҳоло плакатро зеркашӣ кунед"
+
+msgid "Downloading Aglare..."
+msgstr ""
+
+msgid "Edit"
+msgstr "Таҳрир"
+
+msgid "Enable Display Genre icons:"
+msgstr "Нишонаҳои жанри намоишро фаъол созед:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Намоиши InfoEvents-ро фаъол созед:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "Намоиши плакати XMC-ро фаъол созед:"
+
+msgid "Enable Parental Icons:"
+msgstr "Нишонаҳои волидайнро фаъол созед:"
+
+msgid "Enable Rating Star:"
+msgstr "Ситораи рейтингро фаъол созед:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Барои суръат бахшидан ба ҷустуҷӯҳои такрорӣ кэшро ҳангоми зеркашии ҳодиса фаъол ё ғайрифаъол кунед."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Дар виҷети иттилоот намоиши маълумоти васеъи рӯйдод, аз ҷумла ҳайати пурра, экипаж, тафсилоти сюжет ва дигар метадотаҳоро фаъол созед."
+
+msgid "Error downloading files!"
+msgstr "Хатогӣ ҳангоми зеркашии файлҳо!"
+
+msgid "Error loading: {}"
+msgstr "Хатогии боркунӣ: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Хатои {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Хатогӣ: {}"
+
+msgid "EventView Style:"
+msgstr "Услуби EventView:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Плакатҳо"
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Баромадгоҳ"
+
+msgid "File Commander - Addon"
+msgstr "Фармондеҳи файл - Addon"
+
+msgid "File {} not found or empty"
+msgstr "Файли {} ёфт нашуд ё холӣ"
+
+msgid "Green"
+msgstr "Сабз"
+
+msgid "Greta"
+msgstr "Грета"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Калиди {0} аз {1} ворид карда шавад?"
+
+msgid "Info..."
+msgstr "Маълумот..."
+
+msgid "InfoBar Date:"
+msgstr "Санаи лавҳаи маълумот:"
+
+msgid "InfoBar ECM:"
+msgstr "ECM InfoBar:"
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "Услуби InfoBar:"
+
+msgid "InfoBar Weather:"
+msgstr "Обу ҳавои InfoBar:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr "Маълумот_Сана"
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr "Infobar_NO_Сана"
+
+msgid "Infobar_NO_Weather"
+msgstr ""
+
+msgid "Infobar_OAWeather"
+msgstr "Infobar_OAWҳаво"
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Насб кардани навсозиҳо..."
+
+msgid "Key empty"
+msgstr "Калид холӣ"
+
+msgid "Key {} successfully loaded!"
+msgstr "Калиди {} бомуваффақият бор карда шуд!"
+
+msgid "KhalidArtboldRegular"
+msgstr "ХолидАртболд Мунтазам"
+
+msgid "LightGray"
+msgstr "Хокистари равшан"
+
+msgid "LimeGreen"
+msgstr "Оҳаки сабз"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Аз /tmp/{}key.txt бор кунед"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Сохтани маҳаллӣ ({}) аз сохтани сервер ({}) навтар аст."
+
+msgid "Location code"
+msgstr "Рамзи ҷойгиршавӣ"
+
+msgid "MSN location search result"
+msgstr "Натиҷаи ҷустуҷӯи макони MSN"
+
+msgid "MV Boli"
+msgstr "М.В.Боли"
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "пудинагӣ"
+
+msgid "No active providers enabled"
+msgstr "Ягон провайдери фаъол фаъол нашудааст"
+
+msgid "OFF"
+msgstr "ХОМӮШ"
+
+msgid "OK"
+msgstr "ДУРУСТ"
+
+msgid "OMDB Only"
+msgstr "Танҳо OMDB"
+
+msgid "ON"
+msgstr "ДАР БОРАИ"
+
+msgid "Off"
+msgstr "Хомӯш"
+
+msgid "Orange"
+msgstr "норанҷӣ"
+
+msgid "Personal API key for {}"
+msgstr "Калиди API шахсӣ барои {}"
+
+msgid "Pink"
+msgstr "Гулобӣ"
+
+msgid "Please enter a valid city name."
+msgstr "Лутфан номи дурусти шаҳрро ворид кунед."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Лутфан рамзи ҷойгиршавии дурусти шаҳрро ворид кунед."
+
+msgid "Poster download error: {}"
+msgstr "Хатои зеркашии плакат: {}"
+
+msgid "Purple"
+msgstr "Бунафш"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Дар ҳақиқат ин Вуруди WeatherPlugin нест карда мешавад?"
+
+msgid "Red"
+msgstr "Сурх"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Ҳама png-ро нест кунед (плакат - замина) (Хуб)"
+
+msgid "Restart GUI now?"
+msgstr "Ҳоло GUI-ро аз нав оғоз кунед?"
+
+msgid "Save"
+msgstr "Захира кунед"
+
+msgid "Search Code"
+msgstr "Рамзи ҷустуҷӯ"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Дуюм Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Дуюм Infobar_NO_Weather"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Дуюм Infobar_OAWҳаво"
+
+msgid "SecondInfobar Posterx:"
+msgstr "Posterx SecondInfobar:"
+
+msgid "SecondInfobar Style:"
+msgstr "Услуби дуюмдараҷа:"
+
+msgid "SecondInfobar Weather:"
+msgstr "Обу ҳавои SecondInfobar:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Нури Segoe UI"
+
+msgid "Select Your Font:"
+msgstr "Шрифти худро интихоб кунед:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Вақти мо - дақиқаро барои зеркашии замина таъин кунед"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Вақти мо - дақиқаро барои зеркашии плакат таъин кунед"
+
+msgid "Settings Apikey Server"
+msgstr "Танзимоти Apikey Server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Танзимоти Aglare Skin Info"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Нишонаҳоеро нишон диҳед, ки жанри ҳар як ҳодисаро намояндагӣ мекунанд (масалан, амал, комедия, драма)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Нишонаҳои роҳнамоии волидайнро дар рӯйдодҳо нишон диҳед, то рейтинги мундариҷа ва мувофиқати синну солро нишон диҳанд."
+
+msgid "Show poster from movie in local folder"
+msgstr "Намоиши плакат аз филм дар папкаи маҳаллӣ"
+
+msgid "Sienna"
+msgstr "Сиена"
+
+msgid "Skin Style:"
+msgstr "Услуби пӯст:"
+
+msgid "SnowWhite"
+msgstr "Сафеди барфи"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Зеркашии замина фавран оғоз кунед"
+
+msgid "Start downloading poster immediately"
+msgstr "Зеркашии плакатро фавран оғоз кунед"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Услуб 2"
+
+msgid "Style3"
+msgstr "Услуб 3"
+
+msgid "Style4"
+msgstr "Услуб 4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Дастгирии пӯстҳои E2iplayer:"
+
+msgid "System"
+msgstr "Система"
+
+msgid "TMDB Only"
+msgstr "Танҳо TMDB"
+
+msgid "Teal"
+msgstr ""
+
+msgid "The file %s is empty."
+msgstr "Файли %s холӣ аст."
+
+msgid "The file %s was not found."
+msgstr "Файли %s ёфт нашуд."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ин амалиёт имкон медиҳад, ки ситораҳои рейтинги рӯйдодҳо дар асоси манбаи рейтинги интихобшуда намоиш дода шаванд."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ин амалиёт ҳамаи png-ро аз дастгоҳи ҷузвдон нест мекунад (Плакат-Замин)"
+
+msgid "Tomato"
+msgstr "Помидор"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "URL-и навсозӣ оғоз карда нашудааст, аввал плагинро як маротиба аз менюи плагинҳо кушоед."
+
+msgid "Update check failed: {}"
+msgstr "Санҷиши навсозӣ ноком шуд: {}"
+
+msgid "Update package not found!"
+msgstr "Бастаи навсозӣ ёфт нашуд!"
+
+msgid "VolumeBar Style:"
+msgstr "Услуби VolumeBar:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Таҳрири вуруд"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Рӯйхати вурудот"
+
+msgid "White"
+msgstr "Сафед"
+
+msgid "YellowGreen"
+msgstr "Зард Сабз"
+
+msgid "You already have the latest version ({})."
+msgstr "Шумо аллакай версияи охирини ({}) доред."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Пеш аз ҷустуҷӯи рамзи ҷойгиршавӣ, шумо бояд номи дурусти шаҳрро ворид кунед."
+
+msgid "imperial system"
+msgstr "системаи империалистй"
+
+msgid "metric system"
+msgstr "системаи метрӣ"
+
+msgid "play/show Files"
+msgstr "Файлҳоро бозӣ/намоиш диҳед"
+
+msgid "volume2"
+msgstr "ҷилди 2"

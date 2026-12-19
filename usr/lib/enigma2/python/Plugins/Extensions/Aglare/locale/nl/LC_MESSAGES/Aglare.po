@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Dutch <vertaling@vrijschrift.org>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s key imported!"
+msgstr "%s sleutel geïmporteerd!"
+
+msgid "1 poster"
+msgstr "1 affiche"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMA activeren/deactiveren"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLE activeren/deactiveren"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDB activeren/deactiveren"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "MOLOTOV activeren/deactiveren"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "PROGRAMMETV activeren/deactiveren"
+
+msgid "Activate/Deactivate {}"
+msgstr "Activeer/deactiveer {}"
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "All png are removed from folder!"
+msgstr "Alle png zijn uit de map verwijderd!"
+
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgid "Automatic download of backdrop"
+msgstr "Automatische download van achtergrond"
+
+msgid "Automatic download of poster"
+msgstr "Automatisch downloaden van poster"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Haal automatisch de achtergrond op voor favoriete evenementen op basis van EPG"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Haal automatisch posters op voor favoriete evenementen op basis van EPG"
+
+msgid "Back"
+msgstr "Rug"
+
+msgid "Backdrop"
+msgstr "Achtergrond"
+
+msgid "Backdrop download error: {}"
+msgstr "Achtergronddownloadfout: {}"
+
+msgid "BebasNeue"
+msgstr "Gratis Neue"
+
+msgid "Black"
+msgstr "Zwart"
+
+msgid "Blue"
+msgstr "Blauw"
+
+msgid "Brown"
+msgstr "Bruin"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Channel Description Color:"
+msgstr "Kanaalbeschrijving Kleur:"
+
+msgid "Channel Foreground Color:"
+msgstr "Voorgrondkleur van kanaal:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Geselecteerd kanaal Beschrijving Kleur:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Kanaal geselecteerde voorgrondkleur:"
+
+msgid "ChannelSelection Style:"
+msgstr "Kanaalselectiestijl:"
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "KanaalSelectie_1_Poster_EX"
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr "KanaalSelectie_1_Poster_X"
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "KanaalSelectie_4_Posters_EX"
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr "KanaalSelectie_4_Posters_X"
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "KanaalSelectie_6_Posters_EX"
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr "KanaalSelectie_6_Posters_X"
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "KanaalSelectie_BackDrop_H_EX"
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "KanaalSelectie_BackDrop_H_PX"
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr "KanaalSelectie_BackDrop_V_EX"
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "KanaalSelectie_BackDrop_V_PX"
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "KanaalSelectie_NO_Posters"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "KanaalSelectie_NO_Posters_NO_Picon"
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr "Kanaalselectie_big_mini_tv"
+
+msgid "City"
+msgstr "Stad"
+
+msgid "Color Style:"
+msgstr "Kleurstijl:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Configureer de vertragingstijd (in minuten) voordat u de automatische posterdownload start"
+
+msgid "Crimson"
+msgstr "Karmozijnrood"
+
+msgid "Customization tool for %s Skin"
+msgstr "Aanpassingstool voor %s Skin"
+
+msgid "Dark Green"
+msgstr "Donkergroen"
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "Del Line"
+msgstr "Del Lijn"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Download error: {}"
+msgstr "Downloadfout: {}"
+
+msgid "Download in progress"
+msgstr "Bezig met downloaden"
+
+msgid "Download now backdrop"
+msgstr "Achtergrond nu downloaden"
+
+msgid "Download now poster"
+msgstr "Nu affiche downloaden"
+
+msgid "Downloading Aglare..."
+msgstr "Aglare downloaden..."
+
+msgid "Edit"
+msgstr "Bewerking"
+
+msgid "Enable Display Genre icons:"
+msgstr "Pictogrammen voor weergavegenre inschakelen:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Schakel InfoEvents weergeven in:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "XMC-poster weergeven inschakelen:"
+
+msgid "Enable Parental Icons:"
+msgstr "Schakel pictogrammen voor ouderlijk toezicht in:"
+
+msgid "Enable Rating Star:"
+msgstr "Beoordelingsster inschakelen:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Schakel caching in of uit tijdens het downloaden van gebeurtenissen om herhaalde zoekopdrachten te versnellen."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Schakel de weergave van uitgebreide evenementinformatie in, inclusief de volledige cast, crew, plotdetails en andere metadata, in de infowidget."
+
+msgid "Error downloading files!"
+msgstr "Fout bij het downloaden van bestanden!"
+
+msgid "Error loading: {}"
+msgstr "Fout bij laden: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Fout {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Fout: {}"
+
+msgid "EventView Style:"
+msgstr "EventView-stijl:"
+
+msgid "EventView_7_Posters"
+msgstr ""
+
+msgid "EventView_NO_Posters"
+msgstr ""
+
+msgid "Exit"
+msgstr "Uitgang"
+
+msgid "File Commander - Addon"
+msgstr "Bestandscommandant - Add-on"
+
+msgid "File {} not found or empty"
+msgstr "Bestand {} niet gevonden of leeg"
+
+msgid "Green"
+msgstr "Groente"
+
+msgid "Greta"
+msgstr ""
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Sleutel {0} importeren uit {1}?"
+
+msgid "Info..."
+msgstr ""
+
+msgid "InfoBar Date:"
+msgstr "Infobalk Datum:"
+
+msgid "InfoBar ECM:"
+msgstr "Infobalk ECM:"
+
+msgid "InfoBar PosterX:"
+msgstr "InfobalkposterX:"
+
+msgid "InfoBar Style:"
+msgstr "Infobalkstijl:"
+
+msgid "InfoBar Weather:"
+msgstr "InfoBar Weer:"
+
+msgid "InfoBar Xtraevent:"
+msgstr "InfoBar Xtra-evenement:"
+
+msgid "Infobar_Date"
+msgstr "Infobalk_Datum"
+
+msgid "Infobar_MSNWeather"
+msgstr "Infobar_MSNWeer"
+
+msgid "Infobar_NO_Date"
+msgstr "Infobalk_NO_Datum"
+
+msgid "Infobar_NO_Weather"
+msgstr "Infobar_NO_Weer"
+
+msgid "Infobar_OAWeather"
+msgstr "Infobar_OAWeer"
+
+msgid "Ins Line"
+msgstr "Ins-lijn"
+
+msgid "Installing updates..."
+msgstr "Updates installeren..."
+
+msgid "Key empty"
+msgstr "Sleutel leeg"
+
+msgid "Key {} successfully loaded!"
+msgstr "Sleutel {} succesvol geladen!"
+
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtboldRegulier"
+
+msgid "LightGray"
+msgstr "Lichtgrijs"
+
+msgid "LimeGreen"
+msgstr "Limoengroen"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Laden vanuit /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Lokale build ({}) is nieuwer dan serverbuild ({})."
+
+msgid "Location code"
+msgstr "Locatiecode"
+
+msgid "MSN location search result"
+msgstr "Zoekresultaat MSN-locatie"
+
+msgid "MV Boli"
+msgstr ""
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Munt"
+
+msgid "No active providers enabled"
+msgstr "Geen actieve providers ingeschakeld"
+
+msgid "OFF"
+msgstr "UIT"
+
+msgid "OK"
+msgstr ""
+
+msgid "OMDB Only"
+msgstr "Alleen OMDB"
+
+msgid "ON"
+msgstr "OP"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Orange"
+msgstr "Oranje"
+
+msgid "Personal API key for {}"
+msgstr "Persoonlijke API-sleutel voor {}"
+
+msgid "Pink"
+msgstr "Roze"
+
+msgid "Please enter a valid city name."
+msgstr "Voer een geldige plaatsnaam in."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Voer een geldige locatiecode voor de stad in."
+
+msgid "Poster download error: {}"
+msgstr "Fout bij het downloaden van posters: {}"
+
+msgid "Purple"
+msgstr "Paars"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Deze WeatherPlugin-invoer echt verwijderen?"
+
+msgid "Red"
+msgstr "Rood"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Verwijder alle png (poster - achtergrond) (OK)"
+
+msgid "Restart GUI now?"
+msgstr "GUI nu opnieuw opstarten?"
+
+msgid "Save"
+msgstr "Redden"
+
+msgid "Search Code"
+msgstr "Zoekcode"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Tweede Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Tweede Infobar_NO_Weer"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Tweede Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr "TweedeInfobar Posterx:"
+
+msgid "SecondInfobar Style:"
+msgstr "Tweede Infobar-stijl:"
+
+msgid "SecondInfobar Weather:"
+msgstr "SecondInfobar Weer:"
+
+msgid "SecondInfobar Xtraevent:"
+msgstr "TweedeInfobar Xtraevent:"
+
+msgid "Segoe UI light"
+msgstr "Segoe UI-licht"
+
+msgid "Select Your Font:"
+msgstr "Selecteer uw lettertype:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Stel de tijd in - minuut voor het downloaden van de achtergrond"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Stel de tijd in - minuut voor het downloaden van posters"
+
+msgid "Settings Apikey Server"
+msgstr "Instellingen Apikey-server"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Aglare Huidinfo instellen"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Pictogrammen weergeven die het genre van elk evenement vertegenwoordigen (bijvoorbeeld actie, komedie, drama)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Toon pictogrammen voor ouderlijk toezicht op evenementen om de inhoudsclassificatie en geschiktheid voor de leeftijd aan te geven."
+
+msgid "Show poster from movie in local folder"
+msgstr "Toon poster uit de film in de lokale map"
+
+msgid "Sienna"
+msgstr ""
+
+msgid "Skin Style:"
+msgstr "Huidstijl:"
+
+msgid "SnowWhite"
+msgstr "Sneeuwwit"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Begin onmiddellijk met het downloaden van Background"
+
+msgid "Start downloading poster immediately"
+msgstr "Begin onmiddellijk met het downloaden van de poster"
+
+msgid "SteelBlue"
+msgstr "Staalblauw"
+
+msgid "Style2"
+msgstr "Stijl2"
+
+msgid "Style3"
+msgstr "Stijl3"
+
+msgid "Style4"
+msgstr "Stijl4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Ondersteuning van E2iplayer-skins:"
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "TMDB Only"
+msgstr "Alleen TMDB"
+
+msgid "Teal"
+msgstr "Wintertaling"
+
+msgid "The file %s is empty."
+msgstr "Het bestand %s is leeg."
+
+msgid "The file %s was not found."
+msgstr "Het bestand %s is niet gevonden."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Deze bewerking maakt de weergave van beoordelingssterren voor evenementen mogelijk, gebaseerd op de geselecteerde beoordelingsbron."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Met deze bewerking worden alle png-bestanden verwijderd uit het mapapparaat (Poster-Backdrop)"
+
+msgid "Tomato"
+msgstr "Tomaat"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Update-URL niet geïnitialiseerd. Open eerst de plug-in één keer vanuit het menu Plug-ins."
+
+msgid "Update check failed: {}"
+msgstr "Updatecontrole mislukt: {}"
+
+msgid "Update package not found!"
+msgstr "Updatepakket niet gevonden!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar-stijl:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeerPlugin: invoer bewerken"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Lijst met vermeldingen"
+
+msgid "White"
+msgstr "Wit"
+
+msgid "YellowGreen"
+msgstr "GeelGroen"
+
+msgid "You already have the latest version ({})."
+msgstr "Je hebt al de nieuwste versie ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "U moet een geldige plaatsnaam invoeren voordat u naar de locatiecode kunt zoeken."
+
+msgid "imperial system"
+msgstr "imperiale systeem"
+
+msgid "metric system"
+msgstr "metrisch systeem"
+
+msgid "play/show Files"
+msgstr "bestanden afspelen/tonen"
+
+msgid "volume2"
+msgstr ""

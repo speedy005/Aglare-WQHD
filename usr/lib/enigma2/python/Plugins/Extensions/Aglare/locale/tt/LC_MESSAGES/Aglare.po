@@ -1,0 +1,520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: enigma 2\n"
+"PO-Revision-Date: 2026-02-05 15:28+0000\n"
+"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Language-Team: Tatar\n"
+"Language: tt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%s key imported!"
+msgstr "% s ачкыч кертелгән!"
+
+msgid "1 poster"
+msgstr "1 плакат"
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "ELCINEMAны активлаштыру / туктату"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "GOOGLEны активлаштыру / туктату"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "IMDBны активлаштыру / туктату"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "МОЛОТОВны активлаштыру / туктату"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "ПРОГРАММЕТВны активлаштыру / туктату"
+
+msgid "Activate/Deactivate {}"
+msgstr "Активлаштыру / Эштән чыгару {}"
+
+msgid "Add"
+msgstr "Кушу"
+
+msgid "All png are removed from folder!"
+msgstr "Барлык png папкадан алынды!"
+
+msgid "Automatic"
+msgstr "Автоматик"
+
+msgid "Automatic download of backdrop"
+msgstr "Фонны автоматик йөкләү"
+
+msgid "Automatic download of poster"
+msgstr "Плакатны автоматик йөкләү"
+
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "EPG нигезендә яраткан вакыйгалар өчен фонны автоматик рәвештә алыгыз"
+
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "EPG нигезендә яраткан вакыйгалар өчен плакатларны автоматик рәвештә алыгыз"
+
+msgid "Back"
+msgstr "Кире"
+
+msgid "Backdrop"
+msgstr "Фон"
+
+msgid "Backdrop download error: {}"
+msgstr "Фонда йөкләү хата: {}"
+
+msgid "BebasNeue"
+msgstr "FreeNeue"
+
+msgid "Black"
+msgstr "Кара"
+
+msgid "Blue"
+msgstr "Зәңгәр"
+
+msgid "Brown"
+msgstr "Браун"
+
+msgid "Cancel"
+msgstr "Баш тарту"
+
+msgid "Channel Description Color:"
+msgstr "Канал тасвирлау төсе:"
+
+msgid "Channel Foreground Color:"
+msgstr "Каналның алгы төсе:"
+
+msgid "Channel Selected Description Color:"
+msgstr "Канал сайланган тасвирлау төсе:"
+
+msgid "Channel Selected Foreground Color:"
+msgstr "Канал сайланган алгы төс:"
+
+msgid "ChannelSelection Style:"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+msgid "ChannelSelection_1_Poster_X"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_4_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+msgid "ChannelSelection_6_Posters_X"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+msgid "ChannelSelection_NO_Posters"
+msgstr "ChannelSelection_NO_Постерлар"
+
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+msgid "City"
+msgstr "Шәһәр"
+
+msgid "Color Style:"
+msgstr "Төсләр стиле:"
+
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Плакатны автоматик йөкләү башланганчы тоткарлану вакытын (минутларда) конфигурацияләгез"
+
+msgid "Crimson"
+msgstr "Кримсон"
+
+msgid "Customization tool for %s Skin"
+msgstr "% S тире өчен үзләштерү коралы"
+
+msgid "Dark Green"
+msgstr "Кара яшел"
+
+msgid "Default"
+msgstr "Килешү"
+
+msgid "Del Line"
+msgstr ""
+
+msgid "Delete"
+msgstr "Бетерү"
+
+msgid "Download error: {}"
+msgstr "Йөкләү хата: {}"
+
+msgid "Download in progress"
+msgstr "Йөкләү дәвам итә"
+
+msgid "Download now backdrop"
+msgstr "Хәзер фонны йөкләү"
+
+msgid "Download now poster"
+msgstr "Хәзер плакатны йөкләү"
+
+msgid "Downloading Aglare..."
+msgstr "Йөкләү ..."
+
+msgid "Edit"
+msgstr "Редакцияләү"
+
+msgid "Enable Display Genre icons:"
+msgstr "Дисплей жанр иконаларын кушу:"
+
+msgid "Enable Display InfoEvents:"
+msgstr "Мәгълүматны күрсәтү мөмкинлеген эшләгез:"
+
+msgid "Enable Display XMC Poster:"
+msgstr "XMC плакатны күрсәтүне рөхсәт итегез:"
+
+msgid "Enable Parental Icons:"
+msgstr "Ата-аналар иконаларын кушу:"
+
+msgid "Enable Rating Star:"
+msgstr "Рейтинг йолдызын кушу:"
+
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Кабат эзләүләрне тизләтү өчен вакыйганы йөкләү вакытында кэшны кушу яки сүндерү."
+
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Мәгълүмат виджетында тулы кастинг, экипаж, сюжет детальләре һәм башка мета-мәгълүматларны кертеп, киңәйтелгән вакыйга мәгълүматын күрсәтүне рөхсәт итегез."
+
+msgid "Error downloading files!"
+msgstr "Файлларны йөкләүдә хата!"
+
+msgid "Error loading: {}"
+msgstr "Йөкләүдә хата: {}"
+
+msgid "Error {0}: {1}"
+msgstr "Хата {0}: {1}"
+
+msgid "Error: {}"
+msgstr "Хата: {}"
+
+msgid "EventView Style:"
+msgstr "EventView стиле:"
+
+msgid "EventView_7_Posters"
+msgstr "EventView_7_Постерлар"
+
+msgid "EventView_NO_Posters"
+msgstr "EventView_NO_Постерлар"
+
+msgid "Exit"
+msgstr "Чык"
+
+msgid "File Commander - Addon"
+msgstr "Файл командиры - Аддон"
+
+msgid "File {} not found or empty"
+msgstr "File} файл табылмады яки буш түгел"
+
+msgid "Green"
+msgstr "Яшел"
+
+msgid "Greta"
+msgstr "Грета"
+
+msgid "HandelGotD"
+msgstr ""
+
+msgid "Import key {0} from {1}?"
+msgstr "Key 0 key ачкычын {1 importтан импортлагыз?"
+
+msgid "Info..."
+msgstr "Мәгълүмат ..."
+
+msgid "InfoBar Date:"
+msgstr "InfoBar датасы:"
+
+msgid "InfoBar ECM:"
+msgstr ""
+
+msgid "InfoBar PosterX:"
+msgstr ""
+
+msgid "InfoBar Style:"
+msgstr "InfoBar стиле:"
+
+msgid "InfoBar Weather:"
+msgstr "Информацион һава торышы:"
+
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+msgid "Infobar_Date"
+msgstr ""
+
+msgid "Infobar_MSNWeather"
+msgstr ""
+
+msgid "Infobar_NO_Date"
+msgstr ""
+
+msgid "Infobar_NO_Weather"
+msgstr "Инфобар_НО_Везер"
+
+msgid "Infobar_OAWeather"
+msgstr ""
+
+msgid "Ins Line"
+msgstr ""
+
+msgid "Installing updates..."
+msgstr "Яңартулар урнаштыру ..."
+
+msgid "Key empty"
+msgstr "Ачкыч буш"
+
+msgid "Key {} successfully loaded!"
+msgstr "Ачкыч {} уңышлы йөкләнде!"
+
+msgid "KhalidArtboldRegular"
+msgstr "HalidArtboldRegular"
+
+msgid "LightGray"
+msgstr ""
+
+msgid "LimeGreen"
+msgstr ""
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "/Tmp/atial }key.txt-тан йөкләү"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Localирле төзү ({}) сервер төзүдән яңарак ({})."
+
+msgid "Location code"
+msgstr "Урын коды"
+
+msgid "MSN location search result"
+msgstr "MSN урынын эзләү нәтиҗәләре"
+
+msgid "MV Boli"
+msgstr "MV Боли"
+
+msgid "Magenta"
+msgstr ""
+
+msgid "Mint"
+msgstr "Ясалма"
+
+msgid "No active providers enabled"
+msgstr "Актив тәэмин итүчеләр кушылмаган"
+
+msgid "OFF"
+msgstr "ӨЧЕН"
+
+msgid "OK"
+msgstr "Ярар"
+
+msgid "OMDB Only"
+msgstr "ОМДБ гына"
+
+msgid "ON"
+msgstr "ЯШ ON"
+
+msgid "Off"
+msgstr "Сүндерелгән"
+
+msgid "Orange"
+msgstr "Алсу"
+
+msgid "Personal API key for {}"
+msgstr "Personal өчен шәхси API ачкычы"
+
+msgid "Pink"
+msgstr "Алсу"
+
+msgid "Please enter a valid city name."
+msgstr "Зинһар, дөрес шәһәр исемен кертегез."
+
+msgid "Please enter a valid location code for the city."
+msgstr "Зинһар, шәһәр өчен дөрес урнашу кодын кертегез."
+
+msgid "Poster download error: {}"
+msgstr "Плакатны йөкләү хата: {}"
+
+msgid "Purple"
+msgstr "Алсу"
+
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Бу WeatherPlugin язмасын чыннан да бетерәсезме?"
+
+msgid "Red"
+msgstr "Кызыл"
+
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Барлык png (плакат - фон) бетерегез (Ярар)"
+
+msgid "Restart GUI now?"
+msgstr "GUIны яңадан эшләтеп җибәрегез?"
+
+msgid "Save"
+msgstr "Саклагыз"
+
+msgid "Search Code"
+msgstr "Эзләү коды"
+
+msgid "Second Infobar_MSNWeather"
+msgstr "Икенче Infobar_MSNWeather"
+
+msgid "Second Infobar_NO_Weather"
+msgstr "Икенче Инфобар_НО_Везер"
+
+msgid "Second Infobar_OAWeather"
+msgstr "Икенче Infobar_OAWeather"
+
+msgid "SecondInfobar Posterx:"
+msgstr ""
+
+msgid "SecondInfobar Style:"
+msgstr "SecondInfobar стиле:"
+
+msgid "SecondInfobar Weather:"
+msgstr ""
+
+msgid "SecondInfobar Xtraevent:"
+msgstr ""
+
+msgid "Segoe UI light"
+msgstr "Segoe UI яктылыгы"
+
+msgid "Select Your Font:"
+msgstr "Шрифтыгызны сайлагыз:"
+
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Фонны йөкләү өчен вакытны билгеләгез"
+
+msgid "Set Time our - minute for Poster download"
+msgstr "Плакатны йөкләү өчен вакытны билгеләгез"
+
+msgid "Settings Apikey Server"
+msgstr "Apikey серверы"
+
+msgid "Setup Aglare Skin Info"
+msgstr "Тере турында мәгълүмат урнаштыру"
+
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Eventәрбер вакыйганың жанрын күрсәтүче иконаларны күрсәтегез (мәс., Акция, комедия, драма)"
+
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Эчтәлек рейтингын һәм яшькә туры килүен күрсәтү өчен вакыйгаларда ата-аналар җитәкчелеге иконаларын күрсәтегез."
+
+msgid "Show poster from movie in local folder"
+msgstr "Localирле папкада кинодан плакат күрсәтегез"
+
+msgid "Sienna"
+msgstr "Сиенна"
+
+msgid "Skin Style:"
+msgstr "Тере стиле:"
+
+msgid "SnowWhite"
+msgstr "Кар"
+
+msgid "Start downloading backdrop immediately"
+msgstr "Фонны шунда ук йөкли башлагыз"
+
+msgid "Start downloading poster immediately"
+msgstr "Плакатны шунда ук йөкли башлагыз"
+
+msgid "SteelBlue"
+msgstr ""
+
+msgid "Style2"
+msgstr "Стиль2"
+
+msgid "Style3"
+msgstr "Стиль3"
+
+msgid "Style4"
+msgstr "Стиль4"
+
+msgid "Support E2iplayer Skins:"
+msgstr "E2iplayer тиреләренә булышу:"
+
+msgid "System"
+msgstr "Система"
+
+msgid "TMDB Only"
+msgstr "ТМДБ гына"
+
+msgid "Teal"
+msgstr "Чәй"
+
+msgid "The file %s is empty."
+msgstr "% S файл буш."
+
+msgid "The file %s was not found."
+msgstr "% S файл табылмады."
+
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Бу операция сайланган рейтинг чыганагына нигезләнеп вакыйгалар өчен рейтинг йолдызларын күрсәтергә мөмкинлек бирә."
+
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Бу операция барлык пнгны папка җайланмасыннан бетерә (Плакат-Фон)"
+
+msgid "Tomato"
+msgstr "Помидор"
+
+msgid "Update URL not initialised  open the plugin once from the Plugins menu first."
+msgstr "Башланмаган URL-ны яңарту Плагиннар менюсыннан бер тапкыр плагинны ачыгыз."
+
+msgid "Update check failed: {}"
+msgstr "Яңартуны тикшерү уңышсыз: {}"
+
+msgid "Update package not found!"
+msgstr "Яңарту пакеты табылмады!"
+
+msgid "VolumeBar Style:"
+msgstr "VolumeBar стиле:"
+
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Керүне үзгәртү"
+
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Керүләр исемлеге"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "YellowGreen"
+msgstr ""
+
+msgid "You already have the latest version ({})."
+msgstr "Сезнең соңгы версиягез бар ({})."
+
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Урын кодын эзләгәнче сезгә дөрес шәһәр исемен кертергә кирәк."
+
+msgid "imperial system"
+msgstr "империя системасы"
+
+msgid "metric system"
+msgstr "метрика системасы"
+
+msgid "play/show Files"
+msgstr "Файлларны уйнау / күрсәтү"
+
+msgid "volume2"
+msgstr "том2"

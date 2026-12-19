@@ -1,0 +1,118 @@
+
+<screen name="EMCMediaCenter" position="0,0" size="1920,1080" title="MoviePlayer" backgroundColor="transparent" flags="wfNoBorder">
+  <panel name="mediaplayertemp" />
+  <panel name="infobartimedate" />
+</screen>
+<screen name="EMCMediaCenterOwn" position="0,0" size="1920,1080" title="MoviePlayer" backgroundColor="transparent" flags="wfNoBorder">
+  <panel name="mediaplayertemp" />
+  <panel name="infobartimedate" />
+  <widget source="session.CurrentService" position="1396,565" size="457,267" cornerRadius="15" render="EGPosterVod" zPosition="3" alphatest="blend" transparent="1" />
+</screen>
+<screen name="EMCSelection" position="0,0" size="1920,1080" title="Enhanced Movie Center" flags="wfNoBorder" backgroundColor="background">
+  <panel name="menutemp3" />
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <widget source="session.CurrentService" render="Label" position="1386,110" size="500,30" font="Regular; 26" borderWidth="1" backgroundColor="background" transparent="1" halign="center" foregroundColor="white" zPosition="30" valign="center" noWrap="1">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="session.VideoPicture" render="Pig" position="1386,140" zPosition="20" size="500,282" backgroundColor="transparent" transparent="0" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1598,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="OK" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1658,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1778,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1838,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+  <widget source="Service" render="Label" position="1365,946" size="420,45" font="Regular;29" halign="left" transparent="1" noWrap="1">
+    <convert type="ServiceTime">StartTime</convert>
+    <convert type="ClockToText">Date</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1737,946" size="150,45" font="Regular;29" halign="right" transparent="1" noWrap="1">
+    <convert type="MovieInfo">FileSize</convert>
+  </widget>
+  <widget name="wait" position="36,450" size="1300,45" zPosition="1" font="Regular;36" halign="center" valign="center" transparent="1" />
+  <widget name="list" position="36,126" size="1300,855" itemHeight="45" CoolFont="Regular;30" CoolSelectFont="Regular;30" CoolDateFont="Regular;30" CoolSelNumTxtWidth="39" CoolProgressPos="57" CoolProgressHPos="3" CoolIconPos="6" CoolIconHPos="3" CoolIconSize="39,39" CoolBarPos="53" CoolBarHPos="18" CoolBarSize="75,15" CoolBarSizeSa="75,15" CoolMoviePos="137" CoolMovieHPos="5" CoolMovieSize="948" CoolFolderSize="1000" CoolDatePos="1100" CoolDateHPos="3" CoolDateWidth="168" CoolPiconPos="137" CoolPiconHPos="2" CoolPiconWidth="66" CoolPiconHeight="39" CoolMoviePiconPos="210" CoolMoviePiconSize="671" CoolCSWidth="210" CoolDirInfoWidth="210" CoolCSPos="837" CoolTitleColor="2" CoolDateColor="2" CoolHighlightColor="2" DefaultColor="white" TitleColor="yellow" DateColor="babyblue" UnwatchedColor="hellgreen" WatchingColor="#D8C100" FinishedColor="#5FA816" RecordingColor="#E51400" BackColor="background" BackColorSel="background" FrontColorSel="babyblue" transparent="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" />
+  <widget source="Service" render="Label" position="1380,428" size="521,152" font="Regular; 30" backgroundColor="background" halign="center" transparent="1" valign="center" foregroundColor="yellow">
+    <convert type="EMCEventName">Name</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1490,590" size="113,38" font="Regular;30" halign="left" backgroundColor="background" foregroundColor="white" transparent="1">
+    <convert type="ServiceTime">StartTime</convert>
+    <convert type="ClockToText">Format:%H:%M </convert>
+  </widget>
+  <widget source="Service" render="Label" position="1490,640" size="113,38" font="Regular;30" backgroundColor="background" foregroundColor="white" transparent="1">
+    <convert type="ServiceTime">EndTime</convert>
+    <convert type="ClockToText">Format:%H:%M</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1430,690" size="150,38" font="Regular;30" halign="right" backgroundColor="background" foregroundColor="white" transparent="1">
+    <convert type="ServiceTime">Duration</convert>
+    <convert type="ClockToText">InMinutes</convert>
+  </widget>
+  <eLabel name="" position="1390,590" size="110,38" text="START:" font="Regular; 30" transparent="1" />
+  <eLabel name="" position="1390,640" size="110,38" text="END:" font="Regular; 30" transparent="1" />
+  <ePixmap name="" position="1332,1023" size="200,40" pixmap="buttons/media_button.png" alphatest="on" scale="1" />
+  <widget name="Cover" position="0,0" size="0,0" zPosition="4" alphatest="blend" />
+</screen>
+<screen name="EMCSelectionOwn" position="0,0" size="1920,1080" title="Enhanced Movie Center" flags="wfNoBorder" backgroundColor="transparent">
+  <panel name="menutemp3" />
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <widget source="session.CurrentService" render="Label" position="1386,110" size="500,30" font="Regular; 26" borderWidth="1" backgroundColor="background" transparent="1" halign="center" foregroundColor="white" zPosition="30" valign="center" noWrap="1">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="session.VideoPicture" render="Pig" position="1386,140" zPosition="20" size="500,282" backgroundColor="transparent" transparent="0" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1598,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="OK" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1658,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1778,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+  <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1838,1018" size="52,52" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+  <widget source="Service" render="Label" position="1365,946" size="420,45" font="Regular;29" halign="left" transparent="1" noWrap="1">
+    <convert type="ServiceTime">StartTime</convert>
+    <convert type="ClockToText">Date</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1737,946" size="150,45" font="Regular;29" halign="right" transparent="1" noWrap="1">
+    <convert type="MovieInfo">FileSize</convert>
+  </widget>
+  <widget name="wait" position="36,450" size="1300,45" zPosition="1" font="Regular;36" halign="center" valign="center" transparent="1" />
+  <widget name="list" position="36,126" size="1300,855" itemHeight="45" CoolFont="Regular;30" CoolSelectFont="Regular;30" CoolDateFont="Regular;30" CoolSelNumTxtWidth="39" CoolProgressPos="57" CoolProgressHPos="3" CoolIconPos="6" CoolIconHPos="3" CoolIconSize="39,39" CoolBarPos="53" CoolBarHPos="18" CoolBarSize="75,15" CoolBarSizeSa="75,15" CoolMoviePos="137" CoolMovieHPos="5" CoolMovieSize="948" CoolFolderSize="1000" CoolDatePos="1070" CoolDateHPos="3" CoolDateWidth="180" CoolPiconPos="137" CoolPiconHPos="2" CoolPiconWidth="66" CoolPiconHeight="39" CoolMoviePiconPos="210" CoolMoviePiconSize="671" CoolCSWidth="210" CoolDirInfoWidth="210" CoolCSPos="837" CoolTitleColor="2" CoolDateColor="2" CoolHighlightColor="2" DefaultColor="white" TitleColor="yellow" DateColor="babyblue" UnwatchedColor="hellgreen" WatchingColor="#D8C100" FinishedColor="#5FA816" RecordingColor="#E51400" BackColor="background" BackColorSel="background" FrontColorSel="babyblue" transparent="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" />
+  <widget source="Service" render="Label" position="1380,428" size="521,152" font="Regular; 30" backgroundColor="background" halign="center" transparent="1" valign="center" foregroundColor="yellow">
+    <convert type="EMCEventName">Name</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1490,590" size="113,38" font="Regular;30" halign="left" backgroundColor="background" foregroundColor="white" transparent="1">
+    <convert type="ServiceTime">StartTime</convert>
+    <convert type="ClockToText">Format:%H:%M </convert>
+  </widget>
+  <widget source="Service" render="Label" position="1490,640" size="113,38" font="Regular;30" backgroundColor="background" foregroundColor="white" transparent="1">
+    <convert type="ServiceTime">EndTime</convert>
+    <convert type="ClockToText">Format:%H:%M</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1430,690" size="150,38" font="Regular;30" halign="right" backgroundColor="background" foregroundColor="white" transparent="1">
+    <convert type="ServiceTime">Duration</convert>
+    <convert type="ClockToText">InMinutes</convert>
+  </widget>
+  <eLabel name="" position="1390,590" size="110,38" text="START:" font="Regular; 30" transparent="1" />
+  <eLabel name="" position="1390,640" size="110,38" text="END:" font="Regular; 30" transparent="1" />
+  <widget name="Cover" position="1684,596" size="200,300" zPosition="4" alphatest="blend" />
+  <widget source="Service" render="Label" position="1382,891" size="200,40" font="Regular; 18" halign="left" transparent="1" zPosition="2" backgroundColor="background" valign="center">
+    <convert type="xtraInfo">IMDB;Rating</convert>
+  </widget>
+</screen>
+<screen name="EventViewSimple" position="0,0" size="1920,1080" title="EventviewSimple" flags="wfNoBorder" backgroundColor="transparent">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="20" position="210,72" size="1500,800" zPosition="-99" />
+    <eLabel name="" position="230,90" size="1460,760" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+    <widget name="epg_description" position="250,108" size="1420,308" font="Regular;33" scrollbarMode="showOnDemand" backgroundColor="background" transparent="1" />
+    <widget source="Service" render="MetrixHDXPicon" position="1337,597" size="330,198" zPosition="0" transparent="1" alphatest="blend">
+      <convert type="MovieInfo">RecordServiceRef</convert>
+    </widget>
+    <widget name="channel" position="250,430" size="1420,100" font="Regular; 34" transparent="1" backgroundColor="background" foregroundColor="yellow" />
+    <eLabel text="Playback Time:" noWrap="1" font="Regular;36" halign="left" position="250,596" size="300,45" transparent="1" backgroundColor="background" />
+    <widget source="session.CurrentService" render="Label" font="Regular;36" halign="right" position="550,596" size="120,45" transparent="1" backgroundColor="background">
+      <convert type="MetrixHDServiceTime">StartTime</convert>
+    </widget>
+    <eLabel font="Regular;36" halign="center" position="670,596" size="45,45" text="-" transparent="1" backgroundColor="background" />
+    <widget source="session.CurrentService" render="Label" font="Regular;36" halign="left" position="714,596" size="120,45" transparent="1" backgroundColor="background">
+      <convert type="MetrixHDServiceTime">EndTime</convert>
+    </widget>
+    <widget name="datetime" position="250,668" size="405,60" font="Regular;36" halign="left" transparent="1" backgroundColor="background" />
+    <widget name="duration" position="250,746" size="405,60" font="Regular;36" halign="left" transparent="1" backgroundColor="background" />
+    <widget source="Service" render="Label" position="1335,796" size="330,50" font="Regular;36" halign="center" transparent="1" backgroundColor="background">
+      <convert type="MovieInfo">FileSize</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Progress" position="275,556" size="1370,10" backgroundColor="progbg" foregroundGradient="green,yellow,red,horizontal" cornerRadius="5">
+      <convert type="ServicePosition">Position</convert>
+    </widget>
+  </screen>
+  

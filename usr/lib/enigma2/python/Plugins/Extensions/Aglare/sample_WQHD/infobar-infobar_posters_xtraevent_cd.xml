@@ -1,0 +1,4 @@
+
+    <widget source="session.Event_Now" render="speedy_xtraPoster" position="60,927" size="307,307" cornerRadius="153" zPosition="1" borderWidth="1" borderColor="igsd" />
+    <widget source="session.Event_Next" render="speedy_xtraPoster" position="2193,927" size="307,307" cornerRadius="153" zPosition="1" borderWidth="1" borderColor="igsd" />
+

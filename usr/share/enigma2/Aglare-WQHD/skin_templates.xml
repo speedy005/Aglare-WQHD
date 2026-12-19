@@ -1,0 +1,1497 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<skin>
+  <!-- Templates@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
+  <screen name="pigscreen885" flags="wfNoBorder">
+    <widget source="session.VideoPicture" render="Pig" position="1359,133" zPosition="20" size="1115,627" backgroundColor="transparent" transparent="0" cornerRadius="19" />
+  </screen>
+  <screen name="menutemp" flags="wfNoBorder">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="2560,1440" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+    <eLabel position="41,40" size="1201,1303" zPosition="-90" cornerRadius="24" backgroundColor="black" foregroundColor="black" />
+    <panel name="timedate" />
+    <eLabel backgroundColor="red" cornerRadius="4" position="48,120" size="1187,4" zPosition="99" />
+  </screen>
+  <screen name="menutemp2" flags="wfNoBorder">
+    <panel name="timedate" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget source="Title" render="Label" position="120,45" size="1733,69" font="Regular; 43" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" foregroundColor="blue" />
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="2560,1440" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+    <eLabel name="" position="27,40" size="2507,1303" zPosition="-90" cornerRadius="40" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+    <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="1" text="EXIT" />
+    <widget source="ScreenPath" render="Label" position="48,13" size="1840,29" backgroundColor="background" transparent="1" zPosition="1" font="Regular; 25" valign="center" halign="left" />
+    <ePixmap pixmap="top_logo.png" position="56,52" size="53,53" alphatest="on" transparent="0" zPosition="98" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="4" position="48,120" size="2480,4" zPosition="99" />
+  </screen>
+  <screen name="menutemp2short" flags="wfNoBorder">
+    <!-- Main background -->
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="2560,1440" zPosition="-99" />
+    <!-- Left content panel -->
+    <eLabel position="27,40" size="1659,1303" zPosition="-90" cornerRadius="40" backgroundColor="mcolor2" />
+    <!-- Bottom button bar -->
+    <eLabel backgroundColor="buttonsc" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+    <!-- PIG -->
+    <widget source="session.VideoPicture" render="Pig" position="1707,160" size="829,467" zPosition="20" backgroundColor="transparent" transparent="0" cornerRadius="19" />
+    <!-- Top info -->
+    <panel name="timedate" />
+    <widget source="ScreenPath" render="Label" position="48,13" size="1840,29" backgroundColor="background" transparent="1" zPosition="1" font="Regular;25" valign="center" halign="left" foregroundColor="bpSide" />
+    <ePixmap pixmap="top_logo.png" position="56,52" size="53,53" alphatest="blend" transparent="1" zPosition="98" />
+    <widget source="Title" render="Label" position="120,53" size="1556,53" font="Bold; 43" noWrap="1" transparent="1" valign="center" halign="left" zPosition="1" foregroundColor="blue" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="4" position="48,120" size="1619,4" zPosition="99" />
+    <!-- Bottom color buttons -->
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <!-- Round EXIT button -->
+    <eLabel position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="menutemp3" flags="wfNoBorder">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="2560,1440" zPosition="-99" />
+    <eLabel backgroundColor="mcolor2" position="27,40" size="2507,1303" cornerRadius="40" zPosition="-90" />
+    <eLabel backgroundColor="buttonsc" position="27,1352" size="2507,80" cornerRadius="40" zPosition="-80" />
+    <panel name="timedate" />
+    <widget source="ScreenPath" render="Label" position="48,13" size="1840,29" font="Regular;25" backgroundColor="background" transparent="1" zPosition="1" valign="center" halign="left" foregroundColor="bpSide" />
+    <ePixmap pixmap="top_logo.png" position="56,52" size="53,53" alphatest="blend" transparent="1" zPosition="98" />
+    <widget source="Title" render="Label" position="120,45" size="1733,69" font="Bold; 43" noWrap="1" transparent="1" valign="center" halign="left" zPosition="1" foregroundColor="blue" />
+    <eLabel backgroundColor="buttonsc" position="48,120" size="2480,4" cornerRadius="4" zPosition="99" />
+    <eLabel position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="menulist" flags="wfNoBorder">
+    <widget name="menuimage" conditional="menuimage" objectTypes="menuimage,Pixmap" position="616,127" size="53,53" zPosition="44" alphatest="blend" scale="1" transparent="1" />
+    <widget name="menuimage" conditional="menuimage" objectTypes="menuimage,Label" position="616,127" size="53,53" zPosition="44" font="icomoon; 43" halign="center" valign="center" transparent="1" />
+    <!-- /* list -->
+    <widget source="menu" render="Listbox" position="48,184" size="1187,1027" zPosition="44" itemHeight="93" enableWrapAround="1" scrollbarMode="showNever" transparent="1" foregroundColor="red" foregroundColorSelected="greenfont" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadiusSelected="27" selection="1">
+      <convert type="TemplatedMultiContent">
+				{"templates":
+					{"default": (93,[
+MultiContentEntryText(pos = (40, 0), size = (1120, 93), flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 0)
+						]),
+					"text": (93,[
+MultiContentEntryText(pos = (40, 0), size = (1120, 93), flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 3)
+						]),
+					"number": (93,[
+MultiContentEntryText(pos = (27, 0), size = (53, 93), font = 1, flags = RT_HALIGN_CENTER | RT_VALIGN_CENTER, text = 2),
+MultiContentEntryText(pos = (107, 0), size = (1080, 93), font = 1, flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 3),
+						]),
+					"image": (93,[
+MultiContentEntryPixmapAlphaBlend(pos = (27, 11), size = (75, 75), png = 1, flags = BT_SCALE | BT_KEEP_ASPECT_RATIO),
+MultiContentEntryText(pos = (147, 0), size = (1027, 93), font = 1, flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 3),
+						]),
+					"both": (93,[
+MultiContentEntryPixmapAlphaBlend(pos = (53, 11), size = (75, 75), png = 1, flags = BT_SCALE | BT_KEEP_ASPECT_RATIO),
+MultiContentEntryText(pos = (147, 0), size = (53, 93), font = 2, flags = RT_HALIGN_CENTER | RT_VALIGN_CENTER, text = 2),
+MultiContentEntryText(pos = (219, 0), size = (867, 93), font = 2, flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 3),
+						])
+					},
+				"fonts": [gFont("Bold", 53),gFont("Bold", 53),gFont("Bold", 53)],
+				"itemHeight": 93,
+				"scrollbarMode": "showNever"
+				}
+   </convert>
+    </widget>
+  </screen>
+  <screen name="menudesc" flags="wfNoBorder">
+    <widget source="description" render="Label" position="48,1255" size="1187,80" conditional="description" font="Bold; 32" valign="center" halign="left" backgroundColor="background" transparent="1" zPosition="44" foregroundColor="greenfont">
+      <convert type="ConditionalShowHide" />
+    </widget>
+  </screen>
+  <screen name="menusep" flags="wfNoBorder">
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="4" position="48,1243" size="533,4" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="4" position="699,1243" size="533,4" zPosition="99" />
+    <eLabel name="" position="555,1221" size="176,53" font="icomoon; 48" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+  </screen>
+  <screen name="2menulist45" flags="wfNoBorder">
+    <widget name="list" position="48,131" size="1187,1200" itemHeight="67" enableWrapAround="1" transparent="1" font="Regular;40" halign="left" valign="center" padding="20,8" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="13" itemCornerRadiusSelected="13" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" />
+  </screen>
+  <screen name="3menulist45" flags="wfNoBorder">
+    <widget name="menu" position="48,131" size="1187,1200" itemHeight="67" enableWrapAround="1" transparent="1" font="Regular;40" halign="left" valign="center" padding="20,13" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="13" itemCornerRadiusSelected="13" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" />
+  </screen>
+  <screen name="configlist45" flags="wfNoBorder">
+    <widget name="config" position="48,128" size="1187,1200" itemHeight="67" enableWrapAround="1" transparent="1" font="Regular;40" valign="center" padding="20,8" itemCornerRadius="11" itemCornerRadiusSelected="11" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" />
+  </screen>
+  <screen name="ScreenPath" flags="wfNoBorder">
+    <widget source="ScreenPath" render="Label" position="40,5" size="1840,29" backgroundColor="background" transparent="1" zPosition="1" font="Regular;25" valign="center" halign="left" foregroundColor="bpSide" />
+  </screen>
+  <screen name="texttemp" flags="wfNoBorder">
+    <widget name="text" position="1413,907" size="1080,144" font="Regular; 35" halign="left" valign="top" foregroundColor="foreground" backgroundColor="background" transparent="1" zPosition="55" />
+  </screen>
+  <screen name="titletemp" flags="wfNoBorder">
+    <widget source="Title" render="Label" position="61,45" size="1133,69" font="Bold; 43" noWrap="1" transparent="1" valign="center" halign="left" zPosition="1" foregroundColor="blue" backgroundColor="black" />
+    <widget source="ScreenPath" render="Label" position="48,13" size="1840,29" backgroundColor="background" transparent="1" zPosition="1" font="Regular;25" valign="center" halign="left" foregroundColor="bpSide" />
+    <ePixmap pixmap="top_logo.png" position="5,53" size="53,53" alphatest="blend" transparent="1" zPosition="98" />
+  </screen>
+  <!--/* NEW-Automatic-BUTTONS1 /> -->
+  <screen name="ScreenTemplateButtonRed_menu" flags="wfNoBorder">
+    <!--#####red####/-->
+    <ePixmap pixmap="buttons/redbutton.png" position="43,1419" size="400,8" alphatest="blend" objectTypes="key_red,Button,Label" transparent="1" />
+    <widget source="key_red" render="Pixmap" pixmap="buttons/redbutton.png" position="43,1419" size="400,8" alphatest="blend" objectTypes="key_red,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_red" position="36,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_red,Button,Label" transparent="1" />
+    <widget source="key_red" render="Label" position="36,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_red,StaticText" transparent="1" />
+  </screen>
+  <screen name="ScreenTemplateButtonGreen_menu" flags="wfNoBorder">
+    <!--#####green####/-->
+    <ePixmap pixmap="buttons/greenbutton.png" position="456,1419" size="400,8" alphatest="blend" objectTypes="key_green,Button,Label" transparent="1" />
+    <widget source="key_green" render="Pixmap" pixmap="buttons/greenbutton.png" position="456,1419" size="400,8" alphatest="blend" objectTypes="key_green,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_green" position="449,1355" size="413,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" objectTypes="key_green,Button,Label" transparent="1" />
+    <widget source="key_green" render="Label" position="449,1355" size="413,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" objectTypes="key_green,StaticText" transparent="1" foregroundColor="greenfont" />
+  </screen>
+  <screen name="ScreenTemplateButtonYellow_menu" flags="wfNoBorder">
+    <!--#####yellow####/-->
+    <ePixmap pixmap="buttons/yellowbutton.png" position="869,1419" size="400,8" alphatest="blend" objectTypes="key_yellow,Button,Label" transparent="1" />
+    <widget source="key_yellow" render="Pixmap" pixmap="buttons/yellowbutton.png" position="869,1419" size="400,8" alphatest="blend" objectTypes="key_yellow,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_yellow" position="863,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_yellow,Button,Label" transparent="1" />
+    <widget source="key_yellow" render="Label" position="863,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_yellow,StaticText" transparent="1" foregroundColor="yellow" />
+  </screen>
+  <screen name="ScreenTemplateButtonBlue_menu" flags="wfNoBorder">
+    <!--#####blue####/-->
+    <ePixmap pixmap="buttons/bluebutton.png" position="1283,1419" size="400,8" alphatest="blend" objectTypes="key_blue,Button,Label" transparent="1" />
+    <widget source="key_blue" render="Pixmap" pixmap="buttons/bluebutton.png" position="1283,1419" size="400,8" alphatest="blend" objectTypes="key_blue,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_blue" position="1276,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_blue,Button,Label" transparent="1" />
+    <widget source="key_blue" render="Label" position="1276,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_blue,StaticText" transparent="1" foregroundColor="blue" />
+  </screen>
+  <screen name="ScreenTemplateAllColorButtons_menu" flags="wfNoBorder">
+    <!--panel name="ScreenTemplateButtonRed_menu" />
+    <panel name="ScreenTemplateButtonGreen_menu" />
+    <panel name="ScreenTemplateButtonYellow_menu" />
+    <panel name="ScreenTemplateButtonBlue_menu" /-->
+    <ePixmap pixmap="buttons/redbutton.png" position="43,1419" size="400,8" alphatest="blend" objectTypes="key_red,Button,Label" transparent="1" />
+    <widget source="key_red" render="Pixmap" pixmap="buttons/redbutton.png" position="43,1419" size="400,8" alphatest="blend" objectTypes="key_red,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_red" position="36,1352" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_red,Button,Label" transparent="1" foregroundColor="red" />
+    <widget source="key_red" render="Label" position="36,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_red,StaticText" transparent="1" foregroundColor="red" />
+    <ePixmap pixmap="buttons/greenbutton.png" position="456,1419" size="400,8" alphatest="blend" objectTypes="key_green,Button,Label" transparent="1" />
+    <widget source="key_green" render="Pixmap" pixmap="buttons/greenbutton.png" position="456,1419" size="400,8" alphatest="blend" objectTypes="key_green,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_green" position="449,1355" size="413,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" objectTypes="key_green,Button,Label" transparent="1" foregroundColor="green" />
+    <widget source="key_green" render="Label" position="449,1355" size="413,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" objectTypes="key_green,StaticText" transparent="1" foregroundColor="greenfont" />
+    <ePixmap pixmap="buttons/yellowbutton.png" position="869,1419" size="400,8" alphatest="blend" objectTypes="key_yellow,Button,Label" transparent="1" />
+    <widget source="key_yellow" render="Pixmap" pixmap="buttons/yellowbutton.png" position="869,1419" size="400,8" alphatest="blend" objectTypes="key_yellow,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_yellow" position="863,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_yellow,Button,Label" transparent="1" foregroundColor="yellow" />
+    <widget source="key_yellow" render="Label" position="863,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_yellow,StaticText" transparent="1" foregroundColor="yellow" />
+    <ePixmap pixmap="buttons/bluebutton.png" position="1283,1419" size="400,8" alphatest="blend" objectTypes="key_blue,Button,Label" transparent="1" />
+    <widget source="key_blue" render="Pixmap" pixmap="buttons/bluebutton.png" position="1283,1419" size="400,8" alphatest="blend" objectTypes="key_blue,StaticText" transparent="1">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="key_blue" position="1276,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_blue,Button,Label" transparent="1" foregroundColor="blue" />
+    <widget source="key_blue" render="Label" position="1276,1355" size="413,60" zPosition="11" font="Regular; 40" noWrap="1" valign="center" halign="center" backgroundColor="background" objectTypes="key_blue,StaticText" transparent="1" foregroundColor="blue" />
+  </screen>
+  <screen name="buttonicons" flags="wfNoBorder">
+    <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="4" position="43,1419" size="400,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="4" position="456,1419" size="400,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,yellow,buttonsc,horizontal" cornerRadius="4" position="869,1419" size="400,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,blue,buttonsc,horizontal" cornerRadius="4" position="1283,1419" size="400,8" zPosition="-11" />
+  </screen>
+  <screen name="egamiteamlogo" flags="wfNoBorder">
+    <ePixmap name="" position="1693,1133" size="555,93" zPosition="88" pixmap="egami/team_logo.png" alphatest="blend" />
+  </screen>
+  <screen name="description" flags="wfNoBorder">
+    <widget name="description" position="1329,809" size="1180,240" font="Regular; 35" halign="left" valign="top" backgroundColor="background" transparent="1" zPosition="55" />
+  </screen>
+  <screen name="footnote" flags="wfNoBorder">
+    <widget name="footnote" conditional="footnote" position="1329,1264" size="733,67" font="Regular; 43" halign="left" backgroundColor="background" transparent="1" zPosition="5" valign="center" />
+  </screen>
+  <screen name="cancelscan" flags="wfNoBorder">
+    <eLabel name="new eLabel" text="Cancel" position="43,1355" size="400,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" transparent="1" />
+    <eLabel name="new eLabel" text="Scan" position="456,1355" size="400,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="green" />
+    <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="4" position="43,1419" size="400,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="4" position="456,1419" size="400,8" zPosition="-11" />
+  </screen>
+  <screen name="cancelsave" flags="wfNoBorder">
+    <eLabel name="new eLabel" text="Cancel" position="43,1352" size="400,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" transparent="1" />
+    <eLabel name="new eLabel" text="Save" position="456,1355" size="400,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="greenfont" />
+    <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="4" position="43,1419" size="400,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="4" position="456,1419" size="400,8" zPosition="-11" />
+  </screen>
+  <screen name="timedate" flags="wfNoBorder">
+    <!-- /* time -->
+    <widget font="Bold; 40" halign="left" position="2363,40" render="Label" size="275,53" source="global.CurrentTime" transparent="1" zPosition="1" foregroundColor="greenfont" backgroundColor="black">
+      <convert type="ClockToText">Format:%H:%M:%S</convert>
+    </widget>
+    <widget font="Bold; 40" halign="left" position="2120,40" render="Label" size="275,53" source="global.CurrentTime" transparent="1" zPosition="1" foregroundColor="red" backgroundColor="black">
+      <convert type="ClockToText">Format:%a %d.%m.%y</convert>
+    </widget>
+  </screen>
+  <screen name="timedatef" flags="wfNoBorder">
+    <!-- /* time -->
+    <widget font="Bold; 40" halign="right" position="1868,27" render="Label" size="667,53" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%a %d.%m.  %H:%M</convert>
+    </widget>
+  </screen>
+  <screen name="infobartemp" flags="wfNoBorder" position="0,0" backgroundColor="transparent">
+    <!--<panel name="infobartemp" />-->
+    <widget source="session.CurrentService" render="Picon" position="27,1093" size="293,176" transparent="1" alphatest="blend" zPosition="10">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1160" zPosition="1" size="653,40" font="Regular; 31" halign="center" backgroundColor="background" transparent="1" valign="center">
+      <convert type="AglareServName2">%s %O %F %p %Y %f %M</convert>
+    </widget>
+    <widget position="2256,1160" source="session.FrontendInfo" render="Label" zPosition="2" size="280,40" font="Regular;31" halign="center" transparent="1" valign="center" backgroundColor="background">
+      <convert type="FrontendInfo">STRING,10,6,True</convert>
+    </widget>
+    <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="1467,1104" size="45,45" zPosition="2" alphatest="blend" transparent="1">
+      <convert type="ConditionalShowHide">Blink</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2392,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" zPosition="12" text="">
+      <convert type="AglareRouteInfo">Lan</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2392,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" zPosition="11" text="">
+      <convert type="AglareRouteInfo">Wifi</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="background" font="Regular; 29" halign="left" noWrap="1" position="1413,1359" render="Label" size="753,67" source="session.CurrentService" transparent="1" valign="center" zPosition="10">
+      <convert type="AglareCaidInfo2">Short MYEMUPARA</convert>
+    </widget>
+    <widget source="session.CurrentService" position="2240,1285" size="303,40" render="Label" font="Regular; 35" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="10" text="192.168.222.222">
+      <convert type="AglareTemp">Iplocal</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1888,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="Hbb">
+      <convert type="ServiceInfo">HasHBBTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1744,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">SubtitlesAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1672,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 40" text="" zPosition="4">
+      <convert type="ServiceInfo">AudioTracksAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1816,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">IsMultichannel</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="9" text="dvbS">
+      <convert type="AglareServiceInfoEX">IsSatelliteS</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="10" text="dvbS2">
+      <convert type="AglareServiceInfoEX">IsSatelliteS2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="7" text="dvbC">
+      <convert type="AglareServiceInfoEX">IsCableC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="5" text="dvbT">
+      <convert type="AglareServiceInfoEX">IsTerrestrialT</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="6" text="dvbT2">
+      <convert type="AglareServiceInfoEX">IsTerrestrialT2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="FHD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1440,1920</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="2" text="HD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1280,1439</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="1" text="SD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">0,720</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4K">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">3440,4096</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2176,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="TXT">
+      <convert type="ServiceInfo">HasTelext</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4:3">
+      <convert type="ServiceInfo">IsNotWidescreen</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="16:9">
+      <convert type="ServiceInfo">IsWidescreen</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1669,1120" size="253,13" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="7" zPosition="1">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="A" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">0,0</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="B" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="3">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">1,1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="C" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">2,2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="D" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">3,3</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="E" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">4,4</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="F" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="3">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">5,5</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="G" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">6,6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="H" position="2464,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">7,7</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2032,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="AglareServiceInfoEX">IsCrypted</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2032,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="FTA" />
+    <widget backgroundColor="background" font="Regularn; 29" foregroundColor="white" halign="left" position="267,1359" render="Label" size="84,67" source="session.CurrentService" transparent="1" zPosition="99" text="100%" valign="center">
+      <convert type="AglareCpuUsage">Total</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="96,1359" size="80,67" font="Regularn; 29" zPosition="99" backgroundColor="background" transparent="1" foregroundColor="white" text="88 C" noWrap="1" halign="left" valign="center">
+      <convert type="AglareTemp">Temperature</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="IPTV">
+      <convert type="AglareServiceInfoEX">IsStreamTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="4" text="HLG">
+      <convert type="AglareBase">IsHLG</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="3" text="HDR10">
+      <convert type="AglareBase">IsHDR10</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="HDR">
+      <convert type="AglareBase">IsHDR</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="1" text="SDR">
+      <convert type="AglareBase">IsSDR</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="427,1359" size="187,67" font="Regularn; 27" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="2">
+      <convert type="AglareBitrate">Both</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="27,1280" zPosition="2" size="293,40" font="Regular; 32" halign="center" backgroundColor="background" transparent="1" valign="center">
+      <convert type="AglareServName2">Provider</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="853,1359" size="333,67" font="Regular; 29" backgroundColor="background" transparent="1" halign="center" noWrap="1" valign="center">
+      <convert type="AglareServiceInfoEX">MediaInfoShort</convert>
+    </widget>
+    <eLabel backgroundColor="igsdt,igsdt,igsd,vertical" cornerRadius="40" position="13,1080" size="2533,267" zPosition="-99" />
+    <eLabel backgroundColor="igsd,igsd,igsd,vertical" cornerRadius="19" position="13,1347" size="2533,80" zPosition="-99" />
+    <widget source="session.Event_Now" render="Progress" position="80,1340" size="2400,13" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" zPosition="88">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="339,1093" size="1128,72" font="Regular; 64" backgroundColor="background" transparent="1" halign="left" zPosition="1" valign="center" noWrap="1">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <eLabel name="" position="1600,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="SNR" />
+    <widget source="session.FrontendStatus" render="Label" position="1923,1107" size="107,40" halign="center" valign="center" font="Regularn; 32" transparent="1" zPosition="9" backgroundColor="background">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <eLabel name="" position="2029,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="AGC" />
+    <widget source="session.FrontendStatus" render="Progress" position="2101,1120" size="253,13" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="7" zPosition="1">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Label" position="2355,1107" size="107,40" halign="center" valign="center" font="Regularn; 32" transparent="1" zPosition="9" backgroundColor="background">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="MPEG2">
+      <convert type="AglareBase">HasMPEG2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="AVC">
+      <convert type="AglareBase">HasAVC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="4" text="H263">
+      <convert type="AglareBase">HasH263</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="3" text="VC1">
+      <convert type="AglareBase">HasVC1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="4" text="HEVC">
+      <convert type="AglareBase">HasHEVC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="5" text="MPEG1">
+      <convert type="AglareBase">HasMPEG1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="6" text="VP8">
+      <convert type="AglareBase">HasVP8</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="7" text="VP9">
+      <convert type="AglareBase">HasVP9</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="8" text="VP6">
+      <convert type="AglareBase">HasVP6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="9" text="DIVX">
+      <convert type="AglareBase">HasDIVX</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="11" text="XVID">
+      <convert type="AglareBase">HasXVID</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="10" text="SPARK">
+      <convert type="AglareBase">HasSPARK</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1744,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1672,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1816,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1888,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1960,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2032,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2176,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2392,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2464,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <widget source="session.CurrentService" render="FixedLabel" position="2464,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="12" text="VPN">
+      <convert type="AglareVpn">vpn</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="27,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 35" text="" zPosition="1" />
+    <eLabel name="" position="200,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 35" text="" zPosition="1" />
+    <eLabel name="" position="360,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="BR" />
+    <widget source="session.CurrentService" render="Label" position="2187,1359" size="333,67" font="Regular; 35" backgroundColor="background" halign="left" valign="center" transparent="1" noWrap="1">
+      <convert type="AglarePliExtraInfo">CryptoBar</convert>
+    </widget>
+    <eLabel name="" position="627,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="RC" />
+    <widget backgroundColor="background" font="Regularn; 29" foregroundColor="white" halign="left" position="696,1359" render="Label" size="152,67" source="session.CurrentService" transparent="1" zPosition="99" text="88" valign="center">
+      <convert type="AglareNetSpeedInfo">RC_MB</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1193,1359" size="211,67" font="Regular; 29" backgroundColor="background" transparent="1" halign="left" zPosition="99" valign="center" noWrap="1">
+      <convert type="AglareAudioInfo">AudioCodec</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1517,1285" size="656,40" font="Regular; 29" halign="center" zPosition="9" backgroundColor="background" transparent="1" text="camname" valign="center" noWrap="1" foregroundColor="white">
+      <convert type="AglareAccess">CamName</convert>
+    </widget>
+    <eLabel name="" position="2464,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="0" text="NO VPN" />
+    <widget source="session.CurrentService" render="FixedLabel" position="1520,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="CSA">
+      <convert type="AglareServiceInfoEX">IsSoftCSA</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="325,1224" size="227,47" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="greenfont">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" position="565,1224" size="768,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Regular; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" position="565,1280" size="768,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Regular; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="greenfont">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="325,1280" size="227,47" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="1333,1224" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Regular; 40" halign="right" valign="center">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="1333,1280" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Regular; 40" halign="right" foregroundColor="blue" valign="center">
+      <convert type="EventTime">Duration</convert>
+      <convert type="ClockToText">InMinutes</convert>
+    </widget>
+  </screen>
+  <screen name="infobartemp2" flags="wfNoBorder" position="0,0" backgroundColor="transparent" size="2635,1440">
+    <eLabel backgroundColor="black" cornerRadius="40" position="13,1067" size="2533,367" zPosition="-99" foregroundColor="black" />
+    <eLabel backgroundColor="black1,black1,black,vertical" cornerRadius="27" position="40,1253" size="2480,173" zPosition="-98" />
+    <eLabel backgroundColor="mcolor5,mcolor5,white1,vertical" cornerRadius="21" position="1080,1013" size="400,213" zPosition="-97" />
+    <eLabel backgroundColor="black1,black1,black,vertical" cornerRadius="21" position="1083,1016" size="395,208" zPosition="-96" />
+    <widget source="session.CurrentService" render="Picon" position="1093,1027" size="373,187" transparent="1" alphatest="blend" zPosition="10">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="40,1080" size="1000,72" font="Bold; 53" backgroundColor="black" transparent="1" halign="left" zPosition="1" valign="center" noWrap="1" foregroundColor="blue">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1083,1227" zPosition="2" size="395,27" font="Bold; 25" halign="center" backgroundColor="black" transparent="1" valign="center" foregroundColor="bpSide">
+      <convert type="AglareServName2">Provider</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="61,1253" size="227,47" halign="center" font="Bold; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="greenfont">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" position="292,1253" size="1133,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Bold; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="red">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="1427,1253" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Bold; 40" halign="right" valign="center" foregroundColor="red">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="61,1348" size="227,47" halign="center" font="Bold; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="red">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Next" position="292,1348" size="1133,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Bold; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="greenfont">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="1427,1348" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Bold; 40" halign="right" foregroundColor="greenfont" valign="center">
+      <convert type="EventTime">Duration</convert>
+      <convert type="ClockToText">InMinutes</convert>
+    </widget>
+    <eLabel name="" position="1733,1275" size="107,47" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Bold; 43" zPosition="1" text="SNR" foregroundColor="red" />
+    <eLabel name="" position="1733,1347" size="107,47" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Bold; 43" zPosition="1" text="AGC" foregroundColor="greenfont" />
+    <widget source="session.FrontendStatus" render="Label" position="2333,1275" size="160,47" halign="center" valign="center" font="Bold; 40" transparent="1" zPosition="9" backgroundColor="background" foregroundColor="greenfont">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Label" position="2333,1347" size="160,47" halign="center" valign="center" font="Bold; 40" transparent="1" zPosition="9" backgroundColor="background" foregroundColor="red">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1880,1291" size="400,16" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="8" zPosition="1">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1880,1363" size="400,16" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="8" zPosition="1">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1748,1201" zPosition="1" size="787,43" font="Bold; 40" halign="left" backgroundColor="black" transparent="1" valign="center" foregroundColor="red">
+      <convert type="AglareServName2">%s %O %F %p %Y %f %M</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="39,1209" size="1027,40" font="Bold; 32" backgroundColor="black" transparent="1" halign="left" noWrap="1" valign="center" foregroundColor="red">
+      <convert type="Aglare_ServiceInfoEX">MediaInfo</convert>
+    </widget>
+    <eLabel name="" position="1733,1083" size="133,48" backgroundColor="mcolor3,mcolor4,vertical" transparent="0" cornerRadius="13" font="icomoon; 35" text="" zPosition="1" />
+    <widget source="session.CurrentService" render="Label" position="1781,1084" size="80,45" font="Bold; 29" zPosition="99" backgroundColor="background" transparent="1" foregroundColor="greenfont" text="88 C" noWrap="1" halign="center" valign="center">
+      <convert type="AglareTemp">Temperature</convert>
+    </widget>
+    <eLabel name="" position="1880,1083" size="133,48" backgroundColor="mcolor3,mcolor4,vertical" transparent="0" cornerRadius="13" zPosition="1" />
+    <widget backgroundColor="background" font="Bold; 29" foregroundColor="bpSide" halign="center" position="1928,1084" render="Label" size="93,45" source="session.CurrentService" transparent="1" zPosition="99" text="100%" valign="center">
+      <convert type="AglareCpuUsage">Total</convert>
+    </widget>
+    <eLabel name="" position="2027,1083" size="227,48" backgroundColor="mcolor3,mcolor4,vertical" transparent="0" cornerRadius="13" font="Regular; 27" zPosition="1" text="" />
+    <widget source="session.CurrentService" render="Label" position="2084,1089" size="168,35" font="Bold; 27" halign="center" backgroundColor="background" zPosition="99" transparent="1" text="25888" valign="center" foregroundColor="red">
+      <convert type="AglareBitrate">Video</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="707,1155" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" zPosition="12" text="">
+      <convert type="AglareRouteInfo">Lan</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" position="779,1155" size="307,48" render="Label" font="Bold; 37" halign="left" valign="center" backgroundColor="black" transparent="1" zPosition="10" text="192.168.222.222" foregroundColor="bpSide">
+      <convert type="AglareTemp">Iplocal</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="707,1155" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" zPosition="11" text="">
+      <convert type="AglareRouteInfo">Wifi</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget font="Bold; 40" halign="center" position="2288,1073" render="Label" size="267,53" source="global.CurrentTime" transparent="1" zPosition="1" foregroundColor="red" backgroundColor="black">
+      <convert type="ClockToText">Format:%H:%M:%S</convert>
+    </widget>
+    <widget font="Bold; 40" halign="center" position="2288,1128" render="Label" size="267,53" source="global.CurrentTime" transparent="1" zPosition="1" foregroundColor="greenfont" backgroundColor="black">
+      <convert type="ClockToText">Format:%a %d.%m</convert>
+    </widget>
+    <!--########weather#####-->
+    <panel name="AglareWeatherSkininfobartemp2" />
+    <!--########weather#####-->
+    <widget source="session.Event_Now" render="Progress" position="297,1331" size="1127,15" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" zPosition="88">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1747,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">IsMultichannel</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1827,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">SubtitlesAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1907,1140" size="120,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 32" zPosition="4" text="HbbTV">
+      <convert type="ServiceInfo">HasHBBTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="1907,1140" size="120,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 32" zPosition="1" text="HbbTV" foregroundColor="black1" />
+    <eLabel name="" position="1827,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="1" foregroundColor="black1" />
+    <eLabel name="" position="1747,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="1" foregroundColor="black1" />
+    <widget source="session.CurrentService" render="FixedLabel" position="2040,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 40" text="" zPosition="4">
+      <convert type="ServiceInfo">AudioTracksAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2040,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 40" text="" zPosition="1" foregroundColor="black1" />
+    <widget source="session.CurrentService" render="FixedLabel" position="2120,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="9" text="TXT">
+      <convert type="ServiceInfo">HasTelext</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2120,1140" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="1" text="TXT" foregroundColor="black1" />
+    <eLabel name="" position="2031,1084" size="51,45" font="Regular; 29" halign="center" backgroundColor="background" zPosition="99" transparent="1" text="BR" valign="center" foregroundColor="blue" />
+    <eLabel name="" position="1881,1087" size="59,45" backgroundColor="background" foregroundColor="white" halign="center" font="icomoon; 35" text="" zPosition="4" transparent="1" />
+    <widget source="session.CurrentService" render="Label" position="111,1161" size="573,40" font="Bold; 32" backgroundColor="black" transparent="1" halign="left" zPosition="99" valign="center" noWrap="1" foregroundColor="greenfont">
+      <convert type="AglareCaidInfo2">%C : %R : %T</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1844,1388" size="507,40" font="Bold; 29" backgroundColor="black" transparent="1" halign="left" zPosition="99" valign="center" noWrap="1" foregroundColor="bpSide">
+      <convert type="AglareAccess">CamName</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="40,1156" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" zPosition="2" text="">
+      <convert type="AglareServiceInfoEX">IsCrypted</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="40,1156" size="67,48" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="1" text="FTA" />
+    <widget source="session.CurrentService" render="FixedLabel" position="40,1156" size="69,47" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="3" text="CSA">
+      <convert type="AglareServiceInfoEX">IsSoftCSA</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+  </screen>
+  <screen name="infobartemp3" flags="wfNoBorder" position="0,0" backgroundColor="transparent">
+    <widget source="session.Event_Next" render="Label" position="427,1392" size="1040,33" font="Bold; 32" transparent="1" zPosition="5" foregroundColor="blue" backgroundColor="black" halign="left">
+  <convert type="Aglare_FHD_xtraInfo">Year,Rated,Genre,Country,Duration,SE,Director,Actors,Description,TMDB,IMDB</convert>
+</widget>
+    <widget source="session.Event_Now" render="Label" position="427,1288" size="1040,33" font="Bold; 32" transparent="1" zPosition="5" foregroundColor="red" backgroundColor="black" halign="left">
+  <convert type="Aglare_FHD_xtraInfo">Year,Rated,Genre,Country,Duration,SE,Director,Actors,Description,TMDB,IMDB</convert>
+</widget>
+    <eLabel name="" position="17,1151" size="2525,280" cornerRadius="40" backgroundColor="black" zPosition="-88" foregroundColor="black" />
+    <eLabel name="" position="13,1147" size="2533,288" cornerRadius="40" zPosition="-99" backgroundColor="blue" foregroundColor="black" />
+    <widget source="session.CurrentService" render="Picon" position="37,1203" size="373,187" transparent="1" alphatest="blend" zPosition="10">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="425,1179" size="1000,72" font="Bold; 53" backgroundColor="background" transparent="1" halign="left" zPosition="1" valign="center" noWrap="1" foregroundColor="blue">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <eLabel name="" position="1800,1280" size="107,47" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Bold; 43" zPosition="1" text="SNR" foregroundColor="red" />
+    <eLabel name="" position="1800,1333" size="107,47" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Bold; 43" zPosition="1" text="AGC" foregroundColor="greenfont" />
+    <widget source="session.FrontendStatus" render="Label" position="2333,1280" size="160,47" halign="center" valign="center" font="Bold; 40" transparent="1" zPosition="9" backgroundColor="background" foregroundColor="greenfont">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Label" position="2333,1340" size="160,47" halign="center" valign="center" font="Bold; 40" transparent="1" zPosition="9" backgroundColor="background" foregroundColor="red">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1919,1295" size="400,16" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="8" zPosition="1">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1921,1361" size="400,16" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="8" zPosition="1">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2333,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" zPosition="12" text="">
+      <convert type="AglareRouteInfo">Lan</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2333,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" zPosition="11" text="">
+      <convert type="AglareRouteInfo">Wifi</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <!--########weather#####-->
+    <panel name="AglareWeatherSkininfobartemp3" />
+    <!--########weather#####-->
+    <widget source="session.Event_Now" render="Progress" position="427,1325" size="1067,12" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" zPosition="88">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1800,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">IsMultichannel</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1880,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">SubtitlesAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1167" size="120,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 32" zPosition="4" text="HbbTV">
+      <convert type="ServiceInfo">HasHBBTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="1960,1167" size="120,48" backgroundColor="redg1,redg2,redg3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 32" zPosition="1" text="HbbTV" foregroundColor="black1" />
+    <eLabel name="" position="1880,1167" size="67,48" backgroundColor="redg1,redg2,redg3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="1" foregroundColor="black1" />
+    <eLabel name="" position="1800,1167" size="67,48" backgroundColor="redg1,redg2,redg3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" text="" zPosition="1" foregroundColor="black1" />
+    <widget source="session.CurrentService" render="FixedLabel" position="2093,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 40" text="" zPosition="4">
+      <convert type="ServiceInfo">AudioTracksAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2093,1167" size="67,48" backgroundColor="redg1,redg2,redg3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 40" text="" zPosition="1" foregroundColor="black1" />
+    <widget source="session.CurrentService" render="FixedLabel" position="2173,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="9" text="TXT">
+      <convert type="ServiceInfo">HasTelext</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2173,1167" size="67,48" backgroundColor="redg1,redg2,redg3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="1" text="TXT" foregroundColor="black1" />
+    <widget source="session.CurrentService" render="FixedLabel" position="2253,1167" size="67,48" backgroundColor="redg1,redg2,redg3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="icomoon; 45" zPosition="12" text="">
+      <convert type="AglareServiceInfoEX">IsCrypted</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2253,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="11" text="FTA" />
+    <eLabel name="" position="1800,1164" size="67,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <eLabel name="" position="1880,1164" size="67,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <eLabel name="" position="2093,1164" size="67,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <eLabel name="" position="2173,1164" size="67,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <eLabel name="" position="2253,1164" size="67,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <eLabel name="" position="2333,1164" size="67,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <eLabel name="" position="1960,1164" size="120,53" cornerRadius="13" zPosition="0" backgroundColor="background,background,background,vertical" />
+    <widget backgroundColor="background" font="Bold; 27" halign="left" noWrap="1" position="1800,1215" render="Label" size="640,35" source="session.CurrentService" transparent="1" valign="center" zPosition="10" foregroundColor="red">
+      <convert type="AglareCaidInfo2">%R | %S | %PV | %O</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1720,1167" size="67,48" backgroundColor="greeng1,greeng2,greeng3,vertical" halign="center" valign="center" transparent="0" cornerRadius="13" font="Regularn; 29" zPosition="11" text="CSA">
+      <convert type="AglareServiceInfoEX">IsSoftCSA</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="1720,1164" size="67,53" cornerRadius="13" zPosition="10" backgroundColor="background,background,background,vertical" />
+    <widget backgroundColor="background" font="Bold; 32" halign="left" noWrap="1" position="45,1148" render="Label" size="753,43" source="session.CurrentService" transparent="1" valign="center" zPosition="10" foregroundColor="red">
+      <convert type="AglareCaidInfo2">Short MYEMUPARA</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="425,1240" size="200,53" halign="left" font="Bold; 43" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="greeng1">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" position="585,1240" size="867,53" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Bold; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="red">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="1460,1241" size="187,53" backgroundColor="background" transparent="1" zPosition="10" font="Bold; 43" halign="left" valign="center">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="427,1341" size="200,53" halign="left" font="Bold; 43" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="red">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Next" position="585,1341" size="867,53" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Bold; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="greeng1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="1455,1341" size="187,53" backgroundColor="background" transparent="1" zPosition="10" font="Bold; 43" halign="left" foregroundColor="greenfont" valign="center">
+      <convert type="EventTime">Duration</convert>
+      <convert type="ClockToText">InMinutes</convert>
+    </widget>
+  </screen>
+  <screen name="infobartemp4" flags="wfNoBorder" position="0,0" backgroundColor="transparent">
+    <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="7,1108" size="2547,323" zPosition="-99" />
+    <eLabel backgroundColor="igsdt,igsd,igsd,vertical" cornerRadius="53" position="17,1112" size="2525,315" zPosition="-98" />
+    <eLabel backgroundColor="white1,white1,white1,vertical" cornerRadius="40" position="45,1059" size="408,267" zPosition="-97" />
+    <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="35" position="52,1065" size="395,253" zPosition="-96" />
+    <widget source="session.CurrentService" render="Picon" position="73,1072" size="355,203" transparent="1" alphatest="blend" zPosition="10">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1549,1287" zPosition="1" size="693,40" font="Regular; 31" halign="center" backgroundColor="background" transparent="1" valign="center">
+      <convert type="AglareServName2">%s %O %F %p %Y %f %M</convert>
+    </widget>
+    <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="389,1073" size="45,45" zPosition="99" alphatest="blend" transparent="1">
+      <convert type="ConditionalShowHide">Blink</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2392,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" zPosition="12" text="">
+      <convert type="AglareRouteInfo">Lan</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2392,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" zPosition="11" text="">
+      <convert type="AglareRouteInfo">Wifi</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="background" font="Regular; 29" halign="left" noWrap="1" position="1413,1357" render="Label" size="753,67" source="session.CurrentService" transparent="1" valign="center" zPosition="10">
+      <convert type="AglareCaidInfo2">Short MYEMUPARA</convert>
+    </widget>
+    <widget source="session.CurrentService" position="2240,1285" size="303,40" render="Label" font="Regular; 35" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="10" text="192.168.222.222">
+      <convert type="AglareTemp">Iplocal</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1888,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="Hbb">
+      <convert type="ServiceInfo">HasHBBTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1744,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">SubtitlesAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1672,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 40" text="" zPosition="4">
+      <convert type="ServiceInfo">AudioTracksAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1816,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">IsMultichannel</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="9" text="dvbS">
+      <convert type="AglareServiceInfoEX">IsSatelliteS</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="10" text="dvbS2">
+      <convert type="AglareServiceInfoEX">IsSatelliteS2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="7" text="dvbC">
+      <convert type="AglareServiceInfoEX">IsCableC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="5" text="dvbT">
+      <convert type="AglareServiceInfoEX">IsTerrestrialT</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="6" text="dvbT2">
+      <convert type="AglareServiceInfoEX">IsTerrestrialT2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="FHD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1440,1920</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="2" text="HD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1280,1439</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="1" text="SD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">0,720</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4K">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">3440,4096</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2176,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="TXT">
+      <convert type="ServiceInfo">HasTelext</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4:3">
+      <convert type="ServiceInfo">IsNotWidescreen</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="16:9">
+      <convert type="ServiceInfo">IsWidescreen</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1669,1152" size="253,13" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="7" zPosition="1">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="A" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">0,0</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="B" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="3">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">1,1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="C" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">2,2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="D" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">3,3</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="E" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">4,4</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="F" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="3">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">5,5</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="G" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">6,6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="H" position="2464,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">7,7</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2032,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="AglareServiceInfoEX">IsCrypted</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2032,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="FTA" />
+    <widget backgroundColor="background" font="Regular; 29" foregroundColor="white" halign="left" position="267,1357" render="Label" size="84,67" source="session.CurrentService" transparent="1" zPosition="99" text="100%" valign="center">
+      <convert type="AglareCpuUsage">Total</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="96,1357" size="80,67" font="Regular; 29" zPosition="99" backgroundColor="background" transparent="1" foregroundColor="white" text="88 C" noWrap="1" halign="left" valign="center">
+      <convert type="AglareTemp">Temperature</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="2" text="IPTV">
+      <convert type="AglareServiceInfoEX">IsStreamTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="4" text="HLG">
+      <convert type="AglareBase">IsHLG</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="3" text="HDR10">
+      <convert type="AglareBase">IsHDR10</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="HDR">
+      <convert type="AglareBase">IsHDR</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="1" text="SDR">
+      <convert type="AglareBase">IsSDR</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="427,1359" size="187,67" font="Regularn; 27" halign="left" backgroundColor="background" zPosition="2" transparent="1" valign="center">
+      <convert type="AglareBitrate">Both</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="73,1279" zPosition="2" size="355,40" font="Regular; 32" halign="center" backgroundColor="background" transparent="1" valign="center">
+      <convert type="AglareServName2">Provider</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="853,1359" size="333,67" font="Regular; 29" backgroundColor="background" transparent="1" halign="center" noWrap="1" valign="center">
+      <convert type="AglareServiceInfoEX">MediaInfoShort</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Progress" position="80,1340" size="2400,13" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" zPosition="88">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="469,1123" size="1040,64" font="Regular; 61" backgroundColor="background" transparent="1" halign="left" zPosition="1" valign="center" noWrap="1">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <eLabel name="" position="1600,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="SNR" />
+    <widget source="session.FrontendStatus" render="Label" position="1923,1139" size="107,40" halign="center" valign="center" font="Regularn; 32" transparent="1" zPosition="9" backgroundColor="background">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <eLabel name="" position="2029,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="AGC" />
+    <widget source="session.FrontendStatus" render="Progress" position="2101,1152" size="253,13" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="7" zPosition="1">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Label" position="2355,1139" size="107,40" halign="center" valign="center" font="Regularn; 32" transparent="1" zPosition="9" backgroundColor="background">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="1" text="MPEG2">
+      <convert type="AglareBase">HasMPEG2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="AVC">
+      <convert type="AglareBase">HasAVC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="4" text="H263">
+      <convert type="AglareBase">HasH263</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="3" text="VC1">
+      <convert type="AglareBase">HasVC1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="4" text="HEVC">
+      <convert type="AglareBase">HasHEVC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="5" text="MPEG1">
+      <convert type="AglareBase">HasMPEG1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="6" text="VP8">
+      <convert type="AglareBase">HasVP8</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="7" text="VP9">
+      <convert type="AglareBase">HasVP9</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="8" text="VP6">
+      <convert type="AglareBase">HasVP6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="9" text="DIVX">
+      <convert type="AglareBase">HasDIVX</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="11" text="XVID">
+      <convert type="AglareBase">HasXVID</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="10" text="SPARK">
+      <convert type="AglareBase">HasSPARK</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2248,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1744,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1672,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1600,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1816,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1888,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1960,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2032,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2104,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2176,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2320,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2392,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2464,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <widget source="session.CurrentService" render="FixedLabel" position="2464,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="12" text="VPN">
+      <convert type="AglareVpn">vpn</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="29,1357" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 35" text="" zPosition="1" />
+    <eLabel name="" position="200,1357" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 35" text="" zPosition="1" />
+    <eLabel name="" position="360,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="BR" />
+    <widget source="session.CurrentService" render="Label" position="2187,1357" size="347,67" font="Regular; 35" backgroundColor="background" halign="left" valign="center" transparent="1" noWrap="1">
+      <convert type="AglarePliExtraInfo">CryptoBar</convert>
+    </widget>
+    <eLabel name="" position="627,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="RC" />
+    <widget backgroundColor="background" font="Regularn; 29" foregroundColor="white" halign="left" position="696,1359" render="Label" size="152,67" source="session.CurrentService" transparent="1" zPosition="99" text="88" valign="center">
+      <convert type="AglareNetSpeedInfo">RC_MB</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1193,1357" size="211,67" font="Regular; 29" backgroundColor="background" transparent="1" halign="left" zPosition="99" valign="center" noWrap="1">
+      <convert type="AglareAudioInfo">AudioCodec</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="520,1299" size="1056,40" font="Regular; 29" halign="left" zPosition="9" backgroundColor="background" transparent="1" text="camname" valign="center" noWrap="1" foregroundColor="white">
+      <convert type="AglareAccess">CamName</convert>
+    </widget>
+    <eLabel name="" position="2464,1203" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="0" text="NO VPN" />
+    <eLabel name="" position="468,1296" size="40,40" font="icomoon; 37" text="" halign="center" zPosition="99" transparent="1" />
+    <widget source="session.CurrentService" render="FixedLabel" position="1520,1124" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="CSA">
+      <convert type="AglareServiceInfoEX">IsSoftCSA</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="469,1189" size="227,47" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" position="704,1192" size="629,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Regular; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="1333,1192" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Regular; 40" halign="right" valign="center">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="469,1240" size="227,47" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="white2">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Next" position="704,1240" size="629,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Regular; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="white2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="1333,1240" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Regular; 40" halign="right" foregroundColor="white2" valign="center">
+      <convert type="EventTime">Duration</convert>
+      <convert type="ClockToText">InMinutes</convert>
+    </widget>
+  </screen>
+  <screen name="infobartemp5" flags="wfNoBorder" position="0,0" backgroundColor="transparent">
+    <widget source="session.CurrentService" render="Picon" position="376,1089" size="200,120" transparent="1" alphatest="blend" zPosition="10">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1303" zPosition="1" size="888,37" font="Regular; 31" halign="left" backgroundColor="background" transparent="1" valign="center">
+      <convert type="AglareServName2">%s %O %F %p %Y %f %M</convert>
+    </widget>
+    <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="44,1204" size="45,45" zPosition="2" alphatest="blend" transparent="1">
+      <convert type="ConditionalShowHide">Blink</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2176,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" zPosition="12" text="">
+      <convert type="AglareRouteInfo">Lan</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2176,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" zPosition="11" text="">
+      <convert type="AglareRouteInfo">Wifi</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="background" font="Regular; 29" halign="left" noWrap="1" position="1413,1359" render="Label" size="753,67" source="session.CurrentService" transparent="1" valign="center" zPosition="10">
+      <convert type="AglareCaidInfo2">Short</convert>
+    </widget>
+    <widget source="session.CurrentService" position="2253,1251" size="293,40" render="Label" font="Regular; 35" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="10" text="192.168.222.222">
+      <convert type="AglareTemp">Iplocal</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1888,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="Hbb">
+      <convert type="ServiceInfo">HasHBBTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1744,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">SubtitlesAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1672,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 40" text="" zPosition="4">
+      <convert type="ServiceInfo">AudioTracksAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1816,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">IsMultichannel</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="9" text="dvbS">
+      <convert type="AglareServiceInfoEX">IsSatelliteS</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="10" text="dvbS2">
+      <convert type="AglareServiceInfoEX">IsSatelliteS2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="7" text="dvbC">
+      <convert type="AglareServiceInfoEX">IsCableC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="5" text="dvbT">
+      <convert type="AglareServiceInfoEX">IsTerrestrialT</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="6" text="dvbT2">
+      <convert type="AglareServiceInfoEX">IsTerrestrialT2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="FHD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1440,1920</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="2" text="HD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1280,1439</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1600,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="1" text="SD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">0,720</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1600,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4K">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">3440,4096</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2032,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="9" text="TXT">
+      <convert type="ServiceInfo">HasTelext</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="4:3">
+      <convert type="ServiceInfo">IsNotWidescreen</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="1960,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 32" zPosition="4" text="16:9">
+      <convert type="ServiceInfo">IsWidescreen</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendStatus" render="Progress" position="1669,1120" size="253,13" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="7" zPosition="1">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="A" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">0,0</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="B" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="3">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">1,1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="C" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">2,2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="D" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">3,3</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="E" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">4,4</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="F" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="3">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">5,5</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="G" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">6,6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.FrontendInfo" render="FixedLabel" text="H" position="1525,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1">
+      <convert type="FrontendInfo">NUMBER</convert>
+      <convert type="ValueRange">7,7</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2032,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="AglareServiceInfoEX">IsCrypted</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="2032,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="FTA" />
+    <widget backgroundColor="background" font="Regularn; 29" foregroundColor="white" halign="left" position="267,1359" render="Label" size="84,67" source="session.CurrentService" transparent="1" zPosition="99" text="100%" valign="center">
+      <convert type="AglareCpuUsage">Total</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="96,1359" size="80,67" font="Regularn; 29" zPosition="99" backgroundColor="background" transparent="1" foregroundColor="white" text="88 C" noWrap="1" halign="left" valign="center">
+      <convert type="AglareTemp">Temperature</convert>
+    </widget>
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="IPTV">
+      <convert type="AglareServiceInfoEX">IsStreamTV</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="427,1359" size="187,67" font="Regularn; 27" halign="left" backgroundColor="background" zPosition="2" transparent="1" valign="center">
+      <convert type="AglareBitrate">Both</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="27,1280" zPosition="2" size="293,40" font="Regular; 32" halign="center" backgroundColor="background" transparent="1" valign="center">
+      <convert type="AglareServName2">Provider</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="853,1359" size="333,67" font="Regular; 29" backgroundColor="background" transparent="1" halign="center" noWrap="1" valign="center">
+      <convert type="AglareServiceInfoEX">MediaInfoShort</convert>
+    </widget>
+    <eLabel backgroundColor="igsdt,igsdt,igsd,vertical" cornerRadius="40" position="13,1080" size="2533,267" zPosition="-99" />
+    <eLabel backgroundColor="igsd,igsd,igsd,vertical" cornerRadius="19" position="13,1347" size="2533,80" zPosition="-99" />
+    <widget source="session.Event_Now" render="Progress" position="80,1340" size="2400,13" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="7" zPosition="88">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="580,1092" size="917,72" font="Regular; 64" backgroundColor="background" transparent="1" halign="left" zPosition="1" valign="center" noWrap="1">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <eLabel name="" position="1600,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="SNR" />
+    <widget source="session.FrontendStatus" render="Label" position="1923,1107" size="107,40" halign="center" valign="center" font="Regularn; 32" transparent="1" zPosition="9" backgroundColor="background">
+      <convert type="FrontendInfo">SNR</convert>
+    </widget>
+    <eLabel name="" position="1600,1164" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="AGC" />
+    <widget source="session.FrontendStatus" render="Progress" position="1669,1192" size="253,13" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="7" zPosition="1">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <widget source="session.FrontendStatus" render="Label" position="1923,1179" size="107,40" halign="center" valign="center" font="Regularn; 32" transparent="1" zPosition="9" backgroundColor="background">
+      <convert type="FrontendInfo">AGC</convert>
+    </widget>
+    <eLabel name="" position="1744,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1672,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1600,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1816,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1888,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="1960,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2032,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2104,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2176,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2032,1236" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel name="" position="2104,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <widget source="session.CurrentService" render="FixedLabel" position="2104,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="12" text="VPN">
+      <convert type="AglareVpn">vpn</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel name="" position="27,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 35" text="" zPosition="1" />
+    <eLabel name="" position="200,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 35" text="" zPosition="1" />
+    <eLabel name="" position="360,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="BR" />
+    <widget source="session.CurrentService" render="Label" position="2187,1359" size="333,67" font="Regular; 35" backgroundColor="background" halign="left" valign="center" transparent="1" noWrap="1">
+      <convert type="AglarePliExtraInfo">CryptoBar</convert>
+    </widget>
+    <eLabel name="" position="627,1359" size="67,67" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 27" zPosition="1" text="RC" />
+    <widget backgroundColor="background" font="Regularn; 29" foregroundColor="white" halign="left" position="696,1359" render="Label" size="152,67" source="session.CurrentService" transparent="1" zPosition="99" text="88" valign="center">
+      <convert type="AglareNetSpeedInfo">RC_MB</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1193,1359" size="211,67" font="Regular; 29" backgroundColor="background" transparent="1" halign="left" zPosition="99" valign="center" noWrap="1">
+      <convert type="AglareAudioInfo">AudioCodec</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="635,1176" size="656,40" font="Regular; 29" halign="left" zPosition="9" backgroundColor="background" transparent="1" text="camname" valign="center" noWrap="1" foregroundColor="white">
+      <convert type="AglareAccess">CamName</convert>
+    </widget>
+    <eLabel name="" position="2104,1092" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 27" zPosition="1" text="NO VPN" />
+    <eLabel cornerRadius="160" position="53,920" size="320,320" zPosition="-80" backgroundColor="transparent" />
+    <eLabel cornerRadius="153" position="60,927" size="307,307" zPosition="-79" backgroundColor="mcolor3,mcolor4,vertical" />
+    <eLabel name="" position="589,1173" size="40,40" font="icomoon; 37" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel cornerRadius="160" position="2187,920" size="320,320" zPosition="-80" backgroundColor="transparent" />
+    <eLabel cornerRadius="153" position="2193,927" size="307,307" zPosition="-79" backgroundColor="mcolor3,mcolor4,vertical" />
+    <eLabel cornerRadius="13" position="200,1067" size="27,27" zPosition="50" backgroundColor="transparent" />
+    <eLabel cornerRadius="13" position="2333,1067" size="27,27" zPosition="50" backgroundColor="transparent" />
+    <widget source="session.CurrentService" render="FixedLabel" position="1525,1164" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regularn; 29" zPosition="2" text="CSA">
+      <convert type="AglareServiceInfoEX">IsSoftCSA</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="328,1224" size="227,47" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" position="557,1224" size="773,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Regular; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" position="557,1272" size="773,47" render="AglareRunningText" options="movetype=swimming,direction=right,startpoint=0,startdelay=1000,steptime=40,wrap=1,always=0,repeat=6,oneshot=1" font="Regular; 40" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="white2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="325,1272" size="227,47" halign="center" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1" foregroundColor="white2">
+      <convert type="EventTime">Times</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="1333,1224" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Regular; 40" halign="right" valign="center">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget source="session.Event_Next" render="Label" position="1333,1272" size="187,47" backgroundColor="background" transparent="1" zPosition="10" font="Regular; 40" halign="right" foregroundColor="white2" valign="center">
+      <convert type="EventTime">Duration</convert>
+      <convert type="ClockToText">InMinutes</convert>
+    </widget>
+  </screen>
+  <screen name="infobartimedate" flags="wfNoBorder" position="0,0" backgroundColor="transparent">
+    <widget font="Bold; 40" halign="left" position="2081,31" render="Label" size="275,53" source="global.CurrentTime" transparent="1" zPosition="1" foregroundColor="red" backgroundColor="black">
+      <convert type="ClockToText">Format:%a %d.%m.%y</convert>
+    </widget>
+  </screen>
+  <screen name="newchannellist" flags="wfNoBorder" position="0,0" size="2560,1440" backgroundColor="transparent">
+    <eLabel backgroundColor="#30000000,#30000000,#30000000,vertical" position="0,0" size="2560,1440" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+    <panel name="timedate" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget source="Title" render="Label" position="48,43" size="1187,69" font="Regular;43" noWrap="1" transparent="1" valign="center" halign="left" zPosition="1" />
+    <eLabel position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="OK" />
+    <eLabel position="2211,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="MENU" />
+    <eLabel position="2291,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="EPG" />
+    <eLabel position="2371,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="INFO" />
+    <eLabel position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="mediaplayertemp" flags="wfNoBorder" position="0,0" backgroundColor="transparent">
+    <eLabel backgroundColor="igsdt,igsd,vertical" cornerRadius="40" position="13,1120" size="2533,267" zPosition="-99" />
+    <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="1520,1240" size="45,45" zPosition="2" alphatest="blend" transparent="1">
+      <convert type="ConditionalShowHide">Blink</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="88,1133" size="2397,72" font="Regular; 59" backgroundColor="background" transparent="1" halign="left" zPosition="1" valign="center" noWrap="1">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="88,1232" size="189,60" halign="right" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+      <convert type="ServicePosition">Position,ShowHours</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1264,1232" size="189,60" halign="left" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+      <convert type="ServicePosition">Remaining,Plus,ShowHours</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Progress" position="281,1253" size="973,19" backgroundColor="progbg" foregroundGradient="green,yellow,red,horizontal" cornerRadius="9" zPosition="88">
+      <convert type="ServicePosition">Position</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="307,1331" size="400,45" font="Regular; 40" halign="center" valign="center" backgroundColor="background" transparent="1">
+      <convert type="AglareAudioInfo">AudioCodec</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="88,1331" size="213,45" font="Regular; 40" halign="center" valign="center" backgroundColor="background" transparent="1">
+      <convert type="ServiceInfo">VideoInfo</convert>
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="Label" position="1600,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="9" text="FHD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1440,1920</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="Label" position="1600,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="2" text="HD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">1280,1439</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="Label" position="1600,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="1" text="SD">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">0,720</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="1600,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="4" text="4K">
+      <convert type="ServiceInfo">VideoWidth</convert>
+      <convert type="ValueRange">3440,4096</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="1744,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">SubtitlesAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="1672,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 43" text="" zPosition="4">
+      <convert type="ServiceInfo">AudioTracksAvailable</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="1816,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="icomoon; 45" text="" zPosition="4">
+      <convert type="ServiceInfo">IsMultichannel</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="4" text="HLG">
+      <convert type="AglareBase">IsHLG</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="3" text="HDR10">
+      <convert type="AglareBase">IsHDR10</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="2" text="HDR">
+      <convert type="AglareBase">IsHDR</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2248,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="1" text="SDR">
+      <convert type="AglareBase">IsSDR</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="1" text="MPEG2">
+      <convert type="AglareBase">HasMPEG2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="2" text="AVC">
+      <convert type="AglareBase">HasAVC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="4" text="H263">
+      <convert type="AglareBase">HasH263</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="3" text="VC1">
+      <convert type="AglareBase">HasVC1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="4" text="HEVC">
+      <convert type="AglareBase">HasHEVC</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="5" text="MPEG1">
+      <convert type="AglareBase">HasMPEG1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="6" text="VP8">
+      <convert type="AglareBase">HasVP8</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="7" text="VP9">
+      <convert type="AglareBase">HasVP9</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="8" text="VP6">
+      <convert type="AglareBase">HasVP6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="9" text="DIVX">
+      <convert type="AglareBase">HasDIVX</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="11" text="XVID">
+      <convert type="AglareBase">HasXVID</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 29" zPosition="10" text="SPARK">
+      <convert type="AglareBase">HasSPARK</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2248,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1744,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1672,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1600,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1816,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1888,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="1960,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2032,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2104,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2176,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2320,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2392,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2464,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular; 23" zPosition="0" text=" " />
+    <widget backgroundColor="mcolor3,mcolor4,vertical" source="session.CurrentService" render="FixedLabel" position="2464,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 32" zPosition="12" text="VPN">
+      <convert type="AglareVpn">vpn</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <eLabel text="Audio Language" position="2107,1288" size="240,40" font="Regular;28" zPosition="3" transparent="1" />
+    <eLabel backgroundColor="mcolor3,mcolor4,vertical" name="" position="2464,1203" size="69,69" halign="center" valign="center" transparent="0" cornerRadius="35" font="Bold; 27" zPosition="0" text="NO VPN" />
+    <widget source="session.CurrentService" render="Label" position="660,1279" size="213,45" halign="right" font="Regular; 40" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+      <convert type="ServicePosition">Length,ShowHours</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="2347,1288" size="187,40" font="Regular; 28" halign="left" valign="center" backgroundColor="background" transparent="1">
+      <convert type="TrackInfo">AudioLang</convert>
+    </widget>
+  </screen>
+</skin>

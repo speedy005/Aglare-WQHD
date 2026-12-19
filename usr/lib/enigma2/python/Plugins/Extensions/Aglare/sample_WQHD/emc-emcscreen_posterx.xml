@@ -1,0 +1,163 @@
+
+<screen name="EMCMediaCenter" position="0,0" size="2560,1440" title="MoviePlayer" backgroundColor="transparent" flags="wfNoBorder">
+  <!-- Main movie info -->
+  <widget source="Service" render="AgpIEMC" position="67,60" size="1387,307" font="Regular;31" transparent="1" zPosition="5" />
+  <!-- Logo -->
+  <widget source="Service" render="AgpLEMC" position="2087,60" size="400,200" transparent="1" zPosition="10" />
+  <!-- Backdrop card -->
+  <eLabel position="47,893" size="853,500" backgroundColor="#a0101010" cornerRadius="43" zPosition="-3" />
+  <widget source="Service" render="AgpBEMC" position="67,913" size="813,457" zPosition="2" cornerRadius="40" />
+  <!-- Cast cards - 8 -->
+  <eLabel position="933,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1073,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1213,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1353,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1493,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1633,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1773,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <eLabel position="1913,909" size="127,193" backgroundColor="#70101010" cornerRadius="21" zPosition="10" />
+  <widget source="Service" render="AgpCEMC" cast="0" position="940,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="1" position="1080,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="2" position="1220,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="3" position="1360,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="4" position="1500,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="5" position="1640,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="6" position="1780,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <widget source="Service" render="AgpCEMC" cast="7" position="1920,920" size="113,171" zPosition="20" cornerRadius="19" />
+  <!-- Poster card -->
+  <eLabel position="2200,920" size="320,467" backgroundColor="#a0101010" cornerRadius="45" zPosition="-3" />
+  <widget source="Service" render="AgpSEMC" position="2227,940" size="267,27" zPosition="12" transparent="1" />
+  <widget source="Service" render="AgpPEMC" position="2227,980" size="267,400" zPosition="8" cornerRadius="40" />
+  <!-- Keep native Cover disabled because speedy_xtraPoster / AglareBackdropX are used -->
+  <widget name="Cover" position="0,0" size="0,0" zPosition="5" alphatest="blend" transparent="1" />
+  <!-- Infobar background -->
+  <eLabel backgroundColor="igsdt,igsd,vertical" cornerRadius="43" position="920,1120" size="1253,267" zPosition="-99" />
+  <!-- Recording icon -->
+  <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="2115,1136" size="45,45" zPosition="2" alphatest="blend" transparent="1">
+    <convert type="ConditionalShowHide">Blink</convert>
+  </widget>
+  <!-- Movie title -->
+  <widget source="Service" render="Label" position="953,1136" size="1133,67" font="Regular;45" transparent="1" noWrap="1" valign="center">
+    <convert type="AgpMediaInfo">MediaName</convert>
+  </widget>
+  <!-- Android-style metadata line -->
+  <widget source="Service" render="Label" position="953,1309" size="1199,53" font="Regular;37" transparent="1" noWrap="1" valign="center">
+    <convert type="AgpMediaInfo">Android,sep=dot</convert>
+  </widget>
+  <!-- Current position -->
+  <widget source="session.CurrentService" render="Label" position="953,1227" size="180,60" halign="right" font="Regular;41" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+    <convert type="ServicePosition">Position,ShowHours</convert>
+  </widget>
+  <!-- Progress bar -->
+  <widget source="session.CurrentService" render="Progress" position="1153,1248" size="773,19" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="9" zPosition="88">
+    <convert type="ServicePosition">Position</convert>
+  </widget>
+  <!-- Total length -->
+  <widget source="session.CurrentService" render="Label" position="1947,1227" size="180,60" halign="left" font="Regular;41" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+    <convert type="ServicePosition">Length,ShowHours</convert>
+  </widget>
+</screen>
+<screen name="EMCMediaCenterOwn" position="0,0" size="2560,1440" title="MoviePlayer" backgroundColor="transparent" flags="wfNoBorder">
+  <panel name="EMCMediaCenter" />
+  <widget source="session.CurrentService" position="0,0" size="0,0" cornerRadius="20" render="EGPosterVod" zPosition="3" alphatest="blend" transparent="1" />
+</screen>
+<screen name="EMCSelection" position="0,0" size="2560,1440" title="Enhanced Movie Center" flags="wfNoBorder" backgroundColor="background">
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="2560,1440" zPosition="-99" />
+  <widget source="Title" render="Label" position="43,48" size="827,53" font="Regular; 37" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <!-- Small hidden PIG behind backdrop -->
+  <widget source="session.VideoPicture" render="Pig" position="80,147" size="747,420" zPosition="18" backgroundColor="transparent" transparent="0" />
+  <!-- Backdrop over PIG -->
+  <widget source="Service" render="AgpBEMC" position="43,123" size="827,465" zPosition="22" cornerRadius="40" />
+  <!-- Left preview/backdrop panel background -->
+  <eLabel position="27,40" size="853,627" backgroundColor="#98101010" cornerRadius="40" zPosition="-5" />
+  <!-- Main info area -->
+  <eLabel position="893,40" size="1213,627" backgroundColor="#98101010" cornerRadius="40" zPosition="-5" />
+  <!-- Poster area -->
+  <eLabel position="2133,40" size="387,627" backgroundColor="#b0101010" cornerRadius="40" zPosition="-5" />
+  <!-- Bottom list panel -->
+  <eLabel position="27,693" size="2501,640" backgroundColor="#c8121212" cornerRadius="37" zPosition="-5" />
+  <!-- Title -->
+  <widget source="Service" render="Label" position="933,52" size="1120,69" font="Regular;45" transparent="1" noWrap="1" valign="center">
+    <convert type="AgpMediaInfo">MediaName</convert>
+  </widget>
+  <!-- Info -->
+  <widget source="Service" render="AgpIEMC" position="933,133" size="1120,293" font="Regular;31" transparent="1" zPosition="5" />
+  <!-- Cast line with rounded background cards -->
+  <eLabel position="947,453" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="1080,453" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="1213,453" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="1347,453" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <widget source="Service" render="AgpCEMC" cast="0" position="953,464" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="1" position="1087,464" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="2" position="1220,464" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="3" position="1353,464" size="120,180" zPosition="20" cornerRadius="21" />
+  <!-- Parental -->
+  <widget source="Service" render="AgpParentalEMC" position="1968,152" size="67,67" zPosition="15" transparent="1" />
+  <!-- Logo -->
+  <widget source="Service" render="AgpLEMC" position="1680,467" size="373,187" transparent="1" zPosition="10" />
+  <!-- Poster -->
+  <widget source="Service" render="AgpPEMC" position="2180,107" size="293,440" zPosition="8" cornerRadius="37" />
+  <widget source="Service" render="AgpSEMC" position="2193,567" size="267,27" zPosition="12" transparent="1" />
+  <!-- Bottom buttons background -->
+  <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="40" position="27,1352" size="2507,80" zPosition="-80" />
+  <eLabel name="" position="2131,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="OK" />
+  <eLabel name="" position="2211,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="MENU" />
+  <eLabel name="" position="2371,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="INFO" />
+  <eLabel name="" position="2451,1357" size="69,69" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="35" font="Regular;23" zPosition="1" text="EXIT" />
+  <!-- Wait text -->
+  <widget name="wait" position="51,720" size="2459,576" zPosition="5" font="Regular;51" halign="center" valign="center" transparent="1" />
+  <!-- Adjusted wide bottom EMC list -->
+  <widget name="list" position="51,720" size="2459,576" itemHeight="72" backgroundColor="#c8121212" CoolFont="Regular;43" CoolSelectFont="Regular;43" CoolDateFont="Regular;40" CoolSelNumTxtWidth="59" CoolIconPos="13" CoolIconHPos="9" CoolIconSize="53,53" CoolProgressPos="88" CoolProgressHPos="8" CoolBarPos="91" CoolBarHPos="29" CoolBarSize="120,21" CoolBarSizeSa="120,21" CoolMoviePos="227" CoolMovieHPos="9" CoolMovieSize="1707" CoolFolderSize="1813" CoolDatePos="2013" CoolDateHPos="9" CoolDateWidth="333" CoolPiconPos="227" CoolPiconHPos="9" CoolPiconWidth="96" CoolPiconHeight="53" CoolMoviePiconPos="340" CoolMoviePiconSize="1480" CoolCSPos="1760" CoolCSWidth="293" CoolDirInfoWidth="293" CoolTitleColor="2" CoolDateColor="2" CoolHighlightColor="2" DefaultColor="white" TitleColor="yellow" DateColor="babyblue" UnwatchedColor="hellgreen" WatchingColor="#D8C100" FinishedColor="#5FA816" RecordingColor="#E51400" BackColor="background" BackColorSel="background" FrontColorSel="babyblue" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="13" scrollbarBorderWidth="1" scrollbarRadius="7" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="19" />
+  <!-- Original cover disabled, because AglareBackdropX is now used for backdrop -->
+  <widget name="Cover" position="0,0" size="0,0" zPosition="-20" alphatest="blend" />
+</screen>
+<screen name="EMCSelectionOwn" position="0,0" size="2560,1440" title="Enhanced Movie Center" flags="wfNoBorder" backgroundColor="transparent">
+  <panel name="EMCSelection" />
+</screen>
+<screen name="EventViewSimple" position="0,0" size="2560,1440" title="EventviewSimple" flags="wfNoBorder" backgroundColor="transparent">
+  <widget source="Service" render="Label" position="333,627" size="1493,53" font="Regular;40" transparent="1" noWrap="1" valign="center">
+    <convert type="AgpMediaInfo">Android,sep=dot</convert>
+  </widget>
+  <widget source="Service" render="AgpBEMC" position="1767,760" size="440,264" zPosition="2" cornerRadius="40" />
+  <eLabel name="" position="280,104" size="2000,1067" zPosition="-90" cornerRadius="37" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <eLabel position="307,127" size="1387,340" backgroundColor="#101010" cornerRadius="35" zPosition="-5" />
+  <eLabel position="1913,133" size="333,493" backgroundColor="#101010" cornerRadius="45" zPosition="-5" />
+  <widget source="Service" render="AgpPEMC" position="1947,160" size="267,400" zPosition="8" cornerRadius="40" />
+  <widget source="Service" render="AgpSEMC" position="1947,580" size="267,27" zPosition="12" transparent="1" />
+  <widget source="Service" render="AgpIEMC" position="333,149" size="1333,293" font="Regular;31" transparent="1" zPosition="5" />
+  <widget name="channel" position="333,487" size="1493,120" font="Regular;48" transparent="1" backgroundColor="background" foregroundColor="yellow" valign="center" noWrap="1" />
+  <widget source="session.CurrentService" render="Progress" position="333,693" size="1493,16" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="8">
+    <convert type="ServicePosition">Position</convert>
+  </widget>
+  <eLabel text="Playback Time:" noWrap="1" font="Regular;47" halign="left" position="333,753" size="400,60" transparent="1" backgroundColor="background" />
+  <widget source="session.CurrentService" render="Label" font="Regular;47" halign="right" position="733,753" size="160,60" transparent="1" backgroundColor="background">
+    <convert type="MetrixHDServiceTime">StartTime</convert>
+  </widget>
+  <eLabel font="Regular;47" halign="center" position="900,753" size="60,60" text="-" transparent="1" backgroundColor="background" />
+  <widget source="session.CurrentService" render="Label" font="Regular;47" halign="left" position="960,753" size="160,60" transparent="1" backgroundColor="background">
+    <convert type="MetrixHDServiceTime">EndTime</convert>
+  </widget>
+  <widget name="datetime" position="333,847" size="667,73" font="Regular;47" halign="left" transparent="1" backgroundColor="background" />
+  <widget name="duration" position="333,940" size="667,73" font="Regular;47" halign="left" transparent="1" backgroundColor="background" />
+  <!-- Cast row card backgrounds - 6 cast -->
+  <eLabel position="333,1047" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="473,1047" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="613,1047" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="753,1047" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="893,1047" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <eLabel position="1033,1047" size="133,207" backgroundColor="#70101010" cornerRadius="24" zPosition="10" />
+  <widget source="Service" render="AgpCEMC" cast="0" position="340,1060" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="1" position="480,1060" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="2" position="620,1060" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="3" position="760,1060" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="4" position="900,1060" size="120,180" zPosition="20" cornerRadius="21" />
+  <widget source="Service" render="AgpCEMC" cast="5" position="1040,1060" size="120,180" zPosition="20" cornerRadius="21" />
+  <eLabel position="1727,720" size="520,400" backgroundColor="#101010" cornerRadius="35" zPosition="-5" />
+  <widget source="Service" render="MetrixHDXPicon" position="1767,760" size="440,264" zPosition="0" transparent="1" alphatest="blend">
+    <convert type="MovieInfo">RecordServiceRef</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1767,1053" size="440,67" font="Regular;47" halign="center" transparent="1" backgroundColor="background">
+    <convert type="MovieInfo">FileSize</convert>
+  </widget>
+</screen>
