@@ -511,9 +511,7 @@
       <convert type="ConditionalShowHide" />
     </widget>
     <eLabel name="" position="8,1061" size="2544,376" cornerRadius="40" zPosition="-100" backgroundColor="blue" foregroundColor="black" />
-    <widget source="session.Event_Now" render="Label" position="329,160" size="960,53" font="Bold; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="blue">
-      <convert type="EventName">Name</convert>
-    </widget>
+    <widget name="channel" position="329,160" size="960,53" font="Bold; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="blue" />
     <widget source="session.Event_Next" render="Label" position="349,581" size="960,53" font="Bold; 43" halign="left" valign="center" transparent="1" backgroundColor="background" noWrap="1" zPosition="2" foregroundColor="blue">
       <convert type="EventName">Name</convert>
     </widget>
@@ -523,6 +521,13 @@
     <widget source="session.Event_Next" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="53,659" size="2180,299" halign="left" font="Bold; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="blue">
       <convert type="EventName">ExtendedDescription</convert>
     </widget>
+    <!-- The native ScrollLabels take over from running text on Page Up/Down. -->
+    <widget name="epg_description" position="53,237" size="2180,299" halign="left" font="Bold; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="greenfont" scrollbarMode="showNever" />
+    <widget name="FullDescription" position="53,659" size="2180,299" halign="left" font="Bold; 40" transparent="1" backgroundColor="background" valign="top" zPosition="1" foregroundColor="blue" scrollbarMode="showNever" />
+    <applet type="onLayoutFinish">
+from Components.AglareWQHDSecondInfoBar import bindDescriptions
+bindDescriptions(self)
+    </applet>
     <widget source="session.Event_Now" render="Label" position="1289,160" size="427,53" halign="left" font="Bold; 35" transparent="1" backgroundColor="background" valign="center" zPosition="1" noWrap="1" foregroundColor="red">
       <convert type="EventName">Genre</convert>
     </widget>
@@ -973,7 +978,7 @@
     <eLabel name="" position="0,0" size="107,107" font="icomoon; 107" text="" transparent="0" valign="center" halign="center" backgroundColor="transparent" />
   </screen>
   <screen name="UnhandledKey" position="67,67" size="91,92" title="UnhandledKey" zPosition="100" backgroundColor="transparent" flags="wfNoBorder">
-    <ePixmap name="" position="0, 0" size="91,92" pixmap="icons/unhandled_key.png" alphatest="on" />
+    <widget name="UnhandledKeyPixmap" position="0,0" size="91,92" pixmap="icons/unhandled_key.png" alphatest="on" />
   </screen>
   <screen name="TimeshiftState" position="813,13" size="933,120" flags="wfNoBorder" transparent="0" backgroundColor="transparent">
     <widget name="state" position="212,20" size="56,37" font="Regular; 35" backgroundColor="background" transparent="1" halign="center" foregroundColor="gold" zPosition="55" />
@@ -4763,6 +4768,7 @@ for x in self.additionalWidgets:
     <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="120" position="2133,1051" size="667,240" />
   </screen>
   <screen name="SubtitleDisplay" position="0,0" size="2560,1440" zPosition="-1" backgroundColor="transparent" flags="wfNoBorder">
+    <widget name="subtitles" position="0,0" size="2560,1440" backgroundColor="transparent" transparent="1" />
   </screen>
   <screen name="Scart" position="fill" backgroundColor="transparent" flags="wfNoBorder">
     <!--eLabel name="DEBUG" text="S003" position="40,25" size="500,50" font="Regular;40" backgroundColor="#10000000" foregroundColor="#bc0004" transparent="1" zPosition="99"/-->
