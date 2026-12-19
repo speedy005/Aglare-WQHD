@@ -8,7 +8,7 @@ from Tools.Directories import SCOPE_CURRENT_SKIN, resolveFilename
 import os.path
 
 class Aglare_FHD_AudioIcon(Renderer):
-	searchPaths = (resolveFilename(SCOPE_CURRENT_SKIN), "/usr/share/enigma2/Aglare-WQHD/")
+	searchPaths = (resolveFilename(SCOPE_CURRENT_SKIN), "/usr/share/enigma2/Aglare-FHD/")
 
 	def __init__(self):
 		Renderer.__init__(self)

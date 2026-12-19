@@ -25,9 +25,9 @@ import sys
 
 from datetime import datetime
 
-# Title and user-agent helpers from speedy_xtraEvent 7.7.
-from Plugins.Extensions.speedy_xtraEvent.speedy_xtraTitleHelper import *
-from Plugins.Extensions.speedy_xtraEvent.speedy_xtraEventAgents import *
+from Plugins.Extensions.speedy_xtraEvent.skins.xtraSkins import *
+from Plugins.Extensions.speedy_xtraEvent.xtraTitleHelper import *
+from Plugins.Extensions.speedy_xtraEvent.user_agents import *
 
 
 # ============================================================================
@@ -122,19 +122,19 @@ logout("xtraPoster start")
 try:
     tmdb_api = config.plugins.xtraEvent.tmdbAPI.value
 except Exception:
-    tmdb_api = ""
+    tmdb_api = "3c3efcf47c3577558812bb9d64019d65"
 
 try:
     tvdb_api = config.plugins.xtraEvent.tvdbAPI.value
 except Exception:
-    tvdb_api = ""
+    tvdb_api = "a99d487bb3426e5f3a60dea6d3d3c7ef"
 
 try:
     fanart_api = config.plugins.xtraEvent.fanartAPI.value
 except Exception:
-    fanart_api = ""
+    fanart_api = "6d231536dea4318a88cb2520ce89473b"
 except:
-    fanart_api = ""
+    fanart_api = "6d231536dea4318a88cb2520ce89473b"
 
 
 # ============================================================================

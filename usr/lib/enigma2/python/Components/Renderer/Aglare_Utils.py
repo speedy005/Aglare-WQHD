@@ -451,10 +451,10 @@ def MemClean():
 
 api_lock = threading_Lock()
 
-tmdb_api = ""
-thetvdb_api = ""
-omdb_api = ""
-fanart_api = ""
+tmdb_api = "3c3efcf47c3577558812bb9d64019d65"
+thetvdb_api = "a99d487bb3426e5f3a60dea6d3d3c7ef"
+omdb_api = "cb1d9f55"
+fanart_api = "6d231536dea4318a88cb2520ce89473b"
 
 API_KEYS = {
     "tmdb_api": tmdb_api,

@@ -15,10 +15,10 @@ from threading import Lock
 api_lock = Lock()
 
 # Pre-define globals so imports never fail even if config loading crashes
-tmdb_api = ""
-omdb_api = ""
-thetvdb_api = ""
-fanart_api = ""
+tmdb_api = "3c3efcf47c3577558812bb9d64019d65"
+omdb_api = "cb1d9f55"
+thetvdb_api = "a99d487bb3426e5f3a60dea6d3d3c7ef"
+fanart_api = "6d231536dea4318a88cb2520ce89473b"
 
 API_KEYS = {
     "tmdb_api": tmdb_api,

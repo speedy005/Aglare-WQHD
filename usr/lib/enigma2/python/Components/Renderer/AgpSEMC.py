@@ -58,7 +58,7 @@ class AgpSEMC(VariableValue, Renderer):
             skin_folder = str(skin_value).replace('/skin.xml', '').strip('/')
             return "/usr/share/enigma2/{}/xtra/star_back.png".format(skin_folder)
         except Exception:
-            return "/usr/share/enigma2/Aglare-WQHD/xtra/star_back.png"
+            return "/usr/share/enigma2/Aglare-FHD/xtra/star_back.png"
 
     def _get_skin_filled_pixmap(self):
         try:
@@ -76,7 +76,7 @@ class AgpSEMC(VariableValue, Renderer):
             skin_folder = str(skin_value).replace('/skin.xml', '').strip('/')
             return "/usr/share/enigma2/{}/xtra/star.png".format(skin_folder)
         except Exception:
-            return "/usr/share/enigma2/Aglare-WQHD/xtra/star.png"
+            return "/usr/share/enigma2/Aglare-FHD/xtra/star.png"
 
     def _hide_star(self):
         try:

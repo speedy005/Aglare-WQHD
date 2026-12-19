@@ -32,7 +32,7 @@ def safe_log(msg, level="INFO"):
 
 
 # Pre-define globals so imports never fail even if config loading crashes
-tmdb_api = getattr(getattr(getattr(config.plugins, "Aglare", None), "tmdb_api", None), "value", "")
+tmdb_api = "3c3efcf47c3577558812bb9d64019d65"
 API_KEYS = {
     "tmdb_api": tmdb_api,
 }
@@ -61,7 +61,7 @@ def _load_api_keys():
             tmdb_api = API_KEYS["tmdb_api"]
 
             # Synchronize with Enigma2's configuration registry
-            if keys_loaded and hasattr(config.plugins, "Aglare") and hasattr(config.plugins.Aglare, "tmdb_api"):
+            if hasattr(config.plugins, "Aglare") and hasattr(config.plugins.Aglare, "tmdb_api"):
                 config.plugins.Aglare.tmdb_api.value = tmdb_api
                 try:
                     config.plugins.Aglare.save()
