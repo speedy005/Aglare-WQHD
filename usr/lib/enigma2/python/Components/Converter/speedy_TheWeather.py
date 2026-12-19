@@ -50,15 +50,8 @@ class speedy_TheWeather(Converter, object):
                     self.day_index = 0
                 self.data_type = self.type[1]
 
-        # Provider ID from local receiver configuration only.
-        self.city_id = ""
-        try:
-            with open("/etc/enigma2/" + self.__class__.__name__ + ".city", "r") as stream:
-                value = stream.read(24).strip()
-                if value.isascii() and value.isdigit():
-                    self.city_id = value
-        except OSError:
-            pass
+        # Konfigurierte Stadt-ID (z. B. Amsterdam = 2759794)
+        self.city_id = "2759794"
 
     def ms_to_bft(self, ms):
         """Umrechnung von m/s in die Beaufort-Skala (0-12)"""
@@ -78,8 +71,6 @@ class speedy_TheWeather(Converter, object):
 
     @cached
     def getText(self):
-        if not self.city_id:
-            return ""
         data = get_weather_data(self.city_id)
         if not data or "days" not in data or len(data["days"]) <= self.day_index:
             return "N/A"
